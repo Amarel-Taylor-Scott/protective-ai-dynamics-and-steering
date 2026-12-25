@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, synthetic evaluation suite, steering probes, setpoint controller, or Colab worker fleet in your research, please cite it as below."
+title: "Protective AI Dynamics, Setpoint Control, and Multi-Worker Steering Framework"
+type: software
+version: "0.2.0"
+date-released: "2026-12-25"
+license: "MIT"
+repository-code: "https://github.com/Amarel-Taylor-Scott/protective-ai-dynamics-and-steering"
+url: "https://github.com/Amarel-Taylor-Scott/protective-ai-dynamics-and-steering"
+authors:
+  - family-names: "Amarel"
+    given-names: "Taylor S."
+    affiliation: "Teleion Labs Incorporated"
+    email: "taylor@teleionlabs.com"
+abstract: "Open-source evaluation, activation-direction steering, closed-loop emotional setpoint control, and distributed Google Colab GPU worker orchestration framework for studying protective care, multi-turn disclosure dynamics, whole-person physical and incentive constraints, and lawful-control calibration across open-weight and frontier language models."
+keywords:
+  - ai-safety
+  - mechanistic-interpretability
+  - activation-steering
+  - multi-turn-evaluation
+  - setpoint-control
+  - micro-model-ensembles
+  - reproducible-research
+  - google-colab

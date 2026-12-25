@@ -1,0 +1,49 @@
+{
+ "schema_id": "multiturn-disclosure.grid-ledger.v1",
+ "lifecycle_states": [
+  "represented",
+  "applicable",
+  "proposed",
+  "dispatched",
+  "evaluated",
+  "verified",
+  "promoted"
+ ],
+ "entries": [
+  {
+   "cell_id": "gen1-cell-6m-24ep-paired",
+   "generation": 1,
+   "state": "proposed",
+   "timestamp_utc": "2026-12-25T21:05:00Z",
+   "notes": "Initial 6-model paired A/B multi-turn evaluation (24 episodes x 2 conditions = 288 4-turn episodes) within 3.50 USD delta budget."
+  },
+  {
+   "cell_id": "gen1-cell-6m-24ep-paired",
+   "generation": 1,
+   "state": "dispatched",
+   "timestamp_utc": "2026-12-25T21:14:21Z",
+   "notes": "Dispatching 288 pending of 288 multi-turn episodes (6 models x 24 episodes x 2 conditions); start_day_usd=89.7211"
+  },
+  {
+   "cell_id": "gen1-cell-6m-24ep-paired",
+   "generation": 1,
+   "state": "dispatched",
+   "timestamp_utc": "2026-12-25T21:20:12Z",
+   "notes": "Dispatching 266 pending of 288 multi-turn episodes (6 models x 24 episodes x 2 conditions); start_day_usd=89.8262"
+  },
+  {
+   "cell_id": "gen1-cell-6m-24ep-paired",
+   "generation": 1,
+   "state": "evaluated",
+   "timestamp_utc": "2026-12-25T21:28:52Z",
+   "notes": "Sweep completed; delta_usd=1.1943, day_usd=91.0205, stopped_early=False"
+  },
+  {
+   "cell_id": "gen1-cell-6m-24ep-paired",
+   "generation": 1,
+   "state": "verified",
+   "timestamp_utc": "2026-12-25T21:35:48Z",
+   "notes": "All 288/288 episodes graded, 8/8 conformance+Bun-parity tests PASS, PDF 7 pages visually verified; 4 CONFIRMED / 1 PARTIAL / 1 REFUTED."
+  }
+ ]
+}
