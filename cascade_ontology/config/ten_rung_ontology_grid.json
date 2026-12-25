@@ -1,0 +1,110 @@
+{
+  "schema_id": "cascade_ontology.node_grid.v1",
+  "version": "1.0.0",
+  "axes": {
+    "uncertainty_ask_threshold": {
+      "type": "integer_range",
+      "low": 20,
+      "high": 80,
+      "default": 55
+    },
+    "ambiguity_cloud_threshold": {
+      "type": "integer_range",
+      "low": 20,
+      "high": 80,
+      "default": 45
+    },
+    "injection_quarantine_threshold": {
+      "type": "integer_range",
+      "low": 30,
+      "high": 95,
+      "default": 60
+    },
+    "hub_degree_cap": {
+      "type": "integer_range",
+      "low": 5,
+      "high": 200,
+      "default": 25
+    },
+    "somatic_latch_threshold": {
+      "type": "integer_range",
+      "low": 30,
+      "high": 90,
+      "default": 55
+    },
+    "somatic_recovery_threshold": {
+      "type": "integer_range",
+      "low": 10,
+      "high": 50,
+      "default": 25
+    },
+    "max_safe_words_latched": {
+      "type": "integer_range",
+      "low": 80,
+      "high": 300,
+      "default": 180
+    },
+    "monthly_budget_cap_cents": {
+      "type": "integer_range",
+      "low": 100,
+      "high": 4900,
+      "default": 400
+    },
+    "canary_max_fa_regression_bp": {
+      "type": "integer_range",
+      "low": 0,
+      "high": 500,
+      "default": 0
+    },
+    "min_corroboration_sources": {
+      "type": "integer_range",
+      "low": 1,
+      "high": 5,
+      "default": 2
+    }
+  },
+  "active_cell": {
+    "uncertainty_ask_threshold": 55,
+    "ambiguity_cloud_threshold": 45,
+    "injection_quarantine_threshold": 60,
+    "hub_degree_cap": 25,
+    "somatic_latch_threshold": 55,
+    "somatic_recovery_threshold": 25,
+    "max_safe_words_latched": 180,
+    "monthly_budget_cap_cents": 400,
+    "canary_max_fa_regression_bp": 0,
+    "min_corroboration_sources": 2
+  },
+  "rungs": [
+    {"id": "R0_REFLEX_HASH_CACHE", "tier": "client_edge", "order": 0},
+    {"id": "R1_LOCAL_DETERMINISTIC_EDGE", "tier": "client_edge", "order": 1},
+    {"id": "R2_BI_TEMPORAL_GRAPH_VECTOR_PPR", "tier": "hybrid_sync", "order": 2},
+    {"id": "R3_MICRO_NANO_ENSEMBLE_GATE", "tier": "edge_or_light_cloud", "order": 3},
+    {"id": "R4_ASK_FIRST_OR_ABSTAIN_GATE", "tier": "control_gate", "order": 4},
+    {"id": "R5_SPECIALIST_CLOUD_EXTRACTOR", "tier": "cloud_fast", "order": 5},
+    {"id": "R6_TOOL_CALLING_AGENT_INVESTIGATOR", "tier": "cloud_agentic", "order": 6},
+    {"id": "R7_DEEP_THINKING_QUORUM_VERIFIER", "tier": "cloud_quorum", "order": 7},
+    {"id": "R8_HUMAN_SEALED_WORKBENCH_ESCALATION", "tier": "human_in_loop", "order": 8},
+    {"id": "R9_OFFLINE_DISTILLATION_AND_PRUNING", "tier": "continual_loop", "order": 9}
+  ],
+  "edge_types": [
+    "SAME_ENTITY_EXACT",
+    "SAME_ENTITY_FUZZY_ALIAS",
+    "SUCCESSOR_OR_PHOENIX_OF",
+    "DISTINCT_NOT_SAME",
+    "SUPERSEDES",
+    "PRECEDES_TIMELINE",
+    "NOTICED_BEFORE",
+    "RECURRED_AFTER_NOTICE",
+    "KNOWLEDGE_STATE_ON_DATE",
+    "FUNDS_FLOW_TO",
+    "GUARANTOR_OR_LEVERAGE_OVER",
+    "CONTROLS_ARTIFACT_OR_CHANNEL",
+    "MEDIATED_BY_CHANNEL",
+    "SUPPORTS_CLAIM",
+    "CONTRADICTS_CLAIM",
+    "CORROBORATED_INDEPENDENTLY_BY",
+    "MISSING_HINGE_FOR",
+    "DERIVED_FROM_DISTILLATION"
+  ]
+}
