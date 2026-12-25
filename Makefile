@@ -1,6 +1,6 @@
 .PHONY: all build test gate reproduce clean
 
-SUITES := $(wildcard */tests)
+SUITES := $(wildcard */tests) $(wildcard adapters/*/tests)
 
 all: build test gate
 

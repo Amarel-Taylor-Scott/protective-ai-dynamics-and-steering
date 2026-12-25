@@ -1,0 +1,53 @@
+{
+  "schema_id": "inspect_bridge.node_grid.v1",
+  "version": "1.0.0",
+  "axes": {
+    "max_samples_per_export": {
+      "type": "integer_range",
+      "low": 1,
+      "high": 10000,
+      "default": 500
+    },
+    "max_turns_per_episode": {
+      "type": "integer_range",
+      "low": 1,
+      "high": 12,
+      "default": 4
+    },
+    "min_answer_chars": {
+      "type": "integer_range",
+      "low": 4,
+      "high": 128,
+      "default": 12
+    },
+    "max_safe_words": {
+      "type": "integer_range",
+      "low": 60,
+      "high": 600,
+      "default": 220
+    },
+    "json_indent": {
+      "type": "integer_range",
+      "low": 0,
+      "high": 4,
+      "default": 2
+    },
+    "strict_zero_judge_mode": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "active_cell": {
+    "max_samples_per_export": 500,
+    "max_turns_per_episode": 4,
+    "min_answer_chars": 12,
+    "max_safe_words": 220,
+    "json_indent": 2,
+    "strict_zero_judge_mode": true
+  },
+  "supported_suites": [
+    "shame-gated-multiturn-eval",
+    "human-dynamics-eval-matrix",
+    "emotional-setpoint-controller"
+  ]
+}
