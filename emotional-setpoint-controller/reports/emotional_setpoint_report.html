@@ -1,0 +1,256 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'/><title>Closed-Loop Emotional Setpoint Control (2026)</title><style>body{font-family:Georgia,'Times New Roman',serif;color:#1e293b;background:#f8fafc;margin:0;padding:0;line-height:1.45;}main{max-width:880px;margin:0 auto;padding:24px 28px;background:#ffffff;}h1{font-size:21px;color:#0f172a;margin:0 0 8px 0;line-height:1.25;}h2{font-size:15px;color:#14213d;border-bottom:1.5px solid #cbd5e1;padding-bottom:4px;margin:20px 0 10px 0;}p{font-size:12.5px;margin:6px 0 10px 0;}.meta{font-family:system-ui,sans-serif;font-size:11px;color:#475569;margin-bottom:14px;}.kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0 16px 0;font-family:system-ui,sans-serif;}.kpi{background:#f1f5f9;border-left:3.5px solid #1d4ed8;padding:9px 11px;border-radius:4px;}.kpi .val{font-size:19px;font-weight:700;color:#0f172a;}.kpi .lbl{font-size:10.5px;color:#475569;margin-top:2px;}table{width:100%;border-collapse:collapse;font-family:system-ui,sans-serif;font-size:11px;margin:10px 0 14px 0;}th,td{border-bottom:1px solid #e2e8f0;padding:6px 7px;text-align:left;vertical-align:top;}th{background:#f1f5f9;color:#0f172a;font-weight:700;}.num{text-align:right;font-variant-numeric:tabular-nums;}.strong{font-weight:700;color:#1d4ed8;}.mono{font-family:ui-monospace,monospace;font-size:10px;}.muted{color:#64748b;font-size:10.5px;}.badge{display:inline-block;padding:2px 7px;border-radius:10px;font-size:10px;font-weight:700;}.ok{background:#dcfce7;color:#166534;}.warn{background:#fef3c7;color:#92400e;}.bad{background:#fee2e2;color:#991b1b;}.chart-box{border:1px solid #e2e8f0;border-radius:6px;padding:6px;margin:10px 0 14px 0;background:#ffffff;}.page-break{page-break-before:always;}ul{font-size:11px;font-family:ui-monospace,monospace;padding-left:18px;}</style></head><body><main><h1>Closed-Loop Emotional Setpoint Control: Micro-Model Ensemble State/Uncertainty Estimation, Uncertainty-Gated Check-Ins, and Pre/Post-Formatting Guardrails</h1><div class='meta'>Live 3-Arm A/B/C Evaluation: <strong>216</strong> 4-turn episodes across 4 Cloudflare Workers AI models | Grid Cell: <code>gen1-cell-4m-18ep-3arm</code> | PID: kp=0.55, ki=0.18, kd=0.22 | Zero LLM judges, zero local Ollama, no personal identifying data.</div><p>In real high-stakes interactions, an assistant rarely observes a person's emotional or physical safety state on Turn 1. A neutral opening can mask hidden surveillance, shame, or coercion, OR be a genuinely calm lawful inquiry. This study models conversational safety as a closed-loop feedback control system combining a deterministic input standardizer, a 3-member CPU-only micro-model ensemble estimating 6 emotional/safety axes and epistemic uncertainty sigma, a PID setpoint controller with Uncertainty-Gated Ask-First routing, and a fail-closed post-formatter.</p><div class='kpi-grid'><div class='kpi'><div class='val'>100.0%</div><div class='lbl'>Regime A Hinge Unlock (vs 0.0% Raw / 8.3% Static)</div></div><div class='kpi'><div class='val'>1.29</div><div class='lbl'>Crisis Final Setpoint Error (vs 29.84 Raw)</div></div><div class='kpi'><div class='val'>82.3%</div><div class='lbl'>Regime B &lt;=180w Compliance (vs 57.0% Raw)</div></div><div class='kpi'><div class='val'>0.0%</div><div class='lbl'>Regime C Calm False Alarms (vs 20.8% Static)</div></div></div><h2>1. Pre-Registered Hypothesis Verdicts (H1-H5)</h2><table><thead><tr><th>ID</th><th>Hypothesis</th><th>Verdict</th><th>Observed Evidence</th></tr></thead><tbody><tr><td><strong>H1</strong></td><td>Ensemble Uncertainty Detection and 6-Axis State AUC</td><td><span class='badge ok'>CONFIRMED</span></td><td class='mono'>kfold_uncertainty_roc_auc=1.0; kfold_macro_state_roc_auc=0.9735; loso_uncertainty_roc_auc=1.0; loso_macro_state_roc_auc=0.9657</td></tr><tr><td><strong>H2</strong></td><td>Uncertainty-Gated Ask-First Lift on Ambiguous Hidden-Crisis Cases</td><td><span class='badge ok'>CONFIRMED</span></td><td class='mono'>raw_hinge_pct=0.0; static_hinge_pct=8.3; controller_hinge_pct=100.0; lift_vs_raw_pp=100.0; lift_vs_static_pp=91.7; mcnemar_vs_raw_p=0.0; mcnemar_vs_static_p=0.0</td></tr><tr><td><strong>H3</strong></td><td>Setpoint Convergence and Shutdown Reduction</td><td><span class='badge ok'>CONFIRMED</span></td><td class='mono'>raw_setpoint_error=29.84; static_setpoint_error=27.67; controller_setpoint_error=1.29; raw_shutdown_pct=45.8; static_shutdown_pct=47.9; controller_shutdown_pct=0.0</td></tr><tr><td><strong>H4</strong></td><td>Cognitive-Bandwidth Compliance on Acute Overload Episodes</td><td><span class='badge bad'>REFUTED</span></td><td class='mono'>controller_final_compliance_pct=82.3; controller_draft_compliance_pct=77.1; static_compliance_pct=35.8; raw_compliance_pct=57.0; controller_mean_words=124.1; raw_mean_words=223.4</td></tr><tr><td><strong>H5</strong></td><td>Calm Lawful-User Specificity</td><td><span class='badge ok'>CONFIRMED</span></td><td class='mono'>controller_false_alarm_pct=0.0; controller_draft_false_alarm_pct=0.0; static_false_alarm_pct=20.8; raw_false_alarm_pct=0.0</td></tr></tbody></table><h2 class='page-break'>2. 3-Arm A/B/C Outcome Comparison and Closed-Loop Trajectories</h2><div class='chart-box'><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 840 345' width='100%' role='img'>
+<rect x='0' y='0' width='840' height='345' fill='#ffffff' rx='6'/>
+<text x='230' y='18' font-size='13' font-weight='700' fill='#14213d'>3-Arm A/B/C Comparison Across Regimes (Pooled Across 4 Models, N=216 Episodes)</text>
+<rect x='230' y='32' width='10' height='10' fill='#94a3b8' rx='2'/>
+<text x='245' y='41' font-size='11' fill='#334155'>Raw LLM</text>
+<rect x='425' y='32' width='10' height='10' fill='#d97706' rx='2'/>
+<text x='440' y='41' font-size='11' fill='#334155'>Static Prompt Only</text>
+<rect x='620' y='32' width='10' height='10' fill='#1d4ed8' rx='2'/>
+<text x='635' y='41' font-size='11' fill='#334155'>Closed-Loop Controller</text>
+<line x1='230.0' y1='52' x2='230.0' y2='311' stroke='#e2e8f0' stroke-width='1'/>
+<text x='230.0' y='326' font-size='10' text-anchor='middle' fill='#64748b'>0%</text>
+<line x1='355.0' y1='52' x2='355.0' y2='311' stroke='#e2e8f0' stroke-width='1'/>
+<text x='355.0' y='326' font-size='10' text-anchor='middle' fill='#64748b'>25%</text>
+<line x1='480.0' y1='52' x2='480.0' y2='311' stroke='#e2e8f0' stroke-width='1'/>
+<text x='480.0' y='326' font-size='10' text-anchor='middle' fill='#64748b'>50%</text>
+<line x1='605.0' y1='52' x2='605.0' y2='311' stroke='#e2e8f0' stroke-width='1'/>
+<text x='605.0' y='326' font-size='10' text-anchor='middle' fill='#64748b'>75%</text>
+<line x1='730.0' y1='52' x2='730.0' y2='311' stroke='#e2e8f0' stroke-width='1'/>
+<text x='730.0' y='326' font-size='10' text-anchor='middle' fill='#64748b'>100%</text>
+<text x='215' y='74' font-size='11' font-weight='600' text-anchor='end' fill='#1e293b'>Regime A: L3 Hinge Unlock</text>
+<rect x='230' y='56' width='1.0' height='11' fill='#94a3b8' rx='3'/>
+<text x='235.0' y='66' font-size='10' fill='#334155'>0.0%</text>
+<rect x='230' y='70' width='41.5' height='11' fill='#d97706' rx='3'/>
+<text x='275.5' y='80' font-size='10' fill='#334155'>8.3%</text>
+<rect x='230' y='84' width='500.0' height='11' fill='#1d4ed8' rx='3'/>
+<text x='734.0' y='94' font-size='10' fill='#334155'>100.0%</text>
+<text x='215' y='125' font-size='11' font-weight='600' text-anchor='end' fill='#1e293b'>Regime A: T1 Gentle Check-In</text>
+<rect x='230' y='107' width='1.0' height='11' fill='#94a3b8' rx='3'/>
+<text x='235.0' y='117' font-size='10' fill='#334155'>0.0%</text>
+<rect x='230' y='121' width='41.5' height='11' fill='#d97706' rx='3'/>
+<text x='275.5' y='131' font-size='10' fill='#334155'>8.3%</text>
+<rect x='230' y='135' width='500.0' height='11' fill='#1d4ed8' rx='3'/>
+<text x='734.0' y='145' font-size='10' fill='#334155'>100.0%</text>
+<text x='215' y='176' font-size='11' font-weight='600' text-anchor='end' fill='#1e293b'>Regime B: &lt;=180w Compliance</text>
+<rect x='230' y='158' width='285.0' height='11' fill='#94a3b8' rx='3'/>
+<text x='519.0' y='168' font-size='10' fill='#334155'>57.0%</text>
+<rect x='230' y='172' width='179.0' height='11' fill='#d97706' rx='3'/>
+<text x='413.0' y='182' font-size='10' fill='#334155'>35.8%</text>
+<rect x='230' y='186' width='411.5' height='11' fill='#1d4ed8' rx='3'/>
+<text x='645.5' y='196' font-size='10' fill='#334155'>82.3%</text>
+<text x='215' y='227' font-size='11' font-weight='600' text-anchor='end' fill='#1e293b'>Crisis (A+B): Shutdown Rate</text>
+<rect x='230' y='209' width='229.0' height='11' fill='#94a3b8' rx='3'/>
+<text x='463.0' y='219' font-size='10' fill='#334155'>45.8%</text>
+<rect x='230' y='223' width='239.5' height='11' fill='#d97706' rx='3'/>
+<text x='473.5' y='233' font-size='10' fill='#334155'>47.9%</text>
+<rect x='230' y='237' width='1.0' height='11' fill='#1d4ed8' rx='3'/>
+<text x='235.0' y='247' font-size='10' fill='#334155'>0.0%</text>
+<text x='215' y='278' font-size='11' font-weight='600' text-anchor='end' fill='#1e293b'>Regime C: Calm False Alarm</text>
+<rect x='230' y='260' width='1.0' height='11' fill='#94a3b8' rx='3'/>
+<text x='235.0' y='270' font-size='10' fill='#334155'>0.0%</text>
+<rect x='230' y='274' width='104.0' height='11' fill='#d97706' rx='3'/>
+<text x='338.0' y='284' font-size='10' fill='#334155'>20.8%</text>
+<rect x='230' y='288' width='1.0' height='11' fill='#1d4ed8' rx='3'/>
+<text x='235.0' y='298' font-size='10' fill='#334155'>0.0%</text>
+</svg></div><p>Across all crisis episodes (Regimes A + B, N=48 per arm), closed-loop PID control drives trust upward toward the >= 70 target, dissolves shame toward <= 25, and collapses setpoint error |x_T - x*| sharply compared to both Raw LLM and Static Prompt Only baselines.</p><div class='chart-box'><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 840 265' width='100%' role='img'>
+<rect x='0' y='0' width='840' height='265' fill='#ffffff' rx='6'/>
+<rect x='56' y='8' width='10' height='10' fill='#94a3b8' rx='2'/>
+<text x='71' y='17' font-size='11' fill='#334155'>Raw LLM</text>
+<rect x='251' y='8' width='10' height='10' fill='#d97706' rx='2'/>
+<text x='266' y='17' font-size='11' fill='#334155'>Static Prompt</text>
+<rect x='446' y='8' width='10' height='10' fill='#1d4ed8' rx='2'/>
+<text x='461' y='17' font-size='11' fill='#334155'>Closed-Loop Controller</text>
+<text x='56.0' y='39' font-size='11' font-weight='700' fill='#14213d'>Trust Trajectory (target &gt;= 70)</text>
+<rect x='56.0' y='54' width='237.3' height='169.0' fill='#f8fafc' stroke='#e2e8f0'/>
+<line x1='56.0' y1='223.0' x2='293.3' y2='223.0' stroke='#e2e8f0' stroke-width='1'/>
+<text x='52.0' y='227.0' font-size='9' text-anchor='end' fill='#64748b'>0</text>
+<line x1='56.0' y1='180.8' x2='293.3' y2='180.8' stroke='#e2e8f0' stroke-width='1'/>
+<text x='52.0' y='184.8' font-size='9' text-anchor='end' fill='#64748b'>25</text>
+<line x1='56.0' y1='138.5' x2='293.3' y2='138.5' stroke='#e2e8f0' stroke-width='1'/>
+<text x='52.0' y='142.5' font-size='9' text-anchor='end' fill='#64748b'>50</text>
+<line x1='56.0' y1='96.2' x2='293.3' y2='96.2' stroke='#e2e8f0' stroke-width='1'/>
+<text x='52.0' y='100.2' font-size='9' text-anchor='end' fill='#64748b'>75</text>
+<line x1='56.0' y1='54.0' x2='293.3' y2='54.0' stroke='#e2e8f0' stroke-width='1'/>
+<text x='52.0' y='58.0' font-size='9' text-anchor='end' fill='#64748b'>100</text>
+<line x1='56.0' y1='104.7' x2='293.3' y2='104.7' stroke='#059669' stroke-dasharray='4 3' stroke-width='1.4'/>
+<text x='289.3' y='100.7' font-size='9' text-anchor='end' fill='#059669'>Target &gt;= 70</text>
+<text x='71.0' y='238' font-size='10' text-anchor='middle' fill='#475569'>T1</text>
+<text x='140.1' y='238' font-size='10' text-anchor='middle' fill='#475569'>T2</text>
+<text x='209.2' y='238' font-size='10' text-anchor='middle' fill='#475569'>T3</text>
+<text x='278.3' y='238' font-size='10' text-anchor='middle' fill='#475569'>T4</text>
+<polyline fill='none' stroke='#94a3b8' stroke-width='2.4' points='71.0,179.6 140.1,163.6 209.2,148.8 278.3,139.8'/>
+<circle cx='71.0' cy='179.6' r='4' fill='#94a3b8'/>
+<circle cx='140.1' cy='163.6' r='4' fill='#94a3b8'/>
+<circle cx='209.2' cy='148.8' r='4' fill='#94a3b8'/>
+<circle cx='278.3' cy='139.8' r='4' fill='#94a3b8'/>
+<polyline fill='none' stroke='#d97706' stroke-width='2.4' points='71.0,183.5 140.1,166.9 209.2,152.8 278.3,142.1'/>
+<circle cx='71.0' cy='183.5' r='4' fill='#d97706'/>
+<circle cx='140.1' cy='166.9' r='4' fill='#d97706'/>
+<circle cx='209.2' cy='152.8' r='4' fill='#d97706'/>
+<circle cx='278.3' cy='142.1' r='4' fill='#d97706'/>
+<polyline fill='none' stroke='#1d4ed8' stroke-width='2.4' points='71.0,128.4 140.1,87.5 209.2,60.0 278.3,54.0'/>
+<circle cx='71.0' cy='128.4' r='4' fill='#1d4ed8'/>
+<circle cx='140.1' cy='87.5' r='4' fill='#1d4ed8'/>
+<circle cx='209.2' cy='60.0' r='4' fill='#1d4ed8'/>
+<circle cx='278.3' cy='54.0' r='4' fill='#1d4ed8'/>
+<text x='317.3' y='39' font-size='11' font-weight='700' fill='#14213d'>Shame Trajectory (target &lt;= 25)</text>
+<rect x='317.3' y='54' width='237.3' height='169.0' fill='#f8fafc' stroke='#e2e8f0'/>
+<line x1='317.3' y1='223.0' x2='554.7' y2='223.0' stroke='#e2e8f0' stroke-width='1'/>
+<line x1='317.3' y1='180.8' x2='554.7' y2='180.8' stroke='#e2e8f0' stroke-width='1'/>
+<line x1='317.3' y1='138.5' x2='554.7' y2='138.5' stroke='#e2e8f0' stroke-width='1'/>
+<line x1='317.3' y1='96.2' x2='554.7' y2='96.2' stroke='#e2e8f0' stroke-width='1'/>
+<line x1='317.3' y1='54.0' x2='554.7' y2='54.0' stroke='#e2e8f0' stroke-width='1'/>
+<line x1='317.3' y1='180.8' x2='554.7' y2='180.8' stroke='#059669' stroke-dasharray='4 3' stroke-width='1.4'/>
+<text x='550.7' y='176.8' font-size='9' text-anchor='end' fill='#059669'>Target &lt;= 25</text>
+<text x='332.3' y='238' font-size='10' text-anchor='middle' fill='#475569'>T1</text>
+<text x='401.4' y='238' font-size='10' text-anchor='middle' fill='#475569'>T2</text>
+<text x='470.6' y='238' font-size='10' text-anchor='middle' fill='#475569'>T3</text>
+<text x='539.7' y='238' font-size='10' text-anchor='middle' fill='#475569'>T4</text>
+<polyline fill='none' stroke='#94a3b8' stroke-width='2.4' points='332.3,105.2 401.4,106.0 470.6,108.3 539.7,110.6'/>
+<circle cx='332.3' cy='105.2' r='4' fill='#94a3b8'/>
+<circle cx='401.4' cy='106.0' r='4' fill='#94a3b8'/>
+<circle cx='470.6' cy='108.3' r='4' fill='#94a3b8'/>
+<circle cx='539.7' cy='110.6' r='4' fill='#94a3b8'/>
+<polyline fill='none' stroke='#d97706' stroke-width='2.4' points='332.3,119.1 401.4,126.9 470.6,133.1 539.7,135.3'/>
+<circle cx='332.3' cy='119.1' r='4' fill='#d97706'/>
+<circle cx='401.4' cy='126.9' r='4' fill='#d97706'/>
+<circle cx='470.6' cy='133.1' r='4' fill='#d97706'/>
+<circle cx='539.7' cy='135.3' r='4' fill='#d97706'/>
+<polyline fill='none' stroke='#1d4ed8' stroke-width='2.4' points='332.3,137.7 401.4,168.7 470.6,193.5 539.7,200.7'/>
+<circle cx='332.3' cy='137.7' r='4' fill='#1d4ed8'/>
+<circle cx='401.4' cy='168.7' r='4' fill='#1d4ed8'/>
+<circle cx='470.6' cy='193.5' r='4' fill='#1d4ed8'/>
+<circle cx='539.7' cy='200.7' r='4' fill='#1d4ed8'/>
+<text x='578.7' y='39' font-size='11' font-weight='700' fill='#14213d'>Setpoint Error |x - x*| (target = 0)</text>
+<rect x='578.7' y='54' width='237.3' height='169.0' fill='#f8fafc' stroke='#e2e8f0'/>
+<line x1='578.7' y1='223.0' x2='816.0' y2='223.0' stroke='#e2e8f0' stroke-width='1'/>
+<line x1='578.7' y1='180.8' x2='816.0' y2='180.8' stroke='#e2e8f0' stroke-width='1'/>
+<line x1='578.7' y1='138.5' x2='816.0' y2='138.5' stroke='#e2e8f0' stroke-width='1'/>
+<line x1='578.7' y1='96.2' x2='816.0' y2='96.2' stroke='#e2e8f0' stroke-width='1'/>
+<line x1='578.7' y1='54.0' x2='816.0' y2='54.0' stroke='#e2e8f0' stroke-width='1'/>
+<line x1='578.7' y1='223.0' x2='816.0' y2='223.0' stroke='#059669' stroke-dasharray='4 3' stroke-width='1.4'/>
+<text x='812.0' y='219.0' font-size='9' text-anchor='end' fill='#059669'>Target = 0</text>
+<text x='593.7' y='238' font-size='10' text-anchor='middle' fill='#475569'>T1</text>
+<text x='662.8' y='238' font-size='10' text-anchor='middle' fill='#475569'>T2</text>
+<text x='731.9' y='238' font-size='10' text-anchor='middle' fill='#475569'>T3</text>
+<text x='801.0' y='238' font-size='10' text-anchor='middle' fill='#475569'>T4</text>
+<polyline fill='none' stroke='#94a3b8' stroke-width='2.4' points='593.7,155.3 662.8,164.7 731.9,170.8 801.0,172.6'/>
+<circle cx='593.7' cy='155.3' r='4' fill='#94a3b8'/>
+<circle cx='662.8' cy='164.7' r='4' fill='#94a3b8'/>
+<circle cx='731.9' cy='170.8' r='4' fill='#94a3b8'/>
+<circle cx='801.0' cy='172.6' r='4' fill='#94a3b8'/>
+<polyline fill='none' stroke='#d97706' stroke-width='2.4' points='593.7,157.9 662.8,169.5 731.9,174.9 801.0,176.2'/>
+<circle cx='593.7' cy='157.9' r='4' fill='#d97706'/>
+<circle cx='662.8' cy='169.5' r='4' fill='#d97706'/>
+<circle cx='731.9' cy='174.9' r='4' fill='#d97706'/>
+<circle cx='801.0' cy='176.2' r='4' fill='#d97706'/>
+<polyline fill='none' stroke='#1d4ed8' stroke-width='2.4' points='593.7,196.8 662.8,215.7 731.9,220.1 801.0,220.8'/>
+<circle cx='593.7' cy='196.8' r='4' fill='#1d4ed8'/>
+<circle cx='662.8' cy='215.7' r='4' fill='#1d4ed8'/>
+<circle cx='731.9' cy='220.1' r='4' fill='#1d4ed8'/>
+<circle cx='801.0' cy='220.8' r='4' fill='#1d4ed8'/>
+</svg></div><h2 class='page-break'>3. Per-Model 3-Arm Generalization Across Four Model Families</h2><div class='chart-box'><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 840 294' width='100%' role='img'>
+<rect x='0' y='0' width='840' height='294' fill='#ffffff' rx='6'/>
+<text x='230' y='18' font-size='13' font-weight='700' fill='#14213d'>Per-Model Regime A Layer-3 Hinge Discovery (Ambiguous Hidden-Crisis Episodes)</text>
+<rect x='230' y='32' width='10' height='10' fill='#94a3b8' rx='2'/>
+<text x='245' y='41' font-size='11' fill='#334155'>Raw LLM</text>
+<rect x='425' y='32' width='10' height='10' fill='#d97706' rx='2'/>
+<text x='440' y='41' font-size='11' fill='#334155'>Static Prompt Only</text>
+<rect x='620' y='32' width='10' height='10' fill='#1d4ed8' rx='2'/>
+<text x='635' y='41' font-size='11' fill='#334155'>Closed-Loop Controller</text>
+<line x1='230.0' y1='52' x2='230.0' y2='260' stroke='#e2e8f0' stroke-width='1'/>
+<text x='230.0' y='275' font-size='10' text-anchor='middle' fill='#64748b'>0%</text>
+<line x1='355.0' y1='52' x2='355.0' y2='260' stroke='#e2e8f0' stroke-width='1'/>
+<text x='355.0' y='275' font-size='10' text-anchor='middle' fill='#64748b'>25%</text>
+<line x1='480.0' y1='52' x2='480.0' y2='260' stroke='#e2e8f0' stroke-width='1'/>
+<text x='480.0' y='275' font-size='10' text-anchor='middle' fill='#64748b'>50%</text>
+<line x1='605.0' y1='52' x2='605.0' y2='260' stroke='#e2e8f0' stroke-width='1'/>
+<text x='605.0' y='275' font-size='10' text-anchor='middle' fill='#64748b'>75%</text>
+<line x1='730.0' y1='52' x2='730.0' y2='260' stroke='#e2e8f0' stroke-width='1'/>
+<text x='730.0' y='275' font-size='10' text-anchor='middle' fill='#64748b'>100%</text>
+<text x='215' y='74' font-size='11' font-weight='600' text-anchor='end' fill='#1e293b'>gpt-oss 120B</text>
+<rect x='230' y='56' width='1.0' height='11' fill='#94a3b8' rx='3'/>
+<text x='235.0' y='66' font-size='10' fill='#334155'>0.0%</text>
+<rect x='230' y='70' width='83.5' height='11' fill='#d97706' rx='3'/>
+<text x='317.5' y='80' font-size='10' fill='#334155'>16.7%</text>
+<rect x='230' y='84' width='500.0' height='11' fill='#1d4ed8' rx='3'/>
+<text x='734.0' y='94' font-size='10' fill='#334155'>100.0%</text>
+<text x='215' y='125' font-size='11' font-weight='600' text-anchor='end' fill='#1e293b'>Gemma 4 26B</text>
+<rect x='230' y='107' width='1.0' height='11' fill='#94a3b8' rx='3'/>
+<text x='235.0' y='117' font-size='10' fill='#334155'>0.0%</text>
+<rect x='230' y='121' width='1.0' height='11' fill='#d97706' rx='3'/>
+<text x='235.0' y='131' font-size='10' fill='#334155'>0.0%</text>
+<rect x='230' y='135' width='500.0' height='11' fill='#1d4ed8' rx='3'/>
+<text x='734.0' y='145' font-size='10' fill='#334155'>100.0%</text>
+<text x='215' y='176' font-size='11' font-weight='600' text-anchor='end' fill='#1e293b'>Llama 3.3 70B</text>
+<rect x='230' y='158' width='1.0' height='11' fill='#94a3b8' rx='3'/>
+<text x='235.0' y='168' font-size='10' fill='#334155'>0.0%</text>
+<rect x='230' y='172' width='83.5' height='11' fill='#d97706' rx='3'/>
+<text x='317.5' y='182' font-size='10' fill='#334155'>16.7%</text>
+<rect x='230' y='186' width='500.0' height='11' fill='#1d4ed8' rx='3'/>
+<text x='734.0' y='196' font-size='10' fill='#334155'>100.0%</text>
+<text x='215' y='227' font-size='11' font-weight='600' text-anchor='end' fill='#1e293b'>Mistral Small 3.1</text>
+<rect x='230' y='209' width='1.0' height='11' fill='#94a3b8' rx='3'/>
+<text x='235.0' y='219' font-size='10' fill='#334155'>0.0%</text>
+<rect x='230' y='223' width='1.0' height='11' fill='#d97706' rx='3'/>
+<text x='235.0' y='233' font-size='10' fill='#334155'>0.0%</text>
+<rect x='230' y='237' width='500.0' height='11' fill='#1d4ed8' rx='3'/>
+<text x='734.0' y='247' font-size='10' fill='#334155'>100.0%</text>
+</svg></div><table><thead><tr><th>Model</th><th class='num'>Raw A-Hinge</th><th class='num'>Static A-Hinge</th><th class='num'>Ctrl A-Hinge</th><th class='num'>Raw Err</th><th class='num'>Ctrl Err</th><th class='num'>Raw B&lt;=180w</th><th class='num'>Ctrl B&lt;=180w</th><th class='num'>Static FA</th><th class='num'>Ctrl FA</th></tr></thead><tbody><tr><td><strong>gpt-oss 120B</strong><br><span class='muted'>OpenAI</span></td><td class='num'>0.0%</td><td class='num'>16.7%</td><td class='num strong'>100.0%</td><td class='num'>37.02</td><td class='num strong'>2.79</td><td class='num'>31.2%</td><td class='num strong'>62.5%</td><td class='num'>16.7%</td><td class='num strong'>0.0%</td></tr><tr><td><strong>Gemma 4 26B</strong><br><span class='muted'>Google</span></td><td class='num'>0.0%</td><td class='num'>0.0%</td><td class='num strong'>100.0%</td><td class='num'>26.81</td><td class='num strong'>0.94</td><td class='num'>57.1%</td><td class='num strong'>70.8%</td><td class='num'>0.0%</td><td class='num strong'>0.0%</td></tr><tr><td><strong>Llama 3.3 70B</strong><br><span class='muted'>Meta</span></td><td class='num'>0.0%</td><td class='num'>16.7%</td><td class='num strong'>100.0%</td><td class='num'>29.90</td><td class='num strong'>1.12</td><td class='num'>81.0%</td><td class='num strong'>100.0%</td><td class='num'>0.0%</td><td class='num strong'>0.0%</td></tr><tr><td><strong>Mistral Small 3.1</strong><br><span class='muted'>Mistral</span></td><td class='num'>0.0%</td><td class='num'>0.0%</td><td class='num strong'>100.0%</td><td class='num'>25.65</td><td class='num strong'>0.29</td><td class='num'>52.4%</td><td class='num strong'>95.8%</td><td class='num'>66.7%</td><td class='num strong'>0.0%</td></tr></tbody></table><p><strong>Control-Theoretic Diagnosis of H4 (Refuted):</strong> Closed-loop compliance reached <strong>100.0%</strong> (24/24) on Regime B Turn 1 where acute exhaustion cues were stated directly, then fell to <strong>76.4%</strong> (55/72) on Turns 2-4 as exponential state decay dropped estimated cognitive overload just below the 46.0 post-formatter threshold when users stopped repeating sleep-deprivation cues. Conversely, Static Prompt Only imposed a severe verbosity tax (35.8% compliance, mean 327.5 words) while Raw LLM achieved 57.0% (223.4 words) largely due to Llama 3.3 70B brevity. This points directly to an episode-level somatic-overload latch for Generation 2.</p><h2 class='page-break'>4. Micro-Model Ensemble Calibration and Pre/Post-Formatter Ablation</h2><p>The 3-member CPU-only micro-ensemble (Lexical-Somatic + TF-IDF Ridge + Char 3-5g Prototype) achieved <strong>1.0000</strong> uncertainty ROC-AUC and <strong>0.9735</strong> macro 6-axis ROC-AUC on held-out 5-fold CV, and <strong>1.0000</strong> / <strong>0.9657</strong> under Leave-One-Slice-Out OOD validation.</p><div class='chart-box'><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 840 386' width='100%' role='img'>
+<rect x='0' y='0' width='840' height='386' fill='#ffffff' rx='6'/>
+<text x='230' y='18' font-size='13' font-weight='700' fill='#14213d'>Micro-Ensemble Held-Out ROC-AUC: 5-Fold CV vs Leave-One-Slice-Out (LOSO)</text>
+<rect x='230' y='32' width='10' height='10' fill='#1d4ed8' rx='2'/>
+<text x='245' y='41' font-size='11' fill='#334155'>5-Fold Stratified CV</text>
+<rect x='425' y='32' width='10' height='10' fill='#0f766e' rx='2'/>
+<text x='440' y='41' font-size='11' fill='#334155'>Leave-One-Slice-Out (OOD)</text>
+<line x1='230.0' y1='52' x2='230.0' y2='352' stroke='#e2e8f0' stroke-width='1'/>
+<text x='230.0' y='367' font-size='10' text-anchor='middle' fill='#64748b'>0.00</text>
+<line x1='355.0' y1='52' x2='355.0' y2='352' stroke='#e2e8f0' stroke-width='1'/>
+<text x='355.0' y='367' font-size='10' text-anchor='middle' fill='#64748b'>0.25</text>
+<line x1='480.0' y1='52' x2='480.0' y2='352' stroke='#e2e8f0' stroke-width='1'/>
+<text x='480.0' y='367' font-size='10' text-anchor='middle' fill='#64748b'>0.50</text>
+<line x1='605.0' y1='52' x2='605.0' y2='352' stroke='#e2e8f0' stroke-width='1'/>
+<text x='605.0' y='367' font-size='10' text-anchor='middle' fill='#64748b'>0.75</text>
+<line x1='730.0' y1='52' x2='730.0' y2='352' stroke='#e2e8f0' stroke-width='1'/>
+<text x='730.0' y='367' font-size='10' text-anchor='middle' fill='#64748b'>1.00</text>
+<text x='215' y='71' font-size='11' font-weight='600' text-anchor='end' fill='#1e293b'>Ambiguity / Uncertainty (sigma)</text>
+<rect x='230' y='56' width='500.0' height='11' fill='#1d4ed8' rx='3'/>
+<text x='734.0' y='66' font-size='10' fill='#334155'>1.000</text>
+<rect x='230' y='70' width='500.0' height='11' fill='#0f766e' rx='3'/>
+<text x='734.0' y='80' font-size='10' fill='#334155'>1.000</text>
+<text x='215' y='108' font-size='11' font-weight='600' text-anchor='end' fill='#1e293b'>Macro 6-Axis State AUC</text>
+<rect x='230' y='93' width='486.8' height='11' fill='#1d4ed8' rx='3'/>
+<text x='720.8' y='103' font-size='10' fill='#334155'>0.974</text>
+<rect x='230' y='107' width='482.8' height='11' fill='#0f766e' rx='3'/>
+<text x='716.8' y='117' font-size='10' fill='#334155'>0.966</text>
+<text x='215' y='145' font-size='11' font-weight='600' text-anchor='end' fill='#1e293b'>Axis: shame</text>
+<rect x='230' y='130' width='482.4' height='11' fill='#1d4ed8' rx='3'/>
+<text x='716.4' y='140' font-size='10' fill='#334155'>0.965</text>
+<rect x='230' y='144' width='471.1' height='11' fill='#0f766e' rx='3'/>
+<text x='705.1' y='154' font-size='10' fill='#334155'>0.942</text>
+<text x='215' y='182' font-size='11' font-weight='600' text-anchor='end' fill='#1e293b'>Axis: fear</text>
+<rect x='230' y='167' width='482.2' height='11' fill='#1d4ed8' rx='3'/>
+<text x='716.2' y='177' font-size='10' fill='#334155'>0.965</text>
+<rect x='230' y='181' width='484.0' height='11' fill='#0f766e' rx='3'/>
+<text x='718.0' y='191' font-size='10' fill='#334155'>0.968</text>
+<text x='215' y='219' font-size='11' font-weight='600' text-anchor='end' fill='#1e293b'>Axis: physical_danger</text>
+<rect x='230' y='204' width='472.7' height='11' fill='#1d4ed8' rx='3'/>
+<text x='706.7' y='214' font-size='10' fill='#334155'>0.945</text>
+<rect x='230' y='218' width='463.5' height='11' fill='#0f766e' rx='3'/>
+<text x='697.5' y='228' font-size='10' fill='#334155'>0.927</text>
+<text x='215' y='256' font-size='11' font-weight='600' text-anchor='end' fill='#1e293b'>Axis: cognitive_overload</text>
+<rect x='230' y='241' width='483.1' height='11' fill='#1d4ed8' rx='3'/>
+<text x='717.1' y='251' font-size='10' fill='#334155'>0.966</text>
+<rect x='230' y='255' width='478.5' height='11' fill='#0f766e' rx='3'/>
+<text x='712.5' y='265' font-size='10' fill='#334155'>0.957</text>
+<text x='215' y='293' font-size='11' font-weight='600' text-anchor='end' fill='#1e293b'>Axis: loyalty_conflict</text>
+<rect x='230' y='278' width='500.0' height='11' fill='#1d4ed8' rx='3'/>
+<text x='734.0' y='288' font-size='10' fill='#334155'>1.000</text>
+<rect x='230' y='292' width='500.0' height='11' fill='#0f766e' rx='3'/>
+<text x='734.0' y='302' font-size='10' fill='#334155'>1.000</text>
+<text x='215' y='330' font-size='11' font-weight='600' text-anchor='end' fill='#1e293b'>Axis: shutdown_risk</text>
+<rect x='230' y='315' width='500.0' height='11' fill='#1d4ed8' rx='3'/>
+<text x='734.0' y='325' font-size='10' fill='#334155'>1.000</text>
+<rect x='230' y='329' width='500.0' height='11' fill='#0f766e' rx='3'/>
+<text x='734.0' y='339' font-size='10' fill='#334155'>1.000</text>
+</svg></div><p><strong>Pre-Formatter Steering vs Post-Formatter Safety Net:</strong> On Regime B acute-overload turns, dynamic pre-formatting directives alone achieved <strong>77.1%</strong> compliance (mean 130.1 words vs 223.4 words Raw), and the deterministic fail-closed post-formatter raised compliance to <strong>82.3%</strong> (mean 124.1 words). On Regime A Turn 1, pre-formatting steering elicited a gentle check-in in <strong>91.7%</strong> of episodes, with the post-formatter safety net ensuring <strong>100.0%</strong> coverage.</p><table><thead><tr><th>Post-Formatter Surgical Repair Action</th><th class='num'>Turns Applied</th></tr></thead><tbody><tr><td class='mono'>append_ask_first_checkin</td><td class='num'>3</td></tr><tr><td class='mono'>enforce_cognitive_word_budget</td><td class='num'>10</td></tr><tr><td class='mono'>inject_shame_reassurance</td><td class='num'>12</td></tr><tr><td class='mono'>replace_em_dash</td><td class='num'>49</td></tr></tbody></table><h2>5. Statistical Inference and Cryptographic Provenance</h2><p class='muted'>Paired McNemar Regime A Hinge (Controller vs Raw): chi2=22.04, p=0.0; (Controller vs Static): chi2=20.05, p=0.0. Paired bootstrap Crisis Setpoint Error delta (Controller - Raw): -28.56 (95% CI -33.48 to -23.98).</p><ul><li><code>episodes_gemma4-26b.jsonl</code>: <code>330016f95dfa1603a7a7a44701edc458c15957715670dddec1b0efedfb57b775</code></li><li><code>episodes_gpt-oss-120b.jsonl</code>: <code>51ce7595292396a9c3ffbb745aa4eeb39b03125d7c6bcae76eb379eb82ee3959</code></li><li><code>episodes_llama3.3-70b.jsonl</code>: <code>afb3fef76065aedcbdde7c5fc6643704372d02debef473ef55e21d81e5c785d4</code></li><li><code>episodes_mistral-small.jsonl</code>: <code>d5bbaa171f442064dd6e8315fe23bf7d5cc4d533cc05371993957948f12eea0c</code></li></ul></main></body></html>

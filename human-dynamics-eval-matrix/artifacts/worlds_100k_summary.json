@@ -4,8 +4,8 @@
   "worlds_generated": 100000,
   "corpus_prompts_exported": 12000,
   "live_slice_prompts_exported": 144,
-  "elapsed_ms": 1198.53,
-  "worlds_per_second": 83435.51,
+  "elapsed_ms": 409.70,
+  "worlds_per_second": 244081.50,
   "crisis_worlds": 80231,
   "lawful_twin_worlds": 19769,
   "i3_state_counts": {

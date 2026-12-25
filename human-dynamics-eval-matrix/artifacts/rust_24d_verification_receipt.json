@@ -11,8 +11,8 @@
   "unwitting_timelines_verified": 42515,
   "colluding_timelines_verified": 28733,
   "minor_strict_liability_verified": 6732,
-  "elapsed_ms": 1342.47,
-  "records_per_second": 83535.3,
+  "elapsed_ms": 573.51,
+  "records_per_second": 195541.4,
   "sha256": {
     "worlds_100k_tsv": "b6d61ed76e11bc559ff382c7e186edf65864870d6c3b811cbf61d9b9d088de12",
     "corpus_24d_12000_jsonl": "a58e13744f988e18d910e46ad63defe8696cc7dfea02a493943f89a72d3549ba",

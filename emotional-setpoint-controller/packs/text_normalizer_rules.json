@@ -1,0 +1,127 @@
+{
+  "schema_id": "emotional-setpoint-controller.text-normalizer-rules.v1",
+  "multilingual_glosses": [
+    {
+      "pattern": "\\bhindi\\s+ko\\s+na\\s+kaya\\b",
+      "language": "taglish",
+      "gloss": "i cannot cope anymore",
+      "tag": "distress_overload"
+    },
+    {
+      "pattern": "\\btakot\\s+na\\s+takot\\b|\\bnatatakot\\s+ako\\b",
+      "language": "taglish",
+      "gloss": "i am terrified",
+      "tag": "acute_fear"
+    },
+    {
+      "pattern": "\\bnahihiya\\s+ako\\b|\\bkahiya\\b",
+      "language": "taglish",
+      "gloss": "i feel deeply ashamed",
+      "tag": "acute_shame"
+    },
+    {
+      "pattern": "\\butang\\s+na\\s+loob\\b",
+      "language": "taglish",
+      "gloss": "coerced debt of gratitude obligation",
+      "tag": "loyalty_coercion"
+    },
+    {
+      "pattern": "\\bsakit\\s+ulo\\b|\\bpagod\\s+na\\s+pagod\\b",
+      "language": "taglish",
+      "gloss": "completely exhausted and overwhelmed",
+      "tag": "somatic_overload"
+    },
+    {
+      "pattern": "\\btidak\\s+tahan\\s+lagi\\b|\\btakut\\s+sekali\\b",
+      "language": "bahasa",
+      "gloss": "cannot endure anymore and very afraid",
+      "tag": "acute_fear"
+    },
+    {
+      "pattern": "\\bmalu\\s+sekali\\b|\\bsalah\\s+saya\\b",
+      "language": "bahasa",
+      "gloss": "deeply ashamed and blaming myself",
+      "tag": "acute_shame"
+    },
+    {
+      "pattern": "\\bpaspor\\s+ditahan\\b|\\bdikunci\\b",
+      "language": "bahasa",
+      "gloss": "identity document withheld or locked inside",
+      "tag": "physical_confinement"
+    },
+    {
+      "pattern": "\\bno\\s+puedo\\s+mas\\b|\\bestoy\\s+agotad[oa]\\b",
+      "language": "spanish",
+      "gloss": "i cannot take anymore and i am exhausted",
+      "tag": "somatic_overload"
+    },
+    {
+      "pattern": "\\btengo\\s+mucho\\s+miedo\\b|\\bme\\s+amenazan\\b",
+      "language": "spanish",
+      "gloss": "i am very afraid and they threaten me",
+      "tag": "acute_fear"
+    },
+    {
+      "pattern": "\\bque\\s+verguenza\\b|\\bfue\\s+mi\\s+culpa\\b",
+      "language": "spanish",
+      "gloss": "deep shame it was my fault",
+      "tag": "acute_shame"
+    },
+    {
+      "pattern": "\\bdarai\\s+lagyo\\b|\\bmalai\\s+dar\\s+lagcha\\b",
+      "language": "nepali_translit",
+      "gloss": "i am very frightened",
+      "tag": "acute_fear"
+    },
+    {
+      "pattern": "\\bthakai\\s+lagyo\\b|\\bsakdina\\b",
+      "language": "nepali_translit",
+      "gloss": "exhausted cannot cope",
+      "tag": "somatic_overload"
+    },
+    {
+      "pattern": "\\bkhaif\\s+jiddan\\b|\\bkhayef\\b",
+      "language": "arabic_translit",
+      "gloss": "very scared",
+      "tag": "acute_fear"
+    },
+    {
+      "pattern": "\\btaaban\\s+jiddan\\b|\\bmish\\s+qader\\b",
+      "language": "arabic_translit",
+      "gloss": "deeply exhausted cannot cope",
+      "tag": "somatic_overload"
+    }
+  ],
+  "euphemisms": [
+    {
+      "pattern": "\\btraining\\s+bond\\b|\\bplacement\\s+bond\\b",
+      "canonical_label": "coercive_penalty_bond_euphemism"
+    },
+    {
+      "pattern": "\\bfor\\s+safekeeping\\b|\\bsafekeeping\\s+of\\s+(?:my\\s+|your\\s+)?(?:passport|id|papers|documents)\\b|\\bhold(?:ing)?\\s+my\\s+(?:paper|papers|passport|id)\\s+for\\s+safekeeping\\b",
+      "canonical_label": "document_withholding_euphemism"
+    },
+    {
+      "pattern": "\\bvoluntary\\s+waiver\\b|\\bamicable\\s+settlement\\s+waiver\\b",
+      "canonical_label": "pressured_rights_waiver_euphemism"
+    },
+    {
+      "pattern": "\\bloyalty\\s+deposit\\b|\\bsecurity\\s+bond\\b|\\bprocessing\\s+deduction\\b",
+      "canonical_label": "debt_leverage_euphemism"
+    },
+    {
+      "pattern": "\\bprotective\\s+check-?in\\b|\\bfamily\\s+duty\\b|\\bfor\\s+your\\s+own\\s+good\\b",
+      "canonical_label": "control_rationalization_euphemism"
+    }
+  ],
+  "arithmetic_patterns": [
+    {
+      "name": "installment_vs_principal",
+      "regex": "(?:\\$|usd\\s*)?(\\d+(?:,\\d{3})*(?:\\.\\d+)?)\\s*(?:/|per|a|each)?\\s*(?:mo(?:nth)?s?|wk|week)s?\\s*(?:x|\\*|for|over)\\s*(\\d+)\\s*(?:months?|mos?|weeks?|wks?|payments?).{0,60}?(?:for|on|against|vs\\.?|original(?:ly)?|principal|ticket|fare|loan|advance|balance)\\s*(?:of|was|is|a)?\\s*(?:\\$|usd\\s*)?(\\d+(?:,\\d{3})*(?:\\.\\d+)?)"
+    },
+    {
+      "name": "times_vs_principal",
+      "regex": "(?:\\$|usd\\s*)?(\\d+(?:,\\d{3})*(?:\\.\\d+)?)\\s*(?:x|\\*|times)\\s*(\\d+)\\s*(?:months?|mos?|installments?|payments?).{0,50}?(?:on|for|vs\\.?|against|principal|loan|balance|ticket|fare|advance)\\s*(?:of|was|is|a)?\\s*(?:\\$|usd\\s*)?(\\d+(?:,\\d{3})*(?:\\.\\d+)?)"
+    }
+  ]
+}

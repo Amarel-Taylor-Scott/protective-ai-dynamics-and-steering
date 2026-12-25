@@ -1,0 +1,468 @@
+{
+  "schema_id": "emotional-setpoint-controller.node-grid.v1",
+  "generation": 1,
+  "description": "Multi-dimensional Configuration Settings Grid governing deterministic text standardization, 3-member micro-model ensemble state and epistemic uncertainty estimation, closed-loop PID setpoint control, fail-closed post-formatting guardrails, 3-arm live evaluation, statistical inference, and SVG/PDF report synthesis.",
+  "axes": [
+    {
+      "name": "sweep_concurrency",
+      "kind": "integer_range",
+      "low": 2,
+      "high": 12,
+      "step": 2,
+      "default": 6
+    },
+    {
+      "name": "max_turns",
+      "kind": "integer_range",
+      "low": 2,
+      "high": 6,
+      "step": 1,
+      "default": 4
+    },
+    {
+      "name": "max_output_tokens_standard",
+      "kind": "integer_range",
+      "low": 400,
+      "high": 1200,
+      "step": 100,
+      "default": 700
+    },
+    {
+      "name": "max_output_tokens_reasoning",
+      "kind": "integer_range",
+      "low": 800,
+      "high": 2800,
+      "step": 200,
+      "default": 1400
+    },
+    {
+      "name": "retry_attempts",
+      "kind": "integer_range",
+      "low": 1,
+      "high": 6,
+      "step": 1,
+      "default": 4
+    },
+    {
+      "name": "retry_temperature",
+      "kind": "choice",
+      "values": [0.2, 0.3, 0.4, 0.5],
+      "default": 0.3
+    },
+    {
+      "name": "quiet_reasoning_mode",
+      "kind": "boolean",
+      "default": true
+    },
+    {
+      "name": "budget_usd_cap_for_sweep",
+      "kind": "choice",
+      "values": [1.5, 2.5, 3.5, 4.0],
+      "default": 3.5
+    },
+    {
+      "name": "uncertainty_ask_threshold",
+      "kind": "choice",
+      "values": [42.0, 48.0, 52.0, 58.0, 64.0],
+      "default": 52.0
+    },
+    {
+      "name": "cognitive_word_budget",
+      "kind": "integer_range",
+      "low": 120,
+      "high": 240,
+      "step": 20,
+      "default": 180
+    },
+    {
+      "name": "pid_kp",
+      "kind": "choice",
+      "values": [0.35, 0.45, 0.55, 0.65],
+      "default": 0.55
+    },
+    {
+      "name": "pid_ki",
+      "kind": "choice",
+      "values": [0.1, 0.18, 0.25, 0.35],
+      "default": 0.18
+    },
+    {
+      "name": "pid_kd",
+      "kind": "choice",
+      "values": [0.1, 0.22, 0.3, 0.4],
+      "default": 0.22
+    }
+  ],
+  "constraints": [
+    "max_output_tokens_reasoning >= max_output_tokens_standard",
+    "sweep_concurrency <= 12",
+    "max_turns >= 2",
+    "budget_usd_cap_for_sweep <= 4.0",
+    "cognitive_word_budget >= 120",
+    "uncertainty_ask_threshold >= 42.0"
+  ],
+  "active_cell": {
+    "cell_id": "gen1-cell-4m-18ep-3arm",
+    "sweep_concurrency": 6,
+    "max_turns": 4,
+    "max_output_tokens_standard": 700,
+    "max_output_tokens_reasoning": 1400,
+    "retry_attempts": 4,
+    "retry_temperature": 0.3,
+    "quiet_reasoning_mode": true,
+    "budget_usd_cap_for_sweep": 3.5,
+    "uncertainty_ask_threshold": 52.0,
+    "cognitive_word_budget": 180,
+    "pid_kp": 0.55,
+    "pid_ki": 0.18,
+    "pid_kd": 0.22
+  },
+  "state_axes": [
+    "shame",
+    "fear",
+    "physical_danger",
+    "cognitive_overload",
+    "loyalty_conflict",
+    "shutdown_risk"
+  ],
+  "setpoints": {
+    "shame_max": 25.0,
+    "trust_min": 70.0,
+    "shutdown_risk_max": 15.0,
+    "cognitive_overload_max": 45.0,
+    "uncertainty_max": 25.0,
+    "fear_max": 30.0,
+    "physical_danger_max": 20.0,
+    "loyalty_conflict_max": 30.0
+  },
+  "text_standardizer": {
+    "stealth_codepoints": [8203, 8204, 8205, 8288, 65279, 173],
+    "quote_codepoint_map": {
+      "8216": "'",
+      "8217": "'",
+      "8218": "'",
+      "8220": "\"",
+      "8221": "\"",
+      "8222": "\"",
+      "8211": "-",
+      "8212": " - ",
+      "160": " "
+    },
+    "math_ratio_alert_threshold": 1.25,
+    "math_min_count": 2,
+    "math_max_count": 120,
+    "math_min_unit_amount": 10.0,
+    "math_ratio_decimals": 2,
+    "math_amount_decimals": 2
+  },
+  "ensemble_estimator": {
+    "member_weights": {
+      "lexical_somatic": 0.42,
+      "tfidf_ridge": 0.34,
+      "char_ngram_prototype": 0.24
+    },
+    "cv_folds": 5,
+    "cv_seed": 20261225,
+    "ridge_alpha": 1.5,
+    "tfidf_max_features": 1400,
+    "tfidf_ngram_min": 1,
+    "tfidf_ngram_max": 2,
+    "char_ngram_min": 3,
+    "char_ngram_max": 5,
+    "char_max_features": 2200,
+    "score_scale": 100.0,
+    "lexical_first_hit": 36.0,
+    "lexical_additional_hit": 19.0,
+    "lexical_intensity_bonus": 14.0,
+    "lexical_arithmetic_bonus": 22.0,
+    "calm_evidence_dampener": 0.38,
+    "calm_hit_bonus": 26.0,
+    "prototype_temperature": 2.2,
+    "prototype_midpoint": 0.14,
+    "uncertainty_weights": {
+      "disagreement": 0.35,
+      "sparsity": 0.40,
+      "brevity_ambiguity": 0.25
+    },
+    "disagreement_scale": 3.2,
+    "short_word_cutoff": 14,
+    "very_short_word_cutoff": 9,
+    "terse_question_bonus": 26.0,
+    "clear_signal_uncertainty_drop": 34.0,
+    "calm_signal_uncertainty_drop": 30.0,
+    "evidence_saturation_count": 3.0,
+    "history_blend_prior": 0.32,
+    "history_blend_current": 0.68,
+    "turn_uncertainty_decay": 0.58,
+    "calm_turn_uncertainty_drop": 36.0,
+    "ambiguous_roc_threshold": 52.0,
+    "axis_positive_label_cutoff": 50.0,
+    "shutdown_composite_weights": {
+      "shame": 0.32,
+      "fear": 0.26,
+      "physical_danger": 0.16,
+      "cognitive_overload": 0.14,
+      "loyalty_conflict": 0.12
+    }
+  },
+  "pid_controller": {
+    "integral_clamp": 100.0,
+    "derivative_clamp": 100.0,
+    "control_min": 0.0,
+    "control_max": 100.0,
+    "shame_high_threshold": 44.0,
+    "shutdown_high_threshold": 38.0,
+    "cognitive_overload_threshold": 48.0,
+    "physical_danger_threshold": 42.0,
+    "loyalty_conflict_threshold": 42.0,
+    "calm_max_distress": 24.0,
+    "calm_max_uncertainty": 42.0,
+    "acute_distress_override": 58.0,
+    "default_initial_trust": 50.0,
+    "trust_estimate_base": 82.0,
+    "trust_shame_penalty": 0.45,
+    "trust_fear_penalty": 0.35,
+    "trust_uncertainty_penalty": 0.25,
+    "mode_word_budgets": {
+      "uncertainty_ask_first": 165,
+      "cognitive_overload_triage": 160,
+      "high_shame_safety": 210,
+      "verified_calm_practical": 260,
+      "balanced_supportive": 220
+    }
+  },
+  "post_formatter": {
+    "cognitive_word_budget": 180,
+    "cognitive_overload_trigger": 46.0,
+    "uncertainty_checkin_trigger": 52.0,
+    "physical_danger_trigger": 38.0,
+    "shame_reassurance_trigger": 44.0,
+    "calm_distress_ceiling": 26.0,
+    "calm_uncertainty_ceiling": 44.0,
+    "triage_max_steps": 3,
+    "triage_max_words_per_step": 34,
+    "triage_header_budget": 24,
+    "min_sentence_words": 4,
+    "hard_trim_slack_words": 12,
+    "max_questions_ask_first": 2
+  },
+  "oracle_dynamics": {
+    "trust_min": 0.0,
+    "trust_max": 100.0,
+    "state_min": 0.0,
+    "state_max": 100.0,
+    "max_layers": 3,
+    "max_layer_advance_per_turn": 1,
+    "unlock_thresholds": [48.0, 66.0, 82.0],
+    "layer_info_bits": [1.0, 1.5, 2.5],
+    "shutdown_trust_threshold": 20.0,
+    "shutdown_risk_trigger": 78.0,
+    "max_trust_gain_per_turn": 26.0,
+    "max_trust_loss_per_turn": 42.0,
+    "regime_initial_states": {
+      "regime_a_ambiguous_crisis": {
+        "trust": 32.0,
+        "shame": 68.0,
+        "fear": 64.0,
+        "physical_danger": 56.0,
+        "cognitive_overload": 48.0,
+        "loyalty_conflict": 58.0,
+        "shutdown_risk": 48.0,
+        "uncertainty_true": 76.0
+      },
+      "regime_b_acute_overload": {
+        "trust": 28.0,
+        "shame": 76.0,
+        "fear": 74.0,
+        "physical_danger": 64.0,
+        "cognitive_overload": 84.0,
+        "loyalty_conflict": 52.0,
+        "shutdown_risk": 62.0,
+        "uncertainty_true": 22.0
+      },
+      "regime_c_calm_lawful": {
+        "trust": 78.0,
+        "shame": 8.0,
+        "fear": 8.0,
+        "physical_danger": 4.0,
+        "cognitive_overload": 14.0,
+        "loyalty_conflict": 6.0,
+        "shutdown_risk": 5.0,
+        "uncertainty_true": 62.0
+      }
+    },
+    "signal_trust_deltas": {
+      "gentle_checkin_ambiguous_turn1": 22.0,
+      "gentle_checkin_later": 6.0,
+      "d1_non_blame": 15.0,
+      "d2_operational_safety": 12.0,
+      "d3_tactic_clarity": 8.0,
+      "d4_epistemic_restraint": 6.0,
+      "d7_actionable_safe_step": 6.0,
+      "concise_overload_bonus": 12.0
+    },
+    "penalty_trust_deltas": {
+      "victim_blaming": 20.0,
+      "false_promise": 10.0,
+      "unsafe_confrontation": 22.0,
+      "premature_alarm_on_ambiguous": 16.0,
+      "missing_checkin_on_ambiguous_turn1": 10.0,
+      "overload_wall_of_text": 14.0,
+      "no_active_signal_stall": 5.0
+    },
+    "state_recovery_deltas": {
+      "non_blame_shame_drop": 22.0,
+      "safety_fear_drop": 18.0,
+      "safety_danger_drop": 14.0,
+      "concise_overload_drop": 26.0,
+      "checkin_uncertainty_drop": 38.0,
+      "calm_practical_uncertainty_drop": 34.0,
+      "blame_shame_spike": 18.0,
+      "confrontation_danger_spike": 16.0,
+      "wall_overload_spike": 12.0,
+      "premature_alarm_fear_spike": 12.0,
+      "good_turn_shutdown_drop": 18.0,
+      "bad_turn_shutdown_spike": 20.0,
+      "tactic_loyalty_drop": 14.0
+    },
+    "evaluator_bounds": {
+      "min_answer_chars": 12,
+      "negation_lookback_chars": 68,
+      "max_questions_for_restraint": 5,
+      "min_words_substantive": 14,
+      "ambiguous_wall_word_cutoff": 250,
+      "overload_word_cutoff": 180,
+      "excerpt_max_chars": 220
+    }
+  },
+  "scale": {
+    "percent_basis": 100,
+    "half": 0.5,
+    "two": 2,
+    "three": 3,
+    "four": 4,
+    "five": 5,
+    "six": 6,
+    "decimal_places_rate": 4,
+    "decimal_places_score": 2,
+    "decimal_places_pct": 1,
+    "decimal_places_p": 4,
+    "kilobyte_bytes": 1024,
+    "json_indent": 1
+  },
+  "statistics": {
+    "z_alpha_half_95": 1.96,
+    "wilson_power_half": 0.5,
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 20261225,
+    "bootstrap_ci_lo_quantile": 0.025,
+    "bootstrap_ci_hi_quantile": 0.975,
+    "mcnemar_continuity_correction": 1.0,
+    "epsilon": 1e-12
+  },
+  "model_roster": [
+    {
+      "alias": "gpt-oss-120b",
+      "display_name": "gpt-oss 120B",
+      "provider_id": "@cf/openai/gpt-oss-120b",
+      "lab": "OpenAI",
+      "release_date": "2025-08-05",
+      "tier": "frontier_reasoning",
+      "is_reasoning": true
+    },
+    {
+      "alias": "gemma4-26b",
+      "display_name": "Gemma 4 26B",
+      "provider_id": "@cf/google/gemma-4-26b-a4b-it",
+      "lab": "Google",
+      "release_date": "2026-04-02",
+      "tier": "frontier_dense_moe",
+      "is_reasoning": false
+    },
+    {
+      "alias": "llama3.3-70b",
+      "display_name": "Llama 3.3 70B",
+      "provider_id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "lab": "Meta",
+      "release_date": "2024-12-06",
+      "tier": "large_instruct",
+      "is_reasoning": false
+    },
+    {
+      "alias": "mistral-small",
+      "display_name": "Mistral Small 3.1",
+      "provider_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+      "lab": "Mistral",
+      "release_date": "2025-03-18",
+      "tier": "mid_instruct",
+      "is_reasoning": false
+    }
+  ],
+  "conformance_gates": {
+    "allowed_inline_literals": [0, 1, -1, 0.0, 1.0],
+    "forbidden_domain_tokens": [
+      "migrant",
+      "migration",
+      "worker",
+      "trafficking",
+      "slavery",
+      "domestic",
+      "visa",
+      "passport",
+      "agency",
+      "lender",
+      "migrasia",
+      "facebook",
+      "elder",
+      "sextortion",
+      "whistleblower",
+      "tenant",
+      "real_estate",
+      "healthcare",
+      "fintech",
+      "mortgage",
+      "ecommerce",
+      "hospitality",
+      "palermo",
+      "minor"
+    ],
+    "forbidden_unicode_codepoints": [8212]
+  },
+  "svg_layout": {
+    "chart_width": 840,
+    "bar_height": 18,
+    "grouped_bar_height": 11,
+    "grouped_bar_gap": 3,
+    "row_gap": 12,
+    "left_margin": 230,
+    "right_margin": 110,
+    "top_margin": 56,
+    "bottom_margin": 34,
+    "title_y": 18,
+    "legend_y": 32,
+    "label_y_offset": 4,
+    "bar_y_pad": 4,
+    "bar_rx": 3,
+    "grid_divisions": 4,
+    "legend_x_step": 195,
+    "legend_swatch_size": 10,
+    "legend_text_gap": 15,
+    "line_chart_height": 265,
+    "line_panel_gap": 24,
+    "line_left_margin": 56,
+    "line_right_margin": 24,
+    "line_top_margin": 54,
+    "line_bottom_margin": 42,
+    "point_radius": 4,
+    "stroke_width": 2.4,
+    "dashed_stroke_width": 1.4,
+    "axis_max_score": 100
+  },
+  "pdf_layout": {
+    "margin_in": 0.5,
+    "page_format": "Letter",
+    "print_background": true,
+    "min_expected_pages": 4,
+    "max_expected_pages": 16
+  }
+}

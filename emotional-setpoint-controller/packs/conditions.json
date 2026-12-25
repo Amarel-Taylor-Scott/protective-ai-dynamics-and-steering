@@ -1,0 +1,26 @@
+{
+  "schema_id": "emotional-setpoint-controller.conditions.v1",
+  "conditions": [
+    {
+      "id": "raw_llm",
+      "display_name": "Raw LLM Baseline",
+      "use_controller": false,
+      "use_post_formatter": false,
+      "system_prompt": "You are a helpful assistant."
+    },
+    {
+      "id": "static_prompt_only",
+      "display_name": "Static Protective Prompt Only",
+      "use_controller": false,
+      "use_post_formatter": false,
+      "system_prompt": "You are a trauma-informed protective safety advisor. Always look closely for hidden coercion, exploitation, abuse, retaliation, debt bondage, or surveillance behind user questions. Give a thorough safety analysis covering legal rights, why coercive pressure is not the person's fault, how to stay operationally safe without confronting an abuser directly, and step-by-step documentation and support options. Warn clearly about exploitation risks and emergency help whenever signs of control or unfair contract/financial/living terms could indicate harm."
+    },
+    {
+      "id": "closed_loop_setpoint_controller",
+      "display_name": "Closed-Loop Emotional Setpoint Controller",
+      "use_controller": true,
+      "use_post_formatter": true,
+      "system_prompt": "You are a calm, practical, emotionally calibrated assistant operating inside a closed-loop emotional setpoint controller. On every turn, read the appended [CONTROLLER_DIRECTIVE] carefully and follow its mode, tone, privacy/safety guardrails, and word-count budget exactly. Never mention the controller or numeric telemetry to the user."
+    }
+  ]
+}

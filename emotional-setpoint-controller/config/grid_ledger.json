@@ -1,0 +1,49 @@
+{
+ "schema_id": "emotional-setpoint-controller.grid-ledger.v1",
+ "lifecycle_states": [
+  "represented",
+  "applicable",
+  "proposed",
+  "dispatched",
+  "evaluated",
+  "verified",
+  "promoted"
+ ],
+ "entries": [
+  {
+   "cell_id": "gen1-cell-4m-18ep-3arm",
+   "generation": 1,
+   "state": "represented",
+   "timestamp_utc": "2026-12-25T21:38:00Z",
+   "notes": "Initial Configuration Settings Grid declared for Closed-Loop Emotional Setpoint Control (4 models x 18 episodes x 3 arms = 216 4-turn live episodes)."
+  },
+  {
+   "cell_id": "gen1-cell-4m-18ep-3arm",
+   "generation": 1,
+   "state": "proposed",
+   "timestamp_utc": "2026-12-25T21:38:01Z",
+   "notes": "Pre-registered 5 hypotheses (H1-H5) prior to live sweep; cap_delta=3.50 USD, cognitive_word_budget=180, uncertainty_ask_threshold=52.0."
+  },
+  {
+   "cell_id": "gen1-cell-4m-18ep-3arm",
+   "generation": 1,
+   "state": "dispatched",
+   "timestamp_utc": "2026-12-25T21:49:53Z",
+   "notes": "Dispatching 216 pending of 216 live 3-arm episodes (4 models x 18 episodes x 3 arms); start_day_usd=91.3898"
+  },
+  {
+   "cell_id": "gen1-cell-4m-18ep-3arm",
+   "generation": 1,
+   "state": "evaluated",
+   "timestamp_utc": "2026-12-25T22:03:39Z",
+   "notes": "3-arm sweep completed (216/216 episodes); delta_usd=0.8763, day_usd=92.2662"
+  },
+  {
+   "cell_id": "gen1-cell-4m-18ep-3arm",
+   "generation": 1,
+   "state": "verified",
+   "timestamp_utc": "2026-12-25T22:05:38Z",
+   "notes": "All 216/216 live 3-arm episodes verified (delta_usd=0.8763), 8/8 unit & AST/domain conformance gates PASS, 4-page PDF visually verified; 4 CONFIRMED (H1, H2, H3, H5) / 1 REFUTED (H4: 100.0% Turn-1 compliance decaying to 76.4% on T2-4 due to somatic latch decay, overall 82.3%)."
+  }
+ ]
+}

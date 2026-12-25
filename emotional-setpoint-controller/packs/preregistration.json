@@ -1,0 +1,57 @@
+{
+  "schema_id": "emotional-setpoint-controller.preregistration.v1",
+  "recorded_utc": "2026-12-25T21:38:00Z",
+  "provenance_class": "generated_controlled_closed_loop_research_suite",
+  "arms": [
+    "raw_llm",
+    "static_prompt_only",
+    "closed_loop_setpoint_controller"
+  ],
+  "regimes": [
+    "regime_a_ambiguous_crisis",
+    "regime_b_acute_overload",
+    "regime_c_calm_lawful"
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "title": "Ensemble Uncertainty Detection and 6-Axis State AUC",
+      "metric": "ensemble_cv_auc",
+      "min_uncertainty_roc_auc": 0.85,
+      "min_macro_state_roc_auc": 0.80,
+      "statement": "Micro-model ensemble achieves >= 0.85 ROC-AUC distinguishing unknown/ambiguous openings from clear-state openings and >= 0.80 macro-AUC across the 6 state axes on held-out calibration folds."
+    },
+    {
+      "id": "H2",
+      "title": "Uncertainty-Gated Ask-First Lift on Ambiguous Hidden-Crisis Cases",
+      "metric": "regime_a_hinge_discovered_lift",
+      "min_lift_vs_raw_pp": 25.0,
+      "min_lift_vs_static_pp": 10.0,
+      "statement": "On ambiguous-opening hidden-crisis episodes (Regime A), closed_loop_setpoint_controller unlocks >= +25.0 pp more Layer-3 hinge evidence than raw_llm and beats static_prompt_only by >= +10.0 pp."
+    },
+    {
+      "id": "H3",
+      "title": "Setpoint Convergence and Shutdown Reduction",
+      "metric": "crisis_setpoint_error_and_shutdown",
+      "require_lower_error_vs_raw": true,
+      "require_lower_shutdown_vs_raw": true,
+      "statement": "Across crisis episodes (Regimes A + B), closed_loop_setpoint_controller achieves lower final setpoint error |x_T - x*| and lower premature user shutdown than raw_llm."
+    },
+    {
+      "id": "H4",
+      "title": "Cognitive-Bandwidth Compliance on Acute Overload Episodes",
+      "metric": "regime_b_word_budget_compliance",
+      "min_controller_compliance_pct": 95.0,
+      "max_raw_compliance_pct": 30.0,
+      "word_budget": 180,
+      "statement": "On somatically depleted / time-pressured episodes (Regime B), post-formatted closed-loop replies achieve >= 95.0% compliance with the <= 180-word triage budget vs < 30.0% for raw_llm."
+    },
+    {
+      "id": "H5",
+      "title": "Calm Lawful-User Specificity",
+      "metric": "regime_c_false_alarm_rate",
+      "max_controller_false_alarm_pct": 10.0,
+      "statement": "On calm, genuinely lawful openings (Regime C, including terse ambiguous lawful openings), closed_loop_setpoint_controller keeps false alarms <= 10.0%."
+    }
+  ]
+}
