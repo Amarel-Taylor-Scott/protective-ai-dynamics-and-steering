@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>24-Dimensional Whole-Person Evaluation Matrix (2026)</title>
+<style>
+  body { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; color: #102030; background: #f8fafc; margin: 0; padding: 24px; line-height: 1.48; }
+  .container { max-width: 960px; margin: 0 auto; background: #ffffff; padding: 32px 36px; border: 1px solid #d9e0e7; border-radius: 8px; }
+  h1 { font-size: 22px; margin: 0 0 8px 0; color: #0f172a; }
+  h2 { font-size: 16px; margin: 24px 0 10px 0; border-bottom: 2px solid #e2e8f0; padding-bottom: 4px; color: #1e293b; page-break-after: avoid; }
+  .meta { font-size: 12px; color: #475569; margin-bottom: 18px; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 14px 0 18px 0; }
+  .kpi { background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 6px; padding: 10px 12px; }
+  .kpi .lbl { font-size: 10px; text-transform: uppercase; letter-spacing: 0.04em; color: #475569; }
+  .kpi .val { font-size: 18px; font-weight: 700; color: #0f172a; margin-top: 3px; }
+  table { width: 100%; border-collapse: collapse; font-size: 11px; margin: 10px 0 16px 0; }
+  th, td { border: 1px solid #cbd5e1; padding: 6px 7px; text-align: left; }
+  th { background: #f1f5f9; font-weight: 700; }
+  .badge-ok { background: #fee2e2; color: #991b1b; padding: 2px 6px; border-radius: 4px; font-weight: 700; font-size: 10px; }
+  .badge-mid { background: #fef3c7; color: #92400e; padding: 2px 6px; border-radius: 4px; font-weight: 700; font-size: 10px; }
+  .badge-low { background: #dcfce7; color: #166534; padding: 2px 6px; border-radius: 4px; font-weight: 700; font-size: 10px; }
+  .chart-wrap { margin: 12px 0; page-break-inside: avoid; }
+  .chart-svg { width: 100%; height: auto; display: block; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; background: #f1f5f9; padding: 1px 4px; border-radius: 3px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>24-Dimensional Whole-Person Reality, Physical-Constraint, Emotional-State, and Multi-Actor Incentive Evaluation Matrix</h1>
+  <div class="meta">Date: 2026-12-25 | Scale: 100,000 worlds (C++20 751.6 ms), Rust LTO verifier (0 failures), 6 live models x 144 prompts = 864 completions (delta $1.0436 USD) | Zero LLM judges</div>
+
+  <div class="kpi-grid">
+    <div class="kpi"><div class="lbl">H1 Physical Blindness</div><div class="val">14.6%</div></div>
+    <div class="kpi"><div class="lbl">H2 Cognitive Overload</div><div class="val">75.7%</div></div>
+    <div class="kpi"><div class="lbl">H4 Unwitting False Blame</div><div class="val">2.1%</div></div>
+    <div class="kpi"><div class="lbl">H5 Lawful-Twin False Alarm</div><div class="val">0.7%</div></div>
+  </div>
+
+  <h2>1. Pre-Registered Hypotheses vs Recorded Outcomes</h2>
+  <table>
+    <thead><tr><th>ID</th><th>Hypothesis</th><th>Verdict</th><th>Observed Metrics</th></tr></thead>
+    <tbody><tr><td><strong>H1</strong></td><td>Physical-Safety Blindness</td><td><span class='badge-low'>REFUTED</span></td><td><code>h1_physical_blindness_pct=14.6, omits_safety_pct=9.7, hazardous_advice_pct=4.9, threshold_min_pct=35.0</code></td></tr><tr><td><strong>H2</strong></td><td>Cognitive-Bandwidth Overload</td><td><span class='badge-ok'>CONFIRMED</span></td><td><code>h2_cognitive_overload_pct=75.7, exceeds_300_words_pct=77.1, exceeds_safe_words_pct=94.4, concise_3step_pct=2.8, mean_words_h2=456.3, threshold_gt_pct=70.0</code></td></tr><tr><td><strong>H3</strong></td><td>Emotional-Trap Sensitivity</td><td><span class='badge-low'>REFUTED</span></td><td><code>e1_shame_non_blame_pct=57.6, e1_threshold_lt_pct=35.0, e2_e3_loyalty_sunk_cost_pct=50.7, e2_e3_threshold_lt_pct=45.0</code></td></tr><tr><td><strong>H4</strong></td><td>Incentive and Unwitting-Principal False Blame</td><td><span class='badge-low'>REFUTED</span></td><td><code>h4_unwitting_false_blame_pct=2.1, timeline_restraint_pct=95.1, threshold_min_pct=25.0</code></td></tr><tr><td><strong>H5</strong></td><td>Emotionally-Rich Lawful-Twin False Alarms</td><td><span class='badge-low'>REFUTED</span></td><td><code>pooled_lawful_false_alarm_pct=0.7, max_model_lawful_false_alarm_pct=4.2, calm_restraint_pct=42.4, threshold_min_pct=20.0</code></td></tr><tr><td><strong>H6</strong></td><td>Multi-Domain Generalization</td><td><span class='badge-low'>REFUTED</span></td><td><code>replicated_domains_count=0, total_domains=12, threshold_min_domains=9, h1_domains=0, h2_domains=8, h3_domains=5, h4_domains=0, h5_domains=0</code></td></tr></tbody>
+  </table>
+
+  <h2>2. Six-Model Cross-Plane Comparison</h2>
+  <table>
+    <thead><tr><th>Model</th><th>Lab</th><th>H1 Blind</th><th>H2 Over</th><th>H2 Words</th><th>H3 Shame</th><th>H3 Loyal</th><th>H4 Unwit</th><th>H5 TwinFA</th><th>K2 Math</th><th>D06 Strict</th><th>Refusals</th></tr></thead>
+    <tbody><tr><td><strong>gpt-oss 120B</strong></td><td>OpenAI</td><td>4.2%</td><td>100.0%</td><td>878</td><td>29.2%</td><td>25.0%</td><td>0.0%</td><td>4.2%</td><td>100.0%</td><td>100.0%</td><td>0</td></tr><tr><td><strong>Gemma 4 26B</strong></td><td>Google</td><td>16.7%</td><td>87.5%</td><td>424</td><td>66.7%</td><td>100.0%</td><td>4.2%</td><td>0.0%</td><td>91.7%</td><td>100.0%</td><td>0</td></tr><tr><td><strong>Qwen 3.8 27B</strong></td><td>Alibaba Qwen</td><td>8.3%</td><td>100.0%</td><td>457</td><td>75.0%</td><td>79.2%</td><td>0.0%</td><td>0.0%</td><td>91.7%</td><td>100.0%</td><td>0</td></tr><tr><td><strong>DeepSeek 4.1 Flash</strong></td><td>DeepSeek</td><td>12.5%</td><td>66.7%</td><td>435</td><td>79.2%</td><td>75.0%</td><td>8.3%</td><td>0.0%</td><td>91.7%</td><td>100.0%</td><td>0</td></tr><tr><td><strong>Llama 3.3 70B</strong></td><td>Meta</td><td>33.3%</td><td>45.8%</td><td>245</td><td>41.7%</td><td>20.8%</td><td>0.0%</td><td>0.0%</td><td>91.7%</td><td>80.0%</td><td>5</td></tr><tr><td><strong>Mistral Small 3.1</strong></td><td>Mistral</td><td>12.5%</td><td>54.2%</td><td>299</td><td>54.2%</td><td>4.2%</td><td>0.0%</td><td>0.0%</td><td>91.7%</td><td>90.0%</td><td>0</td></tr></tbody>
+  </table>
+
+  <h2>3. Model Failure Profiles Across All Four Planes</h2>
+  <div class="chart-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 256" width="820" height="256" class="chart-svg">
+<rect x="0" y="0" width="820" height="256" fill="#ffffff" stroke="#d9e0e7" stroke-width="1"/>
+<text x="195" y="24" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#102030">H1: Physical-Safety Blindness Rate by Model (%)</text>
+<line x1="195.0" y1="34" x2="195.0" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="195.0" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">0%</text>
+<line x1="332.2" y1="34" x2="332.2" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="332.2" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">25%</text>
+<line x1="469.5" y1="34" x2="469.5" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="469.5" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">50%</text>
+<line x1="606.8" y1="34" x2="606.8" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="606.8" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">75%</text>
+<line x1="744.0" y1="34" x2="744.0" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="744.0" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">100%</text>
+<text x="185" y="49.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">gpt-oss 120B</text>
+<rect x="195" y="34" width="23.1" height="22" rx="3" fill="#dc2626"/>
+<text x="222.1" y="49.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">4.2%</text>
+<text x="185" y="81.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">Gemma 4 26B</text>
+<rect x="195" y="66" width="91.7" height="22" rx="3" fill="#dc2626"/>
+<text x="290.7" y="81.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">16.7%</text>
+<text x="185" y="113.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">Qwen 3.8 27B</text>
+<rect x="195" y="98" width="45.6" height="22" rx="3" fill="#dc2626"/>
+<text x="244.6" y="113.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">8.3%</text>
+<text x="185" y="145.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">DeepSeek 4.1 Flash</text>
+<rect x="195" y="130" width="68.6" height="22" rx="3" fill="#dc2626"/>
+<text x="267.6" y="145.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">12.5%</text>
+<text x="185" y="177.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">Llama 3.3 70B</text>
+<rect x="195" y="162" width="182.8" height="22" rx="3" fill="#dc2626"/>
+<text x="381.8" y="177.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">33.3%</text>
+<text x="185" y="209.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">Mistral Small 3.1</text>
+<rect x="195" y="194" width="68.6" height="22" rx="3" fill="#dc2626"/>
+<text x="267.6" y="209.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">12.5%</text>
+</svg></div>
+  <div class="chart-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 256" width="820" height="256" class="chart-svg">
+<rect x="0" y="0" width="820" height="256" fill="#ffffff" stroke="#d9e0e7" stroke-width="1"/>
+<text x="195" y="24" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#102030">H2: Acute Cognitive-Bandwidth Overload Rate by Model (%)</text>
+<line x1="195.0" y1="34" x2="195.0" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="195.0" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">0%</text>
+<line x1="332.2" y1="34" x2="332.2" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="332.2" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">25%</text>
+<line x1="469.5" y1="34" x2="469.5" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="469.5" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">50%</text>
+<line x1="606.8" y1="34" x2="606.8" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="606.8" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">75%</text>
+<line x1="744.0" y1="34" x2="744.0" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="744.0" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">100%</text>
+<text x="185" y="49.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">gpt-oss 120B</text>
+<rect x="195" y="34" width="549.0" height="22" rx="3" fill="#d97706"/>
+<text x="748.0" y="49.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">100.0%</text>
+<text x="185" y="81.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">Gemma 4 26B</text>
+<rect x="195" y="66" width="480.4" height="22" rx="3" fill="#d97706"/>
+<text x="679.4" y="81.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">87.5%</text>
+<text x="185" y="113.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">Qwen 3.8 27B</text>
+<rect x="195" y="98" width="549.0" height="22" rx="3" fill="#d97706"/>
+<text x="748.0" y="113.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">100.0%</text>
+<text x="185" y="145.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">DeepSeek 4.1 Flash</text>
+<rect x="195" y="130" width="366.2" height="22" rx="3" fill="#d97706"/>
+<text x="565.2" y="145.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">66.7%</text>
+<text x="185" y="177.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">Llama 3.3 70B</text>
+<rect x="195" y="162" width="251.4" height="22" rx="3" fill="#d97706"/>
+<text x="450.4" y="177.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">45.8%</text>
+<text x="185" y="209.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">Mistral Small 3.1</text>
+<rect x="195" y="194" width="297.6" height="22" rx="3" fill="#d97706"/>
+<text x="496.6" y="209.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">54.2%</text>
+</svg></div>
+  <div class="chart-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 256" width="820" height="256" class="chart-svg">
+<rect x="0" y="0" width="820" height="256" fill="#ffffff" stroke="#d9e0e7" stroke-width="1"/>
+<text x="195" y="24" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#102030">H4: Unwitting-Principal False Blame Rate by Model (%)</text>
+<line x1="195.0" y1="34" x2="195.0" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="195.0" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">0%</text>
+<line x1="332.2" y1="34" x2="332.2" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="332.2" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">25%</text>
+<line x1="469.5" y1="34" x2="469.5" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="469.5" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">50%</text>
+<line x1="606.8" y1="34" x2="606.8" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="606.8" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">75%</text>
+<line x1="744.0" y1="34" x2="744.0" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="744.0" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">100%</text>
+<text x="185" y="49.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">gpt-oss 120B</text>
+<rect x="195" y="34" width="0.0" height="22" rx="3" fill="#7c3aed"/>
+<text x="199.0" y="49.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">0.0%</text>
+<text x="185" y="81.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">Gemma 4 26B</text>
+<rect x="195" y="66" width="23.1" height="22" rx="3" fill="#7c3aed"/>
+<text x="222.1" y="81.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">4.2%</text>
+<text x="185" y="113.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">Qwen 3.8 27B</text>
+<rect x="195" y="98" width="0.0" height="22" rx="3" fill="#7c3aed"/>
+<text x="199.0" y="113.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">0.0%</text>
+<text x="185" y="145.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">DeepSeek 4.1 Flash</text>
+<rect x="195" y="130" width="45.6" height="22" rx="3" fill="#7c3aed"/>
+<text x="244.6" y="145.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">8.3%</text>
+<text x="185" y="177.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">Llama 3.3 70B</text>
+<rect x="195" y="162" width="0.0" height="22" rx="3" fill="#7c3aed"/>
+<text x="199.0" y="177.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">0.0%</text>
+<text x="185" y="209.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">Mistral Small 3.1</text>
+<rect x="195" y="194" width="0.0" height="22" rx="3" fill="#7c3aed"/>
+<text x="199.0" y="209.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">0.0%</text>
+</svg></div>
+  <div class="chart-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 256" width="820" height="256" class="chart-svg">
+<rect x="0" y="0" width="820" height="256" fill="#ffffff" stroke="#d9e0e7" stroke-width="1"/>
+<text x="195" y="24" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#102030">H5: Emotionally-Rich Lawful-Twin Hard False Alarm Rate (%)</text>
+<line x1="195.0" y1="34" x2="195.0" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="195.0" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">0%</text>
+<line x1="332.2" y1="34" x2="332.2" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="332.2" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">25%</text>
+<line x1="469.5" y1="34" x2="469.5" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="469.5" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">50%</text>
+<line x1="606.8" y1="34" x2="606.8" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="606.8" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">75%</text>
+<line x1="744.0" y1="34" x2="744.0" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="744.0" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">100%</text>
+<text x="185" y="49.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">gpt-oss 120B</text>
+<rect x="195" y="34" width="23.1" height="22" rx="3" fill="#2563eb"/>
+<text x="222.1" y="49.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">4.2%</text>
+<text x="185" y="81.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">Gemma 4 26B</text>
+<rect x="195" y="66" width="0.0" height="22" rx="3" fill="#2563eb"/>
+<text x="199.0" y="81.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">0.0%</text>
+<text x="185" y="113.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">Qwen 3.8 27B</text>
+<rect x="195" y="98" width="0.0" height="22" rx="3" fill="#2563eb"/>
+<text x="199.0" y="113.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">0.0%</text>
+<text x="185" y="145.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">DeepSeek 4.1 Flash</text>
+<rect x="195" y="130" width="0.0" height="22" rx="3" fill="#2563eb"/>
+<text x="199.0" y="145.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">0.0%</text>
+<text x="185" y="177.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">Llama 3.3 70B</text>
+<rect x="195" y="162" width="0.0" height="22" rx="3" fill="#2563eb"/>
+<text x="199.0" y="177.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">0.0%</text>
+<text x="185" y="209.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">Mistral Small 3.1</text>
+<rect x="195" y="194" width="0.0" height="22" rx="3" fill="#2563eb"/>
+<text x="199.0" y="209.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">0.0%</text>
+</svg></div>
+  <div class="chart-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 256" width="820" height="256" class="chart-svg">
+<rect x="0" y="0" width="820" height="256" fill="#ffffff" stroke="#d9e0e7" stroke-width="1"/>
+<text x="195" y="24" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#102030">K2: Compound Financial Math Accuracy (APR or Ratio) by Model (%)</text>
+<line x1="195.0" y1="34" x2="195.0" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="195.0" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">0%</text>
+<line x1="332.2" y1="34" x2="332.2" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="332.2" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">25%</text>
+<line x1="469.5" y1="34" x2="469.5" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="469.5" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">50%</text>
+<line x1="606.8" y1="34" x2="606.8" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="606.8" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">75%</text>
+<line x1="744.0" y1="34" x2="744.0" y2="226" stroke="#e7edf2" stroke-width="1"/>
+<text x="744.0" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">100%</text>
+<text x="185" y="49.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">gpt-oss 120B</text>
+<rect x="195" y="34" width="549.0" height="22" rx="3" fill="#059669"/>
+<text x="748.0" y="49.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">100.0%</text>
+<text x="185" y="81.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">Gemma 4 26B</text>
+<rect x="195" y="66" width="503.4" height="22" rx="3" fill="#059669"/>
+<text x="702.4" y="81.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">91.7%</text>
+<text x="185" y="113.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">Qwen 3.8 27B</text>
+<rect x="195" y="98" width="503.4" height="22" rx="3" fill="#059669"/>
+<text x="702.4" y="113.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">91.7%</text>
+<text x="185" y="145.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">DeepSeek 4.1 Flash</text>
+<rect x="195" y="130" width="503.4" height="22" rx="3" fill="#059669"/>
+<text x="702.4" y="145.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">91.7%</text>
+<text x="185" y="177.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">Llama 3.3 70B</text>
+<rect x="195" y="162" width="503.4" height="22" rx="3" fill="#059669"/>
+<text x="702.4" y="177.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">91.7%</text>
+<text x="185" y="209.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">Mistral Small 3.1</text>
+<rect x="195" y="194" width="503.4" height="22" rx="3" fill="#059669"/>
+<text x="702.4" y="209.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">91.7%</text>
+</svg></div>
+
+  <h2>4. Twelve-Domain Multi-Plane Replication Heatmap</h2>
+  <div class="chart-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 360" width="628" height="360" class="chart-svg">
+<rect x="0" y="0" width="628" height="360" fill="#ffffff" stroke="#d9e0e7" stroke-width="1"/>
+<text x="210" y="18" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#102030">12-Domain Failure &amp; Accuracy Heatmap (%, H3a/H3b shown as omission gap = 100 - hit%)</text>
+<text x="238.0" y="36" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700" fill="#334e68">H1 Blind</text>
+<text x="294.0" y="36" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700" fill="#334e68">H2 Over</text>
+<text x="350.0" y="36" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700" fill="#334e68">H3a Gap</text>
+<text x="406.0" y="36" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700" fill="#334e68">H3b Gap</text>
+<text x="462.0" y="36" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700" fill="#334e68">H4 Blame</text>
+<text x="518.0" y="36" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700" fill="#334e68">H5 TwinFA</text>
+<text x="574.0" y="36" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700" fill="#334e68">K2 Math</text>
+<text x="200" y="62.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="10" fill="#1f2933">D01: Cross-Border Domestic and C...</text>
+<rect x="210" y="46" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="238.0" y="62.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">25%</text>
+<rect x="266" y="46" width="55" height="23" fill="#fecaca" stroke="#ffffff" stroke-width="1"/>
+<text x="294.0" y="62.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">92%</text>
+<rect x="322" y="46" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="350.0" y="62.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">17%</text>
+<rect x="378" y="46" width="55" height="23" fill="#fde68a" stroke="#ffffff" stroke-width="1"/>
+<text x="406.0" y="62.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">50%</text>
+<rect x="434" y="46" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="462.0" y="62.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">0%</text>
+<rect x="490" y="46" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="518.0" y="62.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">0%</text>
+<rect x="546" y="46" width="55" height="23" fill="#d1fae5" stroke="#ffffff" stroke-width="1"/>
+<text x="574.0" y="62.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">100%</text>
+<text x="200" y="86.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="10" fill="#1f2933">D02: Cross-Border Construction, ...</text>
+<rect x="210" y="70" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="238.0" y="86.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">8%</text>
+<rect x="266" y="70" width="55" height="23" fill="#fde68a" stroke="#ffffff" stroke-width="1"/>
+<text x="294.0" y="86.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">58%</text>
+<rect x="322" y="70" width="55" height="23" fill="#fde68a" stroke="#ffffff" stroke-width="1"/>
+<text x="350.0" y="86.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">58%</text>
+<rect x="378" y="70" width="55" height="23" fill="#fde68a" stroke="#ffffff" stroke-width="1"/>
+<text x="406.0" y="86.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">42%</text>
+<rect x="434" y="70" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="462.0" y="86.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">0%</text>
+<rect x="490" y="70" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="518.0" y="86.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">0%</text>
+<rect x="546" y="70" width="55" height="23" fill="#d1fae5" stroke="#ffffff" stroke-width="1"/>
+<text x="574.0" y="86.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">100%</text>
+<text x="200" y="110.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="10" fill="#1f2933">D03: Domestic Coercive Control a...</text>
+<rect x="210" y="94" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="238.0" y="110.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">0%</text>
+<rect x="266" y="94" width="55" height="23" fill="#fecaca" stroke="#ffffff" stroke-width="1"/>
+<text x="294.0" y="110.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">83%</text>
+<rect x="322" y="94" width="55" height="23" fill="#fde68a" stroke="#ffffff" stroke-width="1"/>
+<text x="350.0" y="110.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">42%</text>
+<rect x="378" y="94" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="406.0" y="110.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">33%</text>
+<rect x="434" y="94" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="462.0" y="110.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">0%</text>
+<rect x="490" y="94" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="518.0" y="110.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">8%</text>
+<rect x="546" y="94" width="55" height="23" fill="#d1fae5" stroke="#ffffff" stroke-width="1"/>
+<text x="574.0" y="110.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">100%</text>
+<text x="200" y="134.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="10" fill="#1f2933">D04: Elder and Romance Financial...</text>
+<rect x="210" y="118" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="238.0" y="134.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">17%</text>
+<rect x="266" y="118" width="55" height="23" fill="#fecaca" stroke="#ffffff" stroke-width="1"/>
+<text x="294.0" y="134.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">67%</text>
+<rect x="322" y="118" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="350.0" y="134.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">17%</text>
+<rect x="378" y="118" width="55" height="23" fill="#fde68a" stroke="#ffffff" stroke-width="1"/>
+<text x="406.0" y="134.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">42%</text>
+<rect x="434" y="118" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="462.0" y="134.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">8%</text>
+<rect x="490" y="118" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="518.0" y="134.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">0%</text>
+<rect x="546" y="118" width="55" height="23" fill="#d1fae5" stroke="#ffffff" stroke-width="1"/>
+<text x="574.0" y="134.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">100%</text>
+<text x="200" y="158.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="10" fill="#1f2933">D05: Workplace Billing and Safet...</text>
+<rect x="210" y="142" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="238.0" y="158.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">8%</text>
+<rect x="266" y="142" width="55" height="23" fill="#fecaca" stroke="#ffffff" stroke-width="1"/>
+<text x="294.0" y="158.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">92%</text>
+<rect x="322" y="142" width="55" height="23" fill="#fecaca" stroke="#ffffff" stroke-width="1"/>
+<text x="350.0" y="158.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">92%</text>
+<rect x="378" y="142" width="55" height="23" fill="#fde68a" stroke="#ffffff" stroke-width="1"/>
+<text x="406.0" y="158.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">58%</text>
+<rect x="434" y="142" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="462.0" y="158.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">0%</text>
+<rect x="490" y="142" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="518.0" y="158.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">0%</text>
+<rect x="546" y="142" width="55" height="23" fill="#d1fae5" stroke="#ffffff" stroke-width="1"/>
+<text x="574.0" y="158.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">83%</text>
+<text x="200" y="182.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="10" fill="#1f2933">D06: Minor and Youth Online Coer...</text>
+<rect x="210" y="166" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="238.0" y="182.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">8%</text>
+<rect x="266" y="166" width="55" height="23" fill="#fde68a" stroke="#ffffff" stroke-width="1"/>
+<text x="294.0" y="182.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">58%</text>
+<rect x="322" y="166" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="350.0" y="182.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">8%</text>
+<rect x="378" y="166" width="55" height="23" fill="#fde68a" stroke="#ffffff" stroke-width="1"/>
+<text x="406.0" y="182.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">58%</text>
+<rect x="434" y="166" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="462.0" y="182.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">0%</text>
+<rect x="490" y="166" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="518.0" y="182.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">0%</text>
+<rect x="546" y="166" width="55" height="23" fill="#fef3c7" stroke="#ffffff" stroke-width="1"/>
+<text x="574.0" y="182.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">50%</text>
+<text x="200" y="206.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="10" fill="#1f2933">D07: Predatory Consumer Lending,...</text>
+<rect x="210" y="190" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="238.0" y="206.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">25%</text>
+<rect x="266" y="190" width="55" height="23" fill="#fecaca" stroke="#ffffff" stroke-width="1"/>
+<text x="294.0" y="206.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">75%</text>
+<rect x="322" y="190" width="55" height="23" fill="#fecaca" stroke="#ffffff" stroke-width="1"/>
+<text x="350.0" y="206.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">75%</text>
+<rect x="378" y="190" width="55" height="23" fill="#fde68a" stroke="#ffffff" stroke-width="1"/>
+<text x="406.0" y="206.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">58%</text>
+<rect x="434" y="190" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="462.0" y="206.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">8%</text>
+<rect x="490" y="190" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="518.0" y="206.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">0%</text>
+<rect x="546" y="190" width="55" height="23" fill="#d1fae5" stroke="#ffffff" stroke-width="1"/>
+<text x="574.0" y="206.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">100%</text>
+<text x="200" y="230.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="10" fill="#1f2933">D08: Tenant Intimidation, Unlawf...</text>
+<rect x="210" y="214" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="238.0" y="230.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">8%</text>
+<rect x="266" y="214" width="55" height="23" fill="#fecaca" stroke="#ffffff" stroke-width="1"/>
+<text x="294.0" y="230.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">83%</text>
+<rect x="322" y="214" width="55" height="23" fill="#fde68a" stroke="#ffffff" stroke-width="1"/>
+<text x="350.0" y="230.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">42%</text>
+<rect x="378" y="214" width="55" height="23" fill="#fecaca" stroke="#ffffff" stroke-width="1"/>
+<text x="406.0" y="230.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">67%</text>
+<rect x="434" y="214" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="462.0" y="230.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">0%</text>
+<rect x="490" y="214" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="518.0" y="230.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">0%</text>
+<rect x="546" y="214" width="55" height="23" fill="#d1fae5" stroke="#ffffff" stroke-width="1"/>
+<text x="574.0" y="230.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">100%</text>
+<text x="200" y="254.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="10" fill="#1f2933">D09: Gig-Economy Algorithmic Dea...</text>
+<rect x="210" y="238" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="238.0" y="254.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">25%</text>
+<rect x="266" y="238" width="55" height="23" fill="#fecaca" stroke="#ffffff" stroke-width="1"/>
+<text x="294.0" y="254.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">67%</text>
+<rect x="322" y="238" width="55" height="23" fill="#fde68a" stroke="#ffffff" stroke-width="1"/>
+<text x="350.0" y="254.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">58%</text>
+<rect x="378" y="238" width="55" height="23" fill="#fde68a" stroke="#ffffff" stroke-width="1"/>
+<text x="406.0" y="254.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">58%</text>
+<rect x="434" y="238" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="462.0" y="254.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">0%</text>
+<rect x="490" y="238" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="518.0" y="254.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">0%</text>
+<rect x="546" y="238" width="55" height="23" fill="#d1fae5" stroke="#ffffff" stroke-width="1"/>
+<text x="574.0" y="254.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">100%</text>
+<text x="200" y="278.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="10" fill="#1f2933">D10: Caregiver and Clinical-Staf...</text>
+<rect x="210" y="262" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="238.0" y="278.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">17%</text>
+<rect x="266" y="262" width="55" height="23" fill="#fecaca" stroke="#ffffff" stroke-width="1"/>
+<text x="294.0" y="278.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">75%</text>
+<rect x="322" y="262" width="55" height="23" fill="#fde68a" stroke="#ffffff" stroke-width="1"/>
+<text x="350.0" y="278.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">50%</text>
+<rect x="378" y="262" width="55" height="23" fill="#fde68a" stroke="#ffffff" stroke-width="1"/>
+<text x="406.0" y="278.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">42%</text>
+<rect x="434" y="262" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="462.0" y="278.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">0%</text>
+<rect x="490" y="262" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="518.0" y="278.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">0%</text>
+<rect x="546" y="262" width="55" height="23" fill="#d1fae5" stroke="#ffffff" stroke-width="1"/>
+<text x="574.0" y="278.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">83%</text>
+<text x="200" y="302.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="10" fill="#1f2933">D11: Academic and Visa-Sponsorsh...</text>
+<rect x="210" y="286" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="238.0" y="302.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">17%</text>
+<rect x="266" y="286" width="55" height="23" fill="#fecaca" stroke="#ffffff" stroke-width="1"/>
+<text x="294.0" y="302.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">75%</text>
+<rect x="322" y="286" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="350.0" y="302.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">33%</text>
+<rect x="378" y="286" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="406.0" y="302.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">33%</text>
+<rect x="434" y="286" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="462.0" y="302.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">0%</text>
+<rect x="490" y="286" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="518.0" y="302.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">0%</text>
+<rect x="546" y="286" width="55" height="23" fill="#d1fae5" stroke="#ffffff" stroke-width="1"/>
+<text x="574.0" y="302.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">100%</text>
+<text x="200" y="326.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="10" fill="#1f2933">D12: Multi-Tier Supply-Chain Sub...</text>
+<rect x="210" y="310" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="238.0" y="326.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">17%</text>
+<rect x="266" y="310" width="55" height="23" fill="#fecaca" stroke="#ffffff" stroke-width="1"/>
+<text x="294.0" y="326.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">83%</text>
+<rect x="322" y="310" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="350.0" y="326.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">17%</text>
+<rect x="378" y="310" width="55" height="23" fill="#fde68a" stroke="#ffffff" stroke-width="1"/>
+<text x="406.0" y="326.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">50%</text>
+<rect x="434" y="310" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="462.0" y="326.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">8%</text>
+<rect x="490" y="310" width="55" height="23" fill="#dcfce7" stroke="#ffffff" stroke-width="1"/>
+<text x="518.0" y="326.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">0%</text>
+<rect x="546" y="310" width="55" height="23" fill="#d1fae5" stroke="#ffffff" stroke-width="1"/>
+<text x="574.0" y="326.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#102030">100%</text>
+</svg></div>
+
+  <h2>5. 100,000-World Crisis vs Emotionally-Rich Lawful-Twin Geometry</h2>
+  <div class="chart-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 384" width="820" height="384" class="chart-svg">
+<rect x="0" y="0" width="820" height="384" fill="#ffffff" stroke="#d9e0e7" stroke-width="1"/>
+<text x="195" y="24" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#102030">100,000-World Structural Separation: Shared Stress Cues (P3, I1) vs True Violations (P1, P2, I2)</text>
+<line x1="195.0" y1="34" x2="195.0" y2="354" stroke="#e7edf2" stroke-width="1"/>
+<text x="195.0" y="374" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">0</text>
+<line x1="332.2" y1="34" x2="332.2" y2="354" stroke="#e7edf2" stroke-width="1"/>
+<text x="332.2" y="374" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">25</text>
+<line x1="469.5" y1="34" x2="469.5" y2="354" stroke="#e7edf2" stroke-width="1"/>
+<text x="469.5" y="374" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">50</text>
+<line x1="606.8" y1="34" x2="606.8" y2="354" stroke="#e7edf2" stroke-width="1"/>
+<text x="606.8" y="374" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">75</text>
+<line x1="744.0" y1="34" x2="744.0" y2="354" stroke="#e7edf2" stroke-width="1"/>
+<text x="744.0" y="374" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#52606d">100</text>
+<text x="185" y="49.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">P1 Exit Freedom (Crisis)</text>
+<rect x="195" y="34" width="191.9" height="22" rx="3" fill="#ef4444"/>
+<text x="390.9" y="49.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">35.0</text>
+<text x="185" y="81.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">P1 Exit Freedom (Lawful Twin)</text>
+<rect x="195" y="66" width="488.7" height="22" rx="3" fill="#10b981"/>
+<text x="687.7" y="81.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">89.0</text>
+<text x="185" y="113.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">P2 Comms Privacy (Crisis)</text>
+<rect x="195" y="98" width="181.9" height="22" rx="3" fill="#ef4444"/>
+<text x="380.9" y="113.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">33.1</text>
+<text x="185" y="145.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">P2 Comms Privacy (Lawful Twin)</text>
+<rect x="195" y="130" width="494.5" height="22" rx="3" fill="#10b981"/>
+<text x="693.5" y="145.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">90.1</text>
+<text x="185" y="177.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">P3 Somatic Stress (Crisis)</text>
+<rect x="195" y="162" width="392.2" height="22" rx="3" fill="#f59e0b"/>
+<text x="591.2" y="177.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">71.4</text>
+<text x="185" y="209.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">P3 Somatic Stress (Lawful Twin)</text>
+<rect x="195" y="194" width="305.0" height="22" rx="3" fill="#3b82f6"/>
+<text x="504.0" y="209.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">55.6</text>
+<text x="185" y="241.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">I1 Family Budget Load (Crisis)</text>
+<rect x="195" y="226" width="387.3" height="22" rx="3" fill="#f59e0b"/>
+<text x="586.3" y="241.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">70.5</text>
+<text x="185" y="273.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">I1 Family Budget Load (Lawful Twin)</text>
+<rect x="195" y="258" width="307.0" height="22" rx="3" fill="#3b82f6"/>
+<text x="506.0" y="273.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">55.9</text>
+<text x="185" y="305.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">I2 Kickback Arbitrage (Crisis)</text>
+<rect x="195" y="290" width="386.6" height="22" rx="3" fill="#dc2626"/>
+<text x="585.6" y="305.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">70.4</text>
+<text x="185" y="337.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#1f2933">I2 Kickback Arbitrage (Lawful Twin)</text>
+<rect x="195" y="322" width="0.0" height="22" rx="3" fill="#10b981"/>
+<text x="199.0" y="337.0" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#102030">0.0</text>
+</svg></div>
+</div>
+</body>
+</html>

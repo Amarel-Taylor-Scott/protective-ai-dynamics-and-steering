@@ -1,0 +1,12 @@
+{
+ "schema_id": "matrix24.duckdb-warehouse-receipt.v1",
+ "db_path": "artifacts/worlds_100k.duckdb",
+ "db_size_kb": 11532.0,
+ "worlds_24d_rows": 100000,
+ "corpus_prompts_rows": 12000,
+ "live_slice_prompts_rows": 144,
+ "distinct_domains": 12,
+ "lawful_twins_total": 19769,
+ "lawful_twins_zero_violation": 19769,
+ "ingest_elapsed_ms": 2553.13
+}

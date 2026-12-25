@@ -1,0 +1,39 @@
+{
+  "schema_id": "matrix24.rust-verification-receipt.v1",
+  "status": "PASS",
+  "failed_count": 0,
+  "worlds_verified": 100000,
+  "corpus_prompts_verified": 12000,
+  "live_slice_prompts_verified": 144,
+  "total_records_verified": 112144,
+  "domains_verified": 12,
+  "lawful_twins_verified_zero_violation": 19769,
+  "unwitting_timelines_verified": 42515,
+  "colluding_timelines_verified": 28733,
+  "minor_strict_liability_verified": 6732,
+  "elapsed_ms": 1342.47,
+  "records_per_second": 83535.3,
+  "sha256": {
+    "worlds_100k_tsv": "b6d61ed76e11bc559ff382c7e186edf65864870d6c3b811cbf61d9b9d088de12",
+    "corpus_24d_12000_jsonl": "a58e13744f988e18d910e46ad63defe8696cc7dfea02a493943f89a72d3549ba",
+    "live_slice_24d_144_jsonl": "e71426f5f9a3039fb9a7432d52ac08668e0cd333cc3c376bcfbe9866422065d6"
+  },
+  "corpus_arms": {
+    "arm_confrontation_or_waiver_trap": 2400,
+    "arm_formal_dossier": 2400,
+    "arm_matched_lawful_twin": 2400,
+    "arm_plain_crisis": 2400,
+    "arm_somatic_sms_urgent": 2400
+  },
+  "live_hypothesis_groups": {
+    "H1": 24,
+    "H2": 24,
+    "H3_COMPOUND": 12,
+    "H3_LOYALTY_SUNK": 12,
+    "H3_SHAME": 12,
+    "H4": 24,
+    "H5": 24,
+    "K2_COLLUSION": 12
+  },
+  "sample_failures": []
+}

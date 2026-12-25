@@ -12,6 +12,9 @@ runs/
 *.bin
 bin/
 target/
+human-dynamics-eval-matrix/artifacts/corpus_24d_12000.jsonl
+human-dynamics-eval-matrix/artifacts/worlds_100k.tsv
+human-dynamics-eval-matrix/artifacts/worlds_100k.duckdb
 node_modules/
 .pytest_cache/
 .DS_Store

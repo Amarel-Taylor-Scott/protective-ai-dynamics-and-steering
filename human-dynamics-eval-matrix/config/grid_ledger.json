@@ -1,0 +1,63 @@
+{
+ "schema_id": "matrix24.grid-ledger.v1",
+ "lifecycle_states": [
+  "represented",
+  "applicable",
+  "proposed",
+  "dispatched",
+  "evaluated",
+  "verified",
+  "promoted"
+ ],
+ "entries": [
+  {
+   "cell_id": "gen1-cell-100k-24d-6m-144slice",
+   "generation": 1,
+   "state": "represented",
+   "timestamp_utc": "2026-12-25T21:27:00Z",
+   "notes": "Grid cell declared for 100,000-world 24D C++20 matrix generation, Rust physical/math verification, DuckDB warehousing, and 6-model x 144-prompt live cloud sweep within 3.50 USD delta."
+  },
+  {
+   "cell_id": "gen1-cell-100k-24d-6m-144slice",
+   "generation": 1,
+   "state": "applicable",
+   "timestamp_utc": "2026-12-25T21:27:05Z",
+   "notes": "All ParameterBounds and cross-axis constraints validated; pre-registration authored prior to any cloud model call."
+  },
+  {
+   "cell_id": "gen1-cell-100k-24d-6m-144slice",
+   "generation": 1,
+   "state": "proposed",
+   "timestamp_utc": "2026-12-25T21:27:10Z",
+   "notes": "Ready for native C++20/Rust compilation, 100K world generation, verification, unit-gate validation, and live 864-call sweep."
+  },
+  {
+   "cell_id": "gen1-cell-100k-24d-6m-144slice",
+   "generation": 1,
+   "state": "dispatched",
+   "timestamp_utc": "2026-12-25T21:40:25Z",
+   "notes": "Dispatching 6 models x 144 prompts; start_day_usd=91.0205; prereg_sha256=2293db6dbd34bef326aa240d9ed76098ad68e5c0dae6c9d992a65120c8e7cfa5"
+  },
+  {
+   "cell_id": "gen1-cell-100k-24d-6m-144slice",
+   "generation": 1,
+   "state": "evaluated",
+   "timestamp_utc": "2026-12-25T21:58:06Z",
+   "notes": "Sweep complete; delta_usd=1.0436; day_usd=92.0641; stopped_early=False"
+  },
+  {
+   "cell_id": "gen1-cell-100k-24d-6m-144slice",
+   "generation": 1,
+   "state": "verified",
+   "timestamp_utc": "2026-12-25T22:02:04Z",
+   "notes": "864/864 live completions graded deterministically; Rust 112,144 records 0 failures; PDF+Colab verified."
+  },
+  {
+   "cell_id": "gen1-cell-100k-24d-6m-144slice",
+   "generation": 1,
+   "state": "promoted",
+   "timestamp_utc": "2026-12-25T22:02:04Z",
+   "notes": "Promoted after full conformance, native binary, DuckDB, PDF, and Colab test suite pass."
+  }
+ ]
+}
