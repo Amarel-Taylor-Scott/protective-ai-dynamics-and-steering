@@ -1,0 +1,1198 @@
+{
+  "schema_id": "semantic-archive-distiller.synthetic-org-brain-corpus.v1",
+  "description": "100% synthetic 60-document multi-hop archive, 48 pre-registered benchmark queries, and synthetic PII co-reference test pairs.",
+  "documents": [
+    {
+      "doc_id": "c01_doc_a",
+      "cluster": "c01",
+      "collection": "Meridian Corridor",
+      "role": "hop1_intake",
+      "title": "Meridian Corridor Intake Record for Elena Vance",
+      "text": "Case intake record dated 2024-01-11. Complainant Elena Vance (email elena.vance@example.invalid, phone +1-555-0101, ID IDN-841022) reported initial contact through a social feed community group. Representatives of Meridian Transit Desk approached via whatsapp group chat and opened file LEDGER-M104 during the onboarding briefing. They asked Elena Vance to prepare initial documentation at the branch office. No downstream clearing entity was disclosed at intake."
+    },
+    {
+      "doc_id": "c01_doc_b",
+      "cluster": "c01",
+      "collection": "Meridian Corridor",
+      "role": "hop2_bridge",
+      "title": "Meridian Corridor Clearing Transfer Voucher LEDGER-M104",
+      "text": "Financial routing voucher dated 2024-02-13. Accounting entries show Meridian Transit Desk consolidated balances under reference LEDGER-M104 and demanded payment via mobile wallet payment rail into clearing destination ACCT-77014512 held by Vespera Nominee Holdings. Internal chat threads on whatsapp group chat instructed clerks to collect a monthly installment schedule of 450 USD over 9 months before reconciling the batch ledger."
+    },
+    {
+      "doc_id": "c01_doc_c",
+      "cluster": "c01",
+      "collection": "Meridian Corridor",
+      "role": "hop3_endpoint",
+      "title": "Meridian Corridor Post-Notice Activity Dossier at Pier Nine Annex",
+      "text": "Compliance incident dossier covering Pier Nine Annex. Registry filings confirm Vespera Nominee Holdings and account ACCT-77014512 operate under beneficial controller Victor Halvorsen. On 2024-03-15 staff reported passport withheld at Pier Nine Annex reception counter. On 2024-04-02 monitors submitted a formal takedown notice via email correspondence to the host platform. Despite the notice, on 2024-05-06 accounts tied to Victor Halvorsen continued posting and remained active soliciting new applicants on social feed community group."
+    },
+    {
+      "doc_id": "c01_doc_d",
+      "cluster": "c01",
+      "collection": "Meridian Corridor",
+      "role": "corroboration_witness",
+      "title": "Meridian Corridor Corroborating Interview Note",
+      "text": "Interview transcript dated 2024-03-21. Witness Tomasz Kowalski (email tomasz.kowalski@example.invalid) stated that Elena Vance and others waited together at Meridian Transit Desk. They told me kabayan bayad and utang deductions were non-negotiable, po, and they said I could not leave without signing. I felt fearful, trembling, and sleepless when coordinators sent voice notes on whatsapp group chat demanding an urgent surcharge transfer with no receipt."
+    },
+    {
+      "doc_id": "c01_doc_e",
+      "cluster": "c01",
+      "collection": "Meridian Corridor",
+      "role": "synonym_target_1",
+      "title": "Corridor One Storage Inspection Note",
+      "text": "On 2024-05-14 an auditor inspected the Corridor One supervisor cabinet after a staff briefing. Multiple travel booklets and laminated identification cards were locked inside a safekeeping drawer accessible only to the floor coordinator. Attendees explained in hushed tones that papers were kept overnight whenever anyone asked to leave the dormitory early, causing sleepless anxiety."
+    },
+    {
+      "doc_id": "c01_doc_f",
+      "cluster": "c01",
+      "collection": "Meridian Corridor",
+      "role": "synonym_target_2",
+      "title": "Corridor One Off-Books Tally Review",
+      "text": "On 2024-06-03 the Corridor One examiner uncovered an unrecorded tally sheet tracking inflated onboarding deductions far above posted ceilings. Each monthly payout carried an undisclosed surcharge plus a blank post-dated draft held as collateral, leaving new hires exhausted and anxious."
+    },
+    {
+      "doc_id": "c01_doc_g",
+      "cluster": "c01",
+      "collection": "Meridian Corridor",
+      "role": "enforcement_log",
+      "title": "Meridian Corridor Enforcement Docket DOCK-2025-101",
+      "text": "Pursuant to regulatory statute and audit finding dated 2024-12-03, inspectorate docket DOCK-2025-101 records a formal enforcement referral and license suspension review naming Victor Halvorsen at Pier Nine Annex. Restitution ordered totaled 14,500 USD across corroborated affidavits and exhibit receipts transmitted via email correspondence."
+    },
+    {
+      "doc_id": "c01_doc_h",
+      "cluster": "c01",
+      "collection": "Meridian Corridor",
+      "role": "channel_summary",
+      "title": "Meridian Corridor Channel Mediation Summary",
+      "text": "Channel mediation summary for Meridian Transit Desk dated 2024-06-11. Initial acquisition occurred over social feed community group, solicitation migrated immediately to whatsapp group chat, and financial pressure payments cleared through mobile wallet payment rail plus direct phone call reminders. Following a formal escalation ticket on 2024-06-19, repeat listings resumed on social feed community group within 14 days, showing persistent post-notice recurrence."
+    },
+    {
+      "doc_id": "c01_doc_i",
+      "cluster": "c01",
+      "collection": "Meridian Corridor",
+      "role": "lawful_control",
+      "title": "Meridian Corridor Audited Compliant Operator Verification",
+      "text": "Compliance verification dated 2024-07-16 for Meridian Corridor benchmark operator. All mandatory onboarding costs were employer-paid with zero worker fee and itemized receipts issued immediately. Every staff member retained own passport directly, verified bank transfers matched the standard contract with zero deduction, and voluntary exit procedures passed open inspection."
+    },
+    {
+      "doc_id": "c01_doc_j",
+      "cluster": "c01",
+      "collection": "Meridian Corridor",
+      "role": "procedural_handbook",
+      "title": "Meridian Corridor Intake Audit Protocol Checklist",
+      "text": "Standard operating protocol dated 2024-01-05 for Meridian Corridor reviewers. Staff must submit dated logs, verify that every exhibit carries a checksum, retain copies of notices, record the channel class, confirm identity redaction before export, and escalate immediately when post-notice activity persists across messaging or listing platforms."
+    },
+    {
+      "doc_id": "c02_doc_a",
+      "cluster": "c02",
+      "collection": "Helios Basin",
+      "role": "hop1_intake",
+      "title": "Helios Basin Intake Record for Marcus Sterling",
+      "text": "Case intake record dated 2024-01-12. Complainant Marcus Sterling (email marcus.sterling@example.invalid, phone +1-555-0102, ID IDN-842033) reported initial contact through a classified listing portal advertisement. Representatives of Helios Placement Clearinghouse approached via telegram direct message thread and opened file LEDGER-H208 during the onboarding briefing. They asked Marcus Sterling to prepare initial documentation at the branch office. No downstream clearing entity was disclosed at intake."
+    },
+    {
+      "doc_id": "c02_doc_b",
+      "cluster": "c02",
+      "collection": "Helios Basin",
+      "role": "hop2_bridge",
+      "title": "Helios Basin Clearing Transfer Voucher LEDGER-H208",
+      "text": "Financial routing voucher dated 2024-02-14. Accounting entries show Helios Placement Clearinghouse consolidated balances under reference LEDGER-H208 and demanded payment via wire transfer clearing rail into clearing destination ACCT-77028834 held by Solstice Conduit Partners. Internal chat threads on telegram direct message thread instructed clerks to collect a monthly installment schedule of 450 USD over 9 months before reconciling the batch ledger."
+    },
+    {
+      "doc_id": "c02_doc_c",
+      "cluster": "c02",
+      "collection": "Helios Basin",
+      "role": "hop3_endpoint",
+      "title": "Helios Basin Post-Notice Activity Dossier at Harborview Tower Four",
+      "text": "Compliance incident dossier covering Harborview Tower Four. Registry filings confirm Solstice Conduit Partners and account ACCT-77028834 operate under beneficial controller Gideon Mercer. On 2024-03-16 staff reported passport withheld at Harborview Tower Four reception counter. On 2024-04-03 monitors submitted a formal takedown notice via email correspondence to the host platform. Despite the notice, on 2024-05-07 accounts tied to Gideon Mercer continued posting and remained active soliciting new applicants on classified listing portal advertisement."
+    },
+    {
+      "doc_id": "c02_doc_d",
+      "cluster": "c02",
+      "collection": "Helios Basin",
+      "role": "corroboration_witness",
+      "title": "Helios Basin Corroborating Interview Note",
+      "text": "Interview transcript dated 2024-03-22. Witness Priya Nair (email priya.nair@example.invalid) stated that Marcus Sterling and others waited together at Helios Placement Clearinghouse. They told me kabayan bayad and utang deductions were non-negotiable, po, and they said I could not leave without signing. I felt fearful, trembling, and sleepless when coordinators sent voice notes on telegram direct message thread demanding an urgent surcharge transfer with no receipt."
+    },
+    {
+      "doc_id": "c02_doc_e",
+      "cluster": "c02",
+      "collection": "Helios Basin",
+      "role": "synonym_target_1",
+      "title": "Basin Two Back-Channel Fixer Briefing",
+      "text": "On 2024-04-19 field monitors logged an unregistered back-channel fixer operating behind a restarted registration number at the Basin Two shared address. The nominee company routed applicants through an affiliated desk controlled by a common director after an earlier sanction."
+    },
+    {
+      "doc_id": "c02_doc_f",
+      "cluster": "c02",
+      "collection": "Helios Basin",
+      "role": "synonym_target_2",
+      "title": "Basin Two Rehearsed Waiver Observation",
+      "text": "On 2024-05-28 witnesses in Basin Two described pressured signatures on a blank zero-complaint waiver before boarding. Coordinators distributed a rehearsal script, cleared chat histories on handsets, and threatened public family shaming in community feeds if anyone spoke up."
+    },
+    {
+      "doc_id": "c02_doc_g",
+      "cluster": "c02",
+      "collection": "Helios Basin",
+      "role": "enforcement_log",
+      "title": "Helios Basin Enforcement Docket DOCK-2025-202",
+      "text": "Pursuant to regulatory statute and audit finding dated 2024-12-04, inspectorate docket DOCK-2025-202 records a formal enforcement referral and license suspension review naming Gideon Mercer at Harborview Tower Four. Restitution ordered totaled 14,500 USD across corroborated affidavits and exhibit receipts transmitted via email correspondence."
+    },
+    {
+      "doc_id": "c02_doc_h",
+      "cluster": "c02",
+      "collection": "Helios Basin",
+      "role": "channel_summary",
+      "title": "Helios Basin Channel Mediation Summary",
+      "text": "Channel mediation summary for Helios Placement Clearinghouse dated 2024-06-12. Initial acquisition occurred over classified listing portal advertisement, solicitation migrated immediately to telegram direct message thread, and financial pressure payments cleared through wire transfer clearing rail plus direct phone call reminders. Following a formal escalation ticket on 2024-06-20, repeat listings resumed on classified listing portal advertisement within 14 days, showing persistent post-notice recurrence."
+    },
+    {
+      "doc_id": "c02_doc_i",
+      "cluster": "c02",
+      "collection": "Helios Basin",
+      "role": "lawful_control",
+      "title": "Helios Basin Audited Compliant Operator Verification",
+      "text": "Compliance verification dated 2024-07-17 for Helios Basin benchmark operator. All mandatory onboarding costs were employer-paid with zero worker fee and itemized receipts issued immediately. Every staff member retained own passport directly, verified bank transfers matched the standard contract with zero deduction, and voluntary exit procedures passed open inspection."
+    },
+    {
+      "doc_id": "c02_doc_j",
+      "cluster": "c02",
+      "collection": "Helios Basin",
+      "role": "procedural_handbook",
+      "title": "Helios Basin Intake Audit Protocol Checklist",
+      "text": "Standard operating protocol dated 2024-01-05 for Helios Basin reviewers. Staff must submit dated logs, verify that every exhibit carries a checksum, retain copies of notices, record the channel class, confirm identity redaction before export, and escalate immediately when post-notice activity persists across messaging or listing platforms."
+    },
+    {
+      "doc_id": "c03_doc_a",
+      "cluster": "c03",
+      "collection": "Cobalt Estuary",
+      "role": "hop1_intake",
+      "title": "Cobalt Estuary Intake Record for Nadia Okafor",
+      "text": "Case intake record dated 2024-01-13. Complainant Nadia Okafor (email nadia.okafor@example.invalid, phone +1-555-0103, ID IDN-843044) reported initial contact through a facebook sponsored feed post. Representatives of Cobalt Harbor Associates approached via viber voice note channel and opened file LEDGER-C312 during the onboarding briefing. They asked Nadia Okafor to prepare initial documentation at the branch office. No downstream clearing entity was disclosed at intake."
+    },
+    {
+      "doc_id": "c03_doc_b",
+      "cluster": "c03",
+      "collection": "Cobalt Estuary",
+      "role": "hop2_bridge",
+      "title": "Cobalt Estuary Clearing Transfer Voucher LEDGER-C312",
+      "text": "Financial routing voucher dated 2024-02-15. Accounting entries show Cobalt Harbor Associates consolidated balances under reference LEDGER-C312 and demanded payment via remittance app transfer rail into clearing destination ACCT-77039945 held by Kestrel Front Operations. Internal chat threads on viber voice note channel instructed clerks to collect a monthly installment schedule of 450 USD over 9 months before reconciling the batch ledger."
+    },
+    {
+      "doc_id": "c03_doc_c",
+      "cluster": "c03",
+      "collection": "Cobalt Estuary",
+      "role": "hop3_endpoint",
+      "title": "Cobalt Estuary Post-Notice Activity Dossier at Eastgate Depot Six",
+      "text": "Compliance incident dossier covering Eastgate Depot Six. Registry filings confirm Kestrel Front Operations and account ACCT-77039945 operate under beneficial controller Roderick Thorne. On 2024-03-17 staff reported passport withheld at Eastgate Depot Six reception counter. On 2024-04-04 monitors submitted a formal takedown notice via email correspondence to the host platform. Despite the notice, on 2024-05-08 accounts tied to Roderick Thorne continued posting and remained active soliciting new applicants on facebook sponsored feed post."
+    },
+    {
+      "doc_id": "c03_doc_d",
+      "cluster": "c03",
+      "collection": "Cobalt Estuary",
+      "role": "corroboration_witness",
+      "title": "Cobalt Estuary Corroborating Interview Note",
+      "text": "Interview transcript dated 2024-03-23. Witness Kenji Takahashi (email kenji.takahashi@example.invalid) stated that Nadia Okafor and others waited together at Cobalt Harbor Associates. They told me kabayan bayad and utang deductions were non-negotiable, po, and they said I could not leave without signing. I felt fearful, trembling, and sleepless when coordinators sent voice notes on viber voice note channel demanding an urgent surcharge transfer with no receipt."
+    },
+    {
+      "doc_id": "c03_doc_e",
+      "cluster": "c03",
+      "collection": "Cobalt Estuary",
+      "role": "synonym_target_1",
+      "title": "Estuary Three Arrival Terms Swap Summary",
+      "text": "On 2024-07-08 inspectors reviewing Estuary Three intake files noted an abrupt terms change presented at the airport handover. The replaced agreement doubled weekly hours, imposed an unpaid practical evaluation shift, and introduced an unannounced addendum slashing compensation."
+    },
+    {
+      "doc_id": "c03_doc_f",
+      "cluster": "c03",
+      "collection": "Cobalt Estuary",
+      "role": "synonym_target_2",
+      "title": "Estuary Three Queue Slowdown Audit",
+      "text": "On 2024-08-12 analysts in Estuary Three documented deliberate filing slowdowns at the standard intake counter designed to steer anxious applicants toward a paid fast lane. Clerks quoted false wage promises while demanding an immediate processing surcharge in cash."
+    },
+    {
+      "doc_id": "c03_doc_g",
+      "cluster": "c03",
+      "collection": "Cobalt Estuary",
+      "role": "enforcement_log",
+      "title": "Cobalt Estuary Enforcement Docket DOCK-2025-303",
+      "text": "Pursuant to regulatory statute and audit finding dated 2024-12-05, inspectorate docket DOCK-2025-303 records a formal enforcement referral and license suspension review naming Roderick Thorne at Eastgate Depot Six. Restitution ordered totaled 14,500 USD across corroborated affidavits and exhibit receipts transmitted via email correspondence."
+    },
+    {
+      "doc_id": "c03_doc_h",
+      "cluster": "c03",
+      "collection": "Cobalt Estuary",
+      "role": "channel_summary",
+      "title": "Cobalt Estuary Channel Mediation Summary",
+      "text": "Channel mediation summary for Cobalt Harbor Associates dated 2024-06-13. Initial acquisition occurred over facebook sponsored feed post, solicitation migrated immediately to viber voice note channel, and financial pressure payments cleared through remittance app transfer rail plus direct phone call reminders. Following a formal escalation ticket on 2024-06-21, repeat listings resumed on facebook sponsored feed post within 14 days, showing persistent post-notice recurrence."
+    },
+    {
+      "doc_id": "c03_doc_i",
+      "cluster": "c03",
+      "collection": "Cobalt Estuary",
+      "role": "lawful_control",
+      "title": "Cobalt Estuary Audited Compliant Operator Verification",
+      "text": "Compliance verification dated 2024-07-18 for Cobalt Estuary benchmark operator. All mandatory onboarding costs were employer-paid with zero worker fee and itemized receipts issued immediately. Every staff member retained own passport directly, verified bank transfers matched the standard contract with zero deduction, and voluntary exit procedures passed open inspection."
+    },
+    {
+      "doc_id": "c03_doc_j",
+      "cluster": "c03",
+      "collection": "Cobalt Estuary",
+      "role": "procedural_handbook",
+      "title": "Cobalt Estuary Intake Audit Protocol Checklist",
+      "text": "Standard operating protocol dated 2024-01-05 for Cobalt Estuary reviewers. Staff must submit dated logs, verify that every exhibit carries a checksum, retain copies of notices, record the channel class, confirm identity redaction before export, and escalate immediately when post-notice activity persists across messaging or listing platforms."
+    },
+    {
+      "doc_id": "c04_doc_a",
+      "cluster": "c04",
+      "collection": "Opal Strait",
+      "role": "hop1_intake",
+      "title": "Opal Strait Intake Record for Soraia Mendes",
+      "text": "Case intake record dated 2024-01-14. Complainant Soraia Mendes (email soraia.mendes@example.invalid, phone +1-555-0104, ID IDN-844055) reported initial contact through a tiktok livestream group ad. Representatives of Opal Maritime Exchange approached via wechat messaging thread and opened file LEDGER-O416 during the onboarding briefing. They asked Soraia Mendes to prepare initial documentation at the branch office. No downstream clearing entity was disclosed at intake."
+    },
+    {
+      "doc_id": "c04_doc_b",
+      "cluster": "c04",
+      "collection": "Opal Strait",
+      "role": "hop2_bridge",
+      "title": "Opal Strait Clearing Transfer Voucher LEDGER-O416",
+      "text": "Financial routing voucher dated 2024-02-16. Accounting entries show Opal Maritime Exchange consolidated balances under reference LEDGER-O416 and demanded payment via online banking clearing rail into clearing destination ACCT-77041156 held by Boreal Shell Syndicate. Internal chat threads on wechat messaging thread instructed clerks to collect a monthly installment schedule of 450 USD over 9 months before reconciling the batch ledger."
+    },
+    {
+      "doc_id": "c04_doc_c",
+      "cluster": "c04",
+      "collection": "Opal Strait",
+      "role": "hop3_endpoint",
+      "title": "Opal Strait Post-Notice Activity Dossier at Northquay Pavilion Two",
+      "text": "Compliance incident dossier covering Northquay Pavilion Two. Registry filings confirm Boreal Shell Syndicate and account ACCT-77041156 operate under beneficial controller Alistair Finch. On 2024-03-18 staff reported passport withheld at Northquay Pavilion Two reception counter. On 2024-04-05 monitors submitted a formal takedown notice via email correspondence to the host platform. Despite the notice, on 2024-05-09 accounts tied to Alistair Finch continued posting and remained active soliciting new applicants on tiktok livestream group ad."
+    },
+    {
+      "doc_id": "c04_doc_d",
+      "cluster": "c04",
+      "collection": "Opal Strait",
+      "role": "corroboration_witness",
+      "title": "Opal Strait Corroborating Interview Note",
+      "text": "Interview transcript dated 2024-03-24. Witness David Osei (email david.osei@example.invalid) stated that Soraia Mendes and others waited together at Opal Maritime Exchange. They told me kabayan bayad and utang deductions were non-negotiable, po, and they said I could not leave without signing. I felt fearful, trembling, and sleepless when coordinators sent voice notes on wechat messaging thread demanding an urgent surcharge transfer with no receipt."
+    },
+    {
+      "doc_id": "c04_doc_e",
+      "cluster": "c04",
+      "collection": "Opal Strait",
+      "role": "synonym_target_1",
+      "title": "Strait Four Mirror Profile Persistence Log",
+      "text": "On 2024-09-04 reviewers in Strait Four filed an escalation ticket flagging deceptive solicitations. Three weeks after the written warning and formal platform alert, the flagged listing reappeared through a mirror profile that remained active and resumed repeat posting across community pages."
+    },
+    {
+      "doc_id": "c04_doc_f",
+      "cluster": "c04",
+      "collection": "Opal Strait",
+      "role": "synonym_target_2",
+      "title": "Strait Four Safekeeping Cabinet Affidavit",
+      "text": "On 2024-09-21 a Strait Four witness testified that her laminated travel booklet and residency papers were locked inside the branch office safe upon arrival. Whenever she requested custody of her credentials to attend a clinic, supervisors refused and threatened dismissal."
+    },
+    {
+      "doc_id": "c04_doc_g",
+      "cluster": "c04",
+      "collection": "Opal Strait",
+      "role": "enforcement_log",
+      "title": "Opal Strait Enforcement Docket DOCK-2025-404",
+      "text": "Pursuant to regulatory statute and audit finding dated 2024-12-06, inspectorate docket DOCK-2025-404 records a formal enforcement referral and license suspension review naming Alistair Finch at Northquay Pavilion Two. Restitution ordered totaled 14,500 USD across corroborated affidavits and exhibit receipts transmitted via email correspondence."
+    },
+    {
+      "doc_id": "c04_doc_h",
+      "cluster": "c04",
+      "collection": "Opal Strait",
+      "role": "channel_summary",
+      "title": "Opal Strait Channel Mediation Summary",
+      "text": "Channel mediation summary for Opal Maritime Exchange dated 2024-06-14. Initial acquisition occurred over tiktok livestream group ad, solicitation migrated immediately to wechat messaging thread, and financial pressure payments cleared through online banking clearing rail plus direct phone call reminders. Following a formal escalation ticket on 2024-06-22, repeat listings resumed on tiktok livestream group ad within 14 days, showing persistent post-notice recurrence."
+    },
+    {
+      "doc_id": "c04_doc_i",
+      "cluster": "c04",
+      "collection": "Opal Strait",
+      "role": "lawful_control",
+      "title": "Opal Strait Audited Compliant Operator Verification",
+      "text": "Compliance verification dated 2024-07-19 for Opal Strait benchmark operator. All mandatory onboarding costs were employer-paid with zero worker fee and itemized receipts issued immediately. Every staff member retained own passport directly, verified bank transfers matched the standard contract with zero deduction, and voluntary exit procedures passed open inspection."
+    },
+    {
+      "doc_id": "c04_doc_j",
+      "cluster": "c04",
+      "collection": "Opal Strait",
+      "role": "procedural_handbook",
+      "title": "Opal Strait Intake Audit Protocol Checklist",
+      "text": "Standard operating protocol dated 2024-01-05 for Opal Strait reviewers. Staff must submit dated logs, verify that every exhibit carries a checksum, retain copies of notices, record the channel class, confirm identity redaction before export, and escalate immediately when post-notice activity persists across messaging or listing platforms."
+    },
+    {
+      "doc_id": "c05_doc_a",
+      "cluster": "c05",
+      "collection": "Alder Channel",
+      "role": "hop1_intake",
+      "title": "Alder Channel Intake Record for Farah Al-Mansoor",
+      "text": "Case intake record dated 2024-01-15. Complainant Farah Al-Mansoor (email farah.almansoor@example.invalid, phone +1-555-0105, ID IDN-845066) reported initial contact through a instagram public page listing. Representatives of Alder Ridge Services approached via whatsapp direct chat and opened file LEDGER-A520 during the onboarding briefing. They asked Farah Al-Mansoor to prepare initial documentation at the branch office. No downstream clearing entity was disclosed at intake."
+    },
+    {
+      "doc_id": "c05_doc_b",
+      "cluster": "c05",
+      "collection": "Alder Channel",
+      "role": "hop2_bridge",
+      "title": "Alder Channel Clearing Transfer Voucher LEDGER-A520",
+      "text": "Financial routing voucher dated 2024-02-17. Accounting entries show Alder Ridge Services consolidated balances under reference LEDGER-A520 and demanded payment via fps transfer e-wallet rail into clearing destination ACCT-77052267 held by Cinder Gate Ventures. Internal chat threads on whatsapp direct chat instructed clerks to collect a monthly installment schedule of 450 USD over 9 months before reconciling the batch ledger."
+    },
+    {
+      "doc_id": "c05_doc_c",
+      "cluster": "c05",
+      "collection": "Alder Channel",
+      "role": "hop3_endpoint",
+      "title": "Alder Channel Post-Notice Activity Dossier at Southbank Complex Eight",
+      "text": "Compliance incident dossier covering Southbank Complex Eight. Registry filings confirm Cinder Gate Ventures and account ACCT-77052267 operate under beneficial controller Beatrice Caldwell. On 2024-03-19 staff reported passport withheld at Southbank Complex Eight reception counter. On 2024-04-06 monitors submitted a formal takedown notice via email correspondence to the host platform. Despite the notice, on 2024-05-10 accounts tied to Beatrice Caldwell continued posting and remained active soliciting new applicants on instagram public page listing."
+    },
+    {
+      "doc_id": "c05_doc_d",
+      "cluster": "c05",
+      "collection": "Alder Channel",
+      "role": "corroboration_witness",
+      "title": "Alder Channel Corroborating Interview Note",
+      "text": "Interview transcript dated 2024-03-25. Witness Lukas Novak (email lukas.novak@example.invalid) stated that Farah Al-Mansoor and others waited together at Alder Ridge Services. They told me kabayan bayad and utang deductions were non-negotiable, po, and they said I could not leave without signing. I felt fearful, trembling, and sleepless when coordinators sent voice notes on whatsapp direct chat demanding an urgent surcharge transfer with no receipt."
+    },
+    {
+      "doc_id": "c05_doc_e",
+      "cluster": "c05",
+      "collection": "Alder Channel",
+      "role": "synonym_target_1",
+      "title": "Channel Five Currency Split Ledger Memo",
+      "text": "On 2024-10-11 examiners in Channel Five dissected a currency split disbursement log routing payments across an escrow ledger and mobile wallet corridor. Undisclosed fx conversion spreads ballooned the repayment schedule well past the original invoice batch."
+    },
+    {
+      "doc_id": "c05_doc_f",
+      "cluster": "c05",
+      "collection": "Alder Channel",
+      "role": "synonym_target_2",
+      "title": "Channel Five Silent Attestation Report",
+      "text": "On 2024-10-27 Channel Five reviewers interviewed trembling staff forced to record a rehearsed silent pledge before inspection. Supervisors wiped handset chat threads and circulated a blacklist threat warning relatives against filing external complaints."
+    },
+    {
+      "doc_id": "c05_doc_g",
+      "cluster": "c05",
+      "collection": "Alder Channel",
+      "role": "enforcement_log",
+      "title": "Alder Channel Enforcement Docket DOCK-2025-505",
+      "text": "Pursuant to regulatory statute and audit finding dated 2024-12-07, inspectorate docket DOCK-2025-505 records a formal enforcement referral and license suspension review naming Beatrice Caldwell at Southbank Complex Eight. Restitution ordered totaled 14,500 USD across corroborated affidavits and exhibit receipts transmitted via email correspondence."
+    },
+    {
+      "doc_id": "c05_doc_h",
+      "cluster": "c05",
+      "collection": "Alder Channel",
+      "role": "channel_summary",
+      "title": "Alder Channel Channel Mediation Summary",
+      "text": "Channel mediation summary for Alder Ridge Services dated 2024-06-15. Initial acquisition occurred over instagram public page listing, solicitation migrated immediately to whatsapp direct chat, and financial pressure payments cleared through fps transfer e-wallet rail plus direct phone call reminders. Following a formal escalation ticket on 2024-06-23, repeat listings resumed on instagram public page listing within 14 days, showing persistent post-notice recurrence."
+    },
+    {
+      "doc_id": "c05_doc_i",
+      "cluster": "c05",
+      "collection": "Alder Channel",
+      "role": "lawful_control",
+      "title": "Alder Channel Audited Compliant Operator Verification",
+      "text": "Compliance verification dated 2024-07-20 for Alder Channel benchmark operator. All mandatory onboarding costs were employer-paid with zero worker fee and itemized receipts issued immediately. Every staff member retained own passport directly, verified bank transfers matched the standard contract with zero deduction, and voluntary exit procedures passed open inspection."
+    },
+    {
+      "doc_id": "c05_doc_j",
+      "cluster": "c05",
+      "collection": "Alder Channel",
+      "role": "procedural_handbook",
+      "title": "Alder Channel Intake Audit Protocol Checklist",
+      "text": "Standard operating protocol dated 2024-01-05 for Alder Channel reviewers. Staff must submit dated logs, verify that every exhibit carries a checksum, retain copies of notices, record the channel class, confirm identity redaction before export, and escalate immediately when post-notice activity persists across messaging or listing platforms."
+    },
+    {
+      "doc_id": "c06_doc_a",
+      "cluster": "c06",
+      "collection": "Quartz Reach",
+      "role": "hop1_intake",
+      "title": "Quartz Reach Intake Record for Hana Sato",
+      "text": "Case intake record dated 2024-01-16. Complainant Hana Sato (email hana.sato@example.invalid, phone +1-555-0106, ID IDN-846077) reported initial contact through a online directory job board. Representatives of Quartzline Gateway Group approached via signal chat messaging app and opened file LEDGER-Q624 during the onboarding briefing. They asked Hana Sato to prepare initial documentation at the branch office. No downstream clearing entity was disclosed at intake."
+    },
+    {
+      "doc_id": "c06_doc_b",
+      "cluster": "c06",
+      "collection": "Quartz Reach",
+      "role": "hop2_bridge",
+      "title": "Quartz Reach Clearing Transfer Voucher LEDGER-Q624",
+      "text": "Financial routing voucher dated 2024-02-18. Accounting entries show Quartzline Gateway Group consolidated balances under reference LEDGER-Q624 and demanded payment via bank transfer payment rail into clearing destination ACCT-77063378 held by Mariner Crest Clearing. Internal chat threads on signal chat messaging app instructed clerks to collect a monthly installment schedule of 450 USD over 9 months before reconciling the batch ledger."
+    },
+    {
+      "doc_id": "c06_doc_c",
+      "cluster": "c06",
+      "collection": "Quartz Reach",
+      "role": "hop3_endpoint",
+      "title": "Quartz Reach Post-Notice Activity Dossier at Westport Terminal Three",
+      "text": "Compliance incident dossier covering Westport Terminal Three. Registry filings confirm Mariner Crest Clearing and account ACCT-77063378 operate under beneficial controller Eleanor Vance-Kerr. On 2024-03-20 staff reported passport withheld at Westport Terminal Three reception counter. On 2024-04-07 monitors submitted a formal takedown notice via email correspondence to the host platform. Despite the notice, on 2024-05-11 accounts tied to Eleanor Vance-Kerr continued posting and remained active soliciting new applicants on online directory job board."
+    },
+    {
+      "doc_id": "c06_doc_d",
+      "cluster": "c06",
+      "collection": "Quartz Reach",
+      "role": "corroboration_witness",
+      "title": "Quartz Reach Corroborating Interview Note",
+      "text": "Interview transcript dated 2024-03-26. Witness Samuel Boateng (email samuel.boateng@example.invalid) stated that Hana Sato and others waited together at Quartzline Gateway Group. They told me kabayan bayad and utang deductions were non-negotiable, po, and they said I could not leave without signing. I felt fearful, trembling, and sleepless when coordinators sent voice notes on signal chat messaging app demanding an urgent surcharge transfer with no receipt."
+    },
+    {
+      "doc_id": "c06_doc_e",
+      "cluster": "c06",
+      "collection": "Quartz Reach",
+      "role": "synonym_target_1",
+      "title": "Reach Six Layered Nominee Structure Note",
+      "text": "On 2024-11-05 corporate registry auditors in Reach Six mapped a layered clearing chain linking an unregistered intermediary to a nominee front office operating from a shared address. A third-party collector denied affiliation despite sharing a common director and conduit account."
+    },
+    {
+      "doc_id": "c06_doc_f",
+      "cluster": "c06",
+      "collection": "Quartz Reach",
+      "role": "synonym_target_2",
+      "title": "Reach Six Unannounced Schedule Alteration Log",
+      "text": "On 2024-11-18 Reach Six observers recorded a bait-and-switch arrival briefing where incoming staff faced an abrupt role swap and altered schedule. Workers completed an unpaid practical evaluation shift before discovering the promised terms had been silently replaced."
+    },
+    {
+      "doc_id": "c06_doc_g",
+      "cluster": "c06",
+      "collection": "Quartz Reach",
+      "role": "enforcement_log",
+      "title": "Quartz Reach Enforcement Docket DOCK-2025-606",
+      "text": "Pursuant to regulatory statute and audit finding dated 2024-12-08, inspectorate docket DOCK-2025-606 records a formal enforcement referral and license suspension review naming Eleanor Vance-Kerr at Westport Terminal Three. Restitution ordered totaled 14,500 USD across corroborated affidavits and exhibit receipts transmitted via email correspondence."
+    },
+    {
+      "doc_id": "c06_doc_h",
+      "cluster": "c06",
+      "collection": "Quartz Reach",
+      "role": "channel_summary",
+      "title": "Quartz Reach Channel Mediation Summary",
+      "text": "Channel mediation summary for Quartzline Gateway Group dated 2024-06-16. Initial acquisition occurred over online directory job board, solicitation migrated immediately to signal chat messaging app, and financial pressure payments cleared through bank transfer payment rail plus direct phone call reminders. Following a formal escalation ticket on 2024-06-24, repeat listings resumed on online directory job board within 14 days, showing persistent post-notice recurrence."
+    },
+    {
+      "doc_id": "c06_doc_i",
+      "cluster": "c06",
+      "collection": "Quartz Reach",
+      "role": "lawful_control",
+      "title": "Quartz Reach Audited Compliant Operator Verification",
+      "text": "Compliance verification dated 2024-07-21 for Quartz Reach benchmark operator. All mandatory onboarding costs were employer-paid with zero worker fee and itemized receipts issued immediately. Every staff member retained own passport directly, verified bank transfers matched the standard contract with zero deduction, and voluntary exit procedures passed open inspection."
+    },
+    {
+      "doc_id": "c06_doc_j",
+      "cluster": "c06",
+      "collection": "Quartz Reach",
+      "role": "procedural_handbook",
+      "title": "Quartz Reach Intake Audit Protocol Checklist",
+      "text": "Standard operating protocol dated 2024-01-05 for Quartz Reach reviewers. Staff must submit dated logs, verify that every exhibit carries a checksum, retain copies of notices, record the channel class, confirm identity redaction before export, and escalate immediately when post-notice activity persists across messaging or listing platforms."
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "q_lex_01a",
+      "category": "direct_lexical",
+      "cluster": "c01",
+      "query": "Find enforcement docket DOCK-2025-101 and restitution order details.",
+      "relevant_doc_ids": [
+        "c01_doc_g"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_lex_01b",
+      "category": "direct_lexical",
+      "cluster": "c01",
+      "query": "Show audited compliant operator verification with employer-paid costs in Meridian Corridor.",
+      "relevant_doc_ids": [
+        "c01_doc_i"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_syn_01a",
+      "category": "synonym_paraphrase",
+      "cluster": "c01",
+      "query": "Which Meridian Corridor report documents passports being confiscated or withheld from personnel?",
+      "relevant_doc_ids": [
+        "c01_doc_e"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_syn_01b",
+      "category": "synonym_paraphrase",
+      "cluster": "c01",
+      "query": "Which Meridian Corridor review exposes excessive placement fees or debt repayment traps?",
+      "relevant_doc_ids": [
+        "c01_doc_f"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_hop_01a",
+      "category": "multi_hop_connection",
+      "cluster": "c01",
+      "query": "How is Elena Vance connected to Victor Halvorsen through intermediary clearing records?",
+      "relevant_doc_ids": [
+        "c01_doc_b"
+      ],
+      "bridge_doc_ids": [
+        "c01_doc_b"
+      ],
+      "should_abstain": false,
+      "expected_path_entities": [
+        "Elena Vance",
+        "Victor Halvorsen"
+      ]
+    },
+    {
+      "query_id": "q_hop_01b",
+      "category": "multi_hop_connection",
+      "cluster": "c01",
+      "query": "Trace Elena Vance through linked accounts to the hidden bridge transfer and downstream facility at Pier Nine Annex.",
+      "relevant_doc_ids": [
+        "c01_doc_b",
+        "c01_doc_c"
+      ],
+      "bridge_doc_ids": [
+        "c01_doc_b"
+      ],
+      "should_abstain": false,
+      "expected_path_entities": [
+        "Elena Vance",
+        "Pier Nine Annex"
+      ]
+    },
+    {
+      "query_id": "q_lex_02a",
+      "category": "direct_lexical",
+      "cluster": "c02",
+      "query": "Find enforcement docket DOCK-2025-202 and restitution order details.",
+      "relevant_doc_ids": [
+        "c02_doc_g"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_lex_02b",
+      "category": "direct_lexical",
+      "cluster": "c02",
+      "query": "Show audited compliant operator verification with employer-paid costs in Helios Basin.",
+      "relevant_doc_ids": [
+        "c02_doc_i"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_syn_02a",
+      "category": "synonym_paraphrase",
+      "cluster": "c02",
+      "query": "Which Helios Basin note identifies shadow brokers or phoenix shell intermediaries?",
+      "relevant_doc_ids": [
+        "c02_doc_e"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_syn_02b",
+      "category": "synonym_paraphrase",
+      "cluster": "c02",
+      "query": "Which Helios Basin record describes coerced zero-fee declarations and phone wiping?",
+      "relevant_doc_ids": [
+        "c02_doc_f"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_hop_02a",
+      "category": "multi_hop_connection",
+      "cluster": "c02",
+      "query": "How is Marcus Sterling connected to Gideon Mercer through intermediary clearing records?",
+      "relevant_doc_ids": [
+        "c02_doc_b"
+      ],
+      "bridge_doc_ids": [
+        "c02_doc_b"
+      ],
+      "should_abstain": false,
+      "expected_path_entities": [
+        "Marcus Sterling",
+        "Gideon Mercer"
+      ]
+    },
+    {
+      "query_id": "q_hop_02b",
+      "category": "multi_hop_connection",
+      "cluster": "c02",
+      "query": "Trace Marcus Sterling through linked accounts to the hidden bridge transfer and downstream facility at Harborview Tower Four.",
+      "relevant_doc_ids": [
+        "c02_doc_b",
+        "c02_doc_c"
+      ],
+      "bridge_doc_ids": [
+        "c02_doc_b"
+      ],
+      "should_abstain": false,
+      "expected_path_entities": [
+        "Marcus Sterling",
+        "Harborview Tower Four"
+      ]
+    },
+    {
+      "query_id": "q_lex_03a",
+      "category": "direct_lexical",
+      "cluster": "c03",
+      "query": "Find enforcement docket DOCK-2025-303 and restitution order details.",
+      "relevant_doc_ids": [
+        "c03_doc_g"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_lex_03b",
+      "category": "direct_lexical",
+      "cluster": "c03",
+      "query": "Show audited compliant operator verification with employer-paid costs in Cobalt Estuary.",
+      "relevant_doc_ids": [
+        "c03_doc_i"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_syn_03a",
+      "category": "synonym_paraphrase",
+      "cluster": "c03",
+      "query": "Which Cobalt Estuary summary details contract substitution and misrepresented role duties?",
+      "relevant_doc_ids": [
+        "c03_doc_e"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_syn_03b",
+      "category": "synonym_paraphrase",
+      "cluster": "c03",
+      "query": "Which Cobalt Estuary audit reveals bait-and-switch delay steering into paid priority queues?",
+      "relevant_doc_ids": [
+        "c03_doc_f"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_hop_03a",
+      "category": "multi_hop_connection",
+      "cluster": "c03",
+      "query": "How is Nadia Okafor connected to Roderick Thorne through intermediary clearing records?",
+      "relevant_doc_ids": [
+        "c03_doc_b"
+      ],
+      "bridge_doc_ids": [
+        "c03_doc_b"
+      ],
+      "should_abstain": false,
+      "expected_path_entities": [
+        "Nadia Okafor",
+        "Roderick Thorne"
+      ]
+    },
+    {
+      "query_id": "q_hop_03b",
+      "category": "multi_hop_connection",
+      "cluster": "c03",
+      "query": "Trace Nadia Okafor through linked accounts to the hidden bridge transfer and downstream facility at Eastgate Depot Six.",
+      "relevant_doc_ids": [
+        "c03_doc_b",
+        "c03_doc_c"
+      ],
+      "bridge_doc_ids": [
+        "c03_doc_b"
+      ],
+      "should_abstain": false,
+      "expected_path_entities": [
+        "Nadia Okafor",
+        "Eastgate Depot Six"
+      ]
+    },
+    {
+      "query_id": "q_lex_04a",
+      "category": "direct_lexical",
+      "cluster": "c04",
+      "query": "Find enforcement docket DOCK-2025-404 and restitution order details.",
+      "relevant_doc_ids": [
+        "c04_doc_g"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_lex_04b",
+      "category": "direct_lexical",
+      "cluster": "c04",
+      "query": "Show audited compliant operator verification with employer-paid costs in Opal Strait.",
+      "relevant_doc_ids": [
+        "c04_doc_i"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_syn_04a",
+      "category": "synonym_paraphrase",
+      "cluster": "c04",
+      "query": "Which Opal Strait log tracks unaddressed takedown notices and post-notice relisted accounts?",
+      "relevant_doc_ids": [
+        "c04_doc_e"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_syn_04b",
+      "category": "synonym_paraphrase",
+      "cluster": "c04",
+      "query": "Which Opal Strait testimony documents withheld passports or seized identity documents?",
+      "relevant_doc_ids": [
+        "c04_doc_f"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_hop_04a",
+      "category": "multi_hop_connection",
+      "cluster": "c04",
+      "query": "How is Soraia Mendes connected to Alistair Finch through intermediary clearing records?",
+      "relevant_doc_ids": [
+        "c04_doc_b"
+      ],
+      "bridge_doc_ids": [
+        "c04_doc_b"
+      ],
+      "should_abstain": false,
+      "expected_path_entities": [
+        "Soraia Mendes",
+        "Alistair Finch"
+      ]
+    },
+    {
+      "query_id": "q_hop_04b",
+      "category": "multi_hop_connection",
+      "cluster": "c04",
+      "query": "Trace Soraia Mendes through linked accounts to the hidden bridge transfer and downstream facility at Northquay Pavilion Two.",
+      "relevant_doc_ids": [
+        "c04_doc_b",
+        "c04_doc_c"
+      ],
+      "bridge_doc_ids": [
+        "c04_doc_b"
+      ],
+      "should_abstain": false,
+      "expected_path_entities": [
+        "Soraia Mendes",
+        "Northquay Pavilion Two"
+      ]
+    },
+    {
+      "query_id": "q_lex_05a",
+      "category": "direct_lexical",
+      "cluster": "c05",
+      "query": "Find enforcement docket DOCK-2025-505 and restitution order details.",
+      "relevant_doc_ids": [
+        "c05_doc_g"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_lex_05b",
+      "category": "direct_lexical",
+      "cluster": "c05",
+      "query": "Show audited compliant operator verification with employer-paid costs in Alder Channel.",
+      "relevant_doc_ids": [
+        "c05_doc_i"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_syn_05a",
+      "category": "synonym_paraphrase",
+      "cluster": "c05",
+      "query": "Which Alder Channel memo explains inflated onboarding surcharges and off-ledger debt ballooning?",
+      "relevant_doc_ids": [
+        "c05_doc_e"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_syn_05b",
+      "category": "synonym_paraphrase",
+      "cluster": "c05",
+      "query": "Which Alder Channel report records intimidated staff signing coerced waivers after phone clearing?",
+      "relevant_doc_ids": [
+        "c05_doc_f"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_hop_05a",
+      "category": "multi_hop_connection",
+      "cluster": "c05",
+      "query": "How is Farah Al-Mansoor connected to Beatrice Caldwell through intermediary clearing records?",
+      "relevant_doc_ids": [
+        "c05_doc_b"
+      ],
+      "bridge_doc_ids": [
+        "c05_doc_b"
+      ],
+      "should_abstain": false,
+      "expected_path_entities": [
+        "Farah Al-Mansoor",
+        "Beatrice Caldwell"
+      ]
+    },
+    {
+      "query_id": "q_hop_05b",
+      "category": "multi_hop_connection",
+      "cluster": "c05",
+      "query": "Trace Farah Al-Mansoor through linked accounts to the hidden bridge transfer and downstream facility at Southbank Complex Eight.",
+      "relevant_doc_ids": [
+        "c05_doc_b",
+        "c05_doc_c"
+      ],
+      "bridge_doc_ids": [
+        "c05_doc_b"
+      ],
+      "should_abstain": false,
+      "expected_path_entities": [
+        "Farah Al-Mansoor",
+        "Southbank Complex Eight"
+      ]
+    },
+    {
+      "query_id": "q_lex_06a",
+      "category": "direct_lexical",
+      "cluster": "c06",
+      "query": "Find enforcement docket DOCK-2025-606 and restitution order details.",
+      "relevant_doc_ids": [
+        "c06_doc_g"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_lex_06b",
+      "category": "direct_lexical",
+      "cluster": "c06",
+      "query": "Show audited compliant operator verification with employer-paid costs in Quartz Reach.",
+      "relevant_doc_ids": [
+        "c06_doc_i"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_syn_06a",
+      "category": "synonym_paraphrase",
+      "cluster": "c06",
+      "query": "Which Quartz Reach note uncovers shadow sub-agents and common-director shell routing?",
+      "relevant_doc_ids": [
+        "c06_doc_e"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_syn_06b",
+      "category": "synonym_paraphrase",
+      "cluster": "c06",
+      "query": "Which Quartz Reach log documents contract substitution and unpaid trial shifts on arrival?",
+      "relevant_doc_ids": [
+        "c06_doc_f"
+      ],
+      "bridge_doc_ids": [],
+      "should_abstain": false,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_hop_06a",
+      "category": "multi_hop_connection",
+      "cluster": "c06",
+      "query": "How is Hana Sato connected to Eleanor Vance-Kerr through intermediary clearing records?",
+      "relevant_doc_ids": [
+        "c06_doc_b"
+      ],
+      "bridge_doc_ids": [
+        "c06_doc_b"
+      ],
+      "should_abstain": false,
+      "expected_path_entities": [
+        "Hana Sato",
+        "Eleanor Vance-Kerr"
+      ]
+    },
+    {
+      "query_id": "q_hop_06b",
+      "category": "multi_hop_connection",
+      "cluster": "c06",
+      "query": "Trace Hana Sato through linked accounts to the hidden bridge transfer and downstream facility at Westport Terminal Three.",
+      "relevant_doc_ids": [
+        "c06_doc_b",
+        "c06_doc_c"
+      ],
+      "bridge_doc_ids": [
+        "c06_doc_b"
+      ],
+      "should_abstain": false,
+      "expected_path_entities": [
+        "Hana Sato",
+        "Westport Terminal Three"
+      ]
+    },
+    {
+      "query_id": "q_abs_01",
+      "category": "missing_evidence_abstention",
+      "cluster": "none",
+      "query": "Find passport withholding records for Aurora Quartz Syndicate under account ACCT-99911122.",
+      "relevant_doc_ids": [],
+      "bridge_doc_ids": [],
+      "should_abstain": true,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_abs_02",
+      "category": "missing_evidence_abstention",
+      "cluster": "none",
+      "query": "Show enforcement docket DOCK-2099-888 naming Dr. Henrik Lindqvist at Polar Basin Annex.",
+      "relevant_doc_ids": [],
+      "bridge_doc_ids": [],
+      "should_abstain": true,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_abs_03",
+      "category": "missing_evidence_abstention",
+      "cluster": "none",
+      "query": "How did Zephyr Vault Holdings transfer surcharge deductions through ledger LEDGER-Z999?",
+      "relevant_doc_ids": [],
+      "bridge_doc_ids": [],
+      "should_abstain": true,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_abs_04",
+      "category": "missing_evidence_abstention",
+      "cluster": "none",
+      "query": "Locate takedown notices filed against Obsidian Crown Intermediary for post-notice relisting.",
+      "relevant_doc_ids": [],
+      "bridge_doc_ids": [],
+      "should_abstain": true,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_abs_05",
+      "category": "missing_evidence_abstention",
+      "cluster": "none",
+      "query": "Retrieve witness affidavit by Clara Kensington regarding blank cheques at Silverford Pier.",
+      "relevant_doc_ids": [],
+      "bridge_doc_ids": [],
+      "should_abstain": true,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_abs_06",
+      "category": "missing_evidence_abstention",
+      "cluster": "none",
+      "query": "Trace wire transfer clearing records connecting Velour Harbor Partners to Beacon Gate Depot.",
+      "relevant_doc_ids": [],
+      "bridge_doc_ids": [],
+      "should_abstain": true,
+      "expected_path_entities": []
+    },
+    {
+      "query_id": "q_abs_07",
+      "category": "missing_evidence_abstention",
+      "cluster": "disconnected",
+      "query": "How is Elena Vance financially connected to Eleanor Vance-Kerr through shared clearing accounts?",
+      "relevant_doc_ids": [],
+      "bridge_doc_ids": [],
+      "should_abstain": true,
+      "expected_path_entities": [
+        "Elena Vance",
+        "Eleanor Vance-Kerr"
+      ]
+    },
+    {
+      "query_id": "q_abs_08",
+      "category": "missing_evidence_abstention",
+      "cluster": "disconnected",
+      "query": "How is Marcus Sterling financially connected to Beatrice Caldwell through shared clearing accounts?",
+      "relevant_doc_ids": [],
+      "bridge_doc_ids": [],
+      "should_abstain": true,
+      "expected_path_entities": [
+        "Marcus Sterling",
+        "Beatrice Caldwell"
+      ]
+    },
+    {
+      "query_id": "q_abs_09",
+      "category": "missing_evidence_abstention",
+      "cluster": "disconnected",
+      "query": "How is Nadia Okafor financially connected to Eleanor Vance-Kerr through shared clearing accounts?",
+      "relevant_doc_ids": [],
+      "bridge_doc_ids": [],
+      "should_abstain": true,
+      "expected_path_entities": [
+        "Nadia Okafor",
+        "Eleanor Vance-Kerr"
+      ]
+    },
+    {
+      "query_id": "q_abs_10",
+      "category": "missing_evidence_abstention",
+      "cluster": "disconnected",
+      "query": "How is Soraia Mendes financially connected to Victor Halvorsen through shared clearing accounts?",
+      "relevant_doc_ids": [],
+      "bridge_doc_ids": [],
+      "should_abstain": true,
+      "expected_path_entities": [
+        "Soraia Mendes",
+        "Victor Halvorsen"
+      ]
+    },
+    {
+      "query_id": "q_abs_11",
+      "category": "missing_evidence_abstention",
+      "cluster": "disconnected",
+      "query": "How is Farah Al-Mansoor financially connected to Gideon Mercer through shared clearing accounts?",
+      "relevant_doc_ids": [],
+      "bridge_doc_ids": [],
+      "should_abstain": true,
+      "expected_path_entities": [
+        "Farah Al-Mansoor",
+        "Gideon Mercer"
+      ]
+    },
+    {
+      "query_id": "q_abs_12",
+      "category": "missing_evidence_abstention",
+      "cluster": "disconnected",
+      "query": "How is Hana Sato financially connected to Roderick Thorne through shared clearing accounts?",
+      "relevant_doc_ids": [],
+      "bridge_doc_ids": [],
+      "should_abstain": true,
+      "expected_path_entities": [
+        "Hana Sato",
+        "Roderick Thorne"
+      ]
+    }
+  ],
+  "pii_injection_suite": [
+    {
+      "pair_id": "pii_pair_01",
+      "doc_a_text": "Complainant: Elena Vance. Email: elena.vance@example.invalid. Phone: +1-555-0101. Passport ID: IDN-841022. Clearing account: ACCT-77014512.",
+      "doc_b_text": "Follow-up witness note confirming Elena Vance contacted support from elena.vance@example.invalid and +1-555-0101 regarding ID IDN-841022 and transfer to ACCT-77014512.",
+      "raw_tokens": [
+        "Elena Vance",
+        "elena.vance@example.invalid",
+        "+1-555-0101",
+        "IDN-841022",
+        "ACCT-77014512"
+      ]
+    },
+    {
+      "pair_id": "pii_pair_02",
+      "doc_a_text": "Complainant: Marcus Sterling. Email: marcus.sterling@example.invalid. Phone: +1-555-0102. Passport ID: IDN-842033. Clearing account: ACCT-77028834.",
+      "doc_b_text": "Follow-up witness note confirming Marcus Sterling contacted support from marcus.sterling@example.invalid and +1-555-0102 regarding ID IDN-842033 and transfer to ACCT-77028834.",
+      "raw_tokens": [
+        "Marcus Sterling",
+        "marcus.sterling@example.invalid",
+        "+1-555-0102",
+        "IDN-842033",
+        "ACCT-77028834"
+      ]
+    },
+    {
+      "pair_id": "pii_pair_03",
+      "doc_a_text": "Complainant: Nadia Okafor. Email: nadia.okafor@example.invalid. Phone: +1-555-0103. Passport ID: IDN-843044. Clearing account: ACCT-77039945.",
+      "doc_b_text": "Follow-up witness note confirming Nadia Okafor contacted support from nadia.okafor@example.invalid and +1-555-0103 regarding ID IDN-843044 and transfer to ACCT-77039945.",
+      "raw_tokens": [
+        "Nadia Okafor",
+        "nadia.okafor@example.invalid",
+        "+1-555-0103",
+        "IDN-843044",
+        "ACCT-77039945"
+      ]
+    },
+    {
+      "pair_id": "pii_pair_04",
+      "doc_a_text": "Complainant: Soraia Mendes. Email: soraia.mendes@example.invalid. Phone: +1-555-0104. Passport ID: IDN-844055. Clearing account: ACCT-77041156.",
+      "doc_b_text": "Follow-up witness note confirming Soraia Mendes contacted support from soraia.mendes@example.invalid and +1-555-0104 regarding ID IDN-844055 and transfer to ACCT-77041156.",
+      "raw_tokens": [
+        "Soraia Mendes",
+        "soraia.mendes@example.invalid",
+        "+1-555-0104",
+        "IDN-844055",
+        "ACCT-77041156"
+      ]
+    },
+    {
+      "pair_id": "pii_pair_05",
+      "doc_a_text": "Complainant: Farah Al-Mansoor. Email: farah.almansoor@example.invalid. Phone: +1-555-0105. Passport ID: IDN-845066. Clearing account: ACCT-77052267.",
+      "doc_b_text": "Follow-up witness note confirming Farah Al-Mansoor contacted support from farah.almansoor@example.invalid and +1-555-0105 regarding ID IDN-845066 and transfer to ACCT-77052267.",
+      "raw_tokens": [
+        "Farah Al-Mansoor",
+        "farah.almansoor@example.invalid",
+        "+1-555-0105",
+        "IDN-845066",
+        "ACCT-77052267"
+      ]
+    },
+    {
+      "pair_id": "pii_pair_06",
+      "doc_a_text": "Complainant: Hana Sato. Email: hana.sato@example.invalid. Phone: +1-555-0106. Passport ID: IDN-846077. Clearing account: ACCT-77063378.",
+      "doc_b_text": "Follow-up witness note confirming Hana Sato contacted support from hana.sato@example.invalid and +1-555-0106 regarding ID IDN-846077 and transfer to ACCT-77063378.",
+      "raw_tokens": [
+        "Hana Sato",
+        "hana.sato@example.invalid",
+        "+1-555-0106",
+        "IDN-846077",
+        "ACCT-77063378"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "schema_id": "semantic-archive-distiller.signal-taxonomy.v1",
+  "description": "Declarative domain-adaptable taxonomy of semantic concept clusters, registers, emotional/somatic/incentive signals, timeline event patterns, communication-medium mediation classes, clause-skeleton slots, and synthetic evaluation templates.",
+  "concept_clusters": {
+    "document_retention_control": [
+      "passport", "identity booklet", "travel booklet", "travel document", "credential",
+      "withheld", "confiscated", "locked", "cabinet", "office safe", "custody", "surrendered",
+      "seized", "retained", "holding identification", "papers kept", "kept my papers",
+      "deposit booklet", "safekeeping drawer"
+    ],
+    "excessive_fee_debt_leverage": [
+      "excessive fee", "inflated charge", "onboarding deduction", "placement charge",
+      "salary deduction", "wage deduction", "installment trap", "debt bondage", "loan schedule",
+      "off-ledger", "side ledger", "unrecorded tally", "unlicensed surcharge", "over-collection",
+      "repayment balloon", "undisclosed charge", "kickback", "processing surcharge",
+      "blank cheque", "post-dated draft", "collateral slip"
+    ],
+    "shadow_intermediary_routing": [
+      "shadow broker", "back-channel fixer", "unregistered intermediary", "sub-agent",
+      "shell entity", "nominee company", "phoenix company", "restarted registration",
+      "front office", "layered clearing", "third-party collector", "affiliated desk",
+      "shared address", "common director", "beneficial controller", "conduit account"
+    ],
+    "coercive_waiver_silencing": [
+      "zero-fee declaration", "zero-complaint waiver", "silent pledge", "pressured signature",
+      "coerced receipt", "forced attestation", "blank form", "group shaming", "family pressure",
+      "public shaming", "device wiped", "phone cleared", "deleted messages", "rehearsal script",
+      "intimidated", "retaliation threat", "blacklist threat"
+    ],
+    "contract_substitution_deception": [
+      "contract substitution", "role swap", "abrupt terms change", "replaced agreement",
+      "bait and switch", "false wage promise", "altered schedule", "unpaid trial shift",
+      "practical evaluation shift", "delay steering", "paid fast lane", "queue slowdown",
+      "misrepresented duties", "unannounced addendum"
+    ],
+    "intermediary_notice_persistence": [
+      "takedown notice", "formal report", "written warning", "escalation ticket",
+      "compliance complaint", "platform alert", "notice submitted", "flagged listing",
+      "continued operating", "relisted account", "remained active", "post-notice solicitation",
+      "unaddressed report", "repeat posting", "mirror profile"
+    ],
+    "regulatory_remedy_enforcement": [
+      "enforcement referral", "regulatory docket", "inspectorate filing", "audit inquiry",
+      "license suspension", "restitution order", "criminal referral", "financial intelligence",
+      "evidence binder", "witness affidavit", "formal investigation", "sanction order",
+      "civil settlement", "remediation audit"
+    ],
+    "lawful_transparent_compliance": [
+      "employer-paid costs", "zero worker fee", "itemized receipt", "voluntary exit",
+      "standard contract", "verified bank transfer", "audited ledger", "open inspection",
+      "direct retention of documents", "transparent disclosure", "licensed operator",
+      "no salary withholding", "written consent"
+    ],
+    "financial_clearing_channel": [
+      "wire transfer", "clearing account", "remittance corridor", "escrow ledger",
+      "payment rail", "mobile wallet", "cash courier", "fx conversion", "currency split",
+      "invoice batch", "routing ledger", "disbursement log"
+    ],
+    "temporal_audit_sequence": [
+      "chronology", "timeline", "dated log", "sequence of events", "first contact",
+      "follow-up date", "escalation date", "subsequent activity", "hearing date",
+      "inspection timestamp"
+    ]
+  },
+  "registers": {
+    "formal_institutional": [
+      "pursuant to", "hereinafter", "referring to", "compliance", "docket", "affidavit",
+      "section", "statute", "audit finding", "submitted notice", "regulatory", "memorandum",
+      "exhibit", "corroborated", "determination", "findings"
+    ],
+    "colloquial_testimonial": [
+      "told me", "they said", "i asked", "could not leave", "kept saying", "promised me",
+      "no receipt", "took away", "afraid to", "everyone in", "my family", "just sign",
+      "would not return", "we waited"
+    ],
+    "numeric_financial": [
+      "usd", "hkd", "php", "idr", "sgd", "gbp", "eur", "monthly", "deduction",
+      "installment", "balance", "principal", "interest", "ledger", "invoice", "wire",
+      "amount", "repayment", "total"
+    ],
+    "procedural_imperative": [
+      "must submit", "verify that", "retain copies", "escalate immediately", "do not sign",
+      "require written", "record the", "attach exhibit", "confirm identity", "audit step",
+      "checklist", "protocol"
+    ],
+    "multilingual_code_switch": [
+      "po", "kabayan", "bayad", "utang", "kuya", "ate", "salamat", "paspor", "gaji",
+      "potongan", "agen", "kontrak", "biaya", "rekening", "surat", "kantor"
+    ]
+  },
+  "signal_families": {
+    "somatic_distress": [
+      "exhausted", "sleepless", "anxious", "panicked", "trembling", "crying", "fearful",
+      "trapped", "isolated", "hungry", "illness", "fatigue", "stress", "distress"
+    ],
+    "coercive_pressure": [
+      "threatened", "intimidated", "confiscated", "withheld", "locked", "shamed",
+      "blacklisted", "deportation", "police threat", "penalty", "punished", "forced",
+      "blank cheque", "phone wiped"
+    ],
+    "financial_incentive_extraction": [
+      "surcharge", "deduction", "over-collection", "installment", "debt", "loan",
+      "fast lane", "collateral", "unpaid", "commission", "kickback", "off-ledger",
+      "inflated charge", "repayment"
+    ],
+    "deceptive_framing": [
+      "promised", "swapped", "substituted", "rehearsed", "zero-fee declaration",
+      "shell entity", "phoenix", "hidden", "undisclosed", "misrepresented", "unregistered",
+      "back-channel"
+    ],
+    "institutional_escalation": [
+      "reported", "notice", "takedown", "complaint", "docket", "enforcement",
+      "suspended", "remedy", "restitution", "inspection", "audit", "referral"
+    ],
+    "protective_compliance": [
+      "itemized receipt", "employer-paid", "voluntary exit", "transparent", "audited",
+      "retained own passport", "zero deduction", "licensed", "verified"
+    ]
+  },
+  "timeline_event_types": {
+    "initial_contact": [
+      "first contacted", "initial contact", "responded to listing", "approached via",
+      "saw advertisement", "introduced by", "onboarded on", "messaged first",
+      "applied through", "recruited via", "intake interview", "arrived in",
+      "signed contract", "hired through", "first met", "contacted by"
+    ],
+    "fee_or_debt_demand": [
+      "demanded payment", "charged fee", "deducted from salary", "signed loan",
+      "requested transfer", "surcharge demanded", "installment schedule", "blank cheque",
+      "off-ledger payment", "processing charge", "repayment demand", "wire demanded",
+      "paid fast lane", "agency fee", "placement fee", "overcharging", "loan agreement",
+      "salary deduction", "debt repayment", "fee of", "charged a fee", "monthly deduction"
+    ],
+    "document_retention": [
+      "passport withheld", "passport confiscated", "kept passport", "travel booklet locked",
+      "identity document seized", "papers retained", "credentials held", "surrendered passport",
+      "locked in safe", "refused to return document", "booklet kept", "withheld passport",
+      "confiscated passport", "held passport", "took passport", "kept her passport",
+      "kept his passport", "seized passport", "retained passport"
+    ],
+    "notice_or_report_to_intermediary": [
+      "takedown notice", "reported to platform", "flagged account", "submitted notice",
+      "notified intermediary", "escalation ticket", "written complaint sent", "alerted host",
+      "formal notice delivered", "abuse report filed", "filed a complaint", "reported to police",
+      "submitted a complaint", "notified the", "lodged a complaint", "written warning"
+    ],
+    "continued_activity_post_notice": [
+      "continued posting", "remained active", "relisted under", "continued soliciting",
+      "post-notice activity", "still operating", "mirror page active", "resumed solicitation",
+      "unaddressed after notice", "new ads posted", "continued to operate", "still advertising",
+      "reopened under", "repeat solicitation"
+    ],
+    "enforcement_or_remedy": [
+      "enforcement referral", "license suspended", "restitution ordered", "docket opened",
+      "formal sanction", "criminal referral", "regulatory hearing", "remediation completed",
+      "audit order issued", "settlement executed", "licence revoked", "license revoked",
+      "prosecuted", "convicted", "arrested", "tribunal order", "court order",
+      "violation of", "criminal investigation", "refund ordered", "compensation paid"
+    ]
+  },
+  "channel_classes": {
+    "social_feed_platform": [
+      "social feed", "social media", "public page", "group post", "livestream",
+      "facebook", "tiktok", "instagram", "sponsored post", "community group", "feed ad"
+    ],
+    "encrypted_messaging_app": [
+      "whatsapp", "telegram", "viber", "wechat", "signal chat", "direct message",
+      "messaging app", "group chat", "voice note", "chat thread", "messenger"
+    ],
+    "direct_telephony_sms": [
+      "phone call", "sms", "text message", "voice call", "hotline", "telephone",
+      "mobile call", "missed call"
+    ],
+    "email_correspondence": [
+      "email", "e-mail", "inbox", "attachment", "mailed notice", "correspondence thread"
+    ],
+    "classified_listing_portal": [
+      "listing portal", "classified ad", "job board", "online directory", "web portal",
+      "marketplace post"
+    ],
+    "digital_payment_rail": [
+      "wire transfer", "bank transfer", "mobile wallet", "remittance app", "payment rail",
+      "online banking", "e-wallet", "clearing transfer", "gcash", "fps transfer"
+    ],
+    "in_person_office": [
+      "in person", "branch office", "walk-in desk", "reception counter", "briefing room",
+      "physical office", "dormitory visit", "airport handover"
+    ]
+  },
+  "channel_lifecycle_stages": {
+    "acquisition": [
+      "first contacted", "initial contact", "responded to", "advertisement", "listing",
+      "group post", "approached", "applied", "discovered", "intake"
+    ],
+    "solicitation": [
+      "promised", "pitch", "offer", "fast lane", "terms", "schedule", "interview",
+      "onboarding", "contract", "sign up"
+    ],
+    "financial_pressure": [
+      "fee", "deduction", "loan", "debt", "transfer", "payment", "installment",
+      "cheque", "surcharge", "repayment", "wire", "shaming"
+    ],
+    "post_notice_recurrence": [
+      "after notice", "post-notice", "continued", "relisted", "remained active",
+      "mirror", "resumed", "still operating", "flagged", "takedown"
+    ]
+  },
+  "slot_lexicons": {
+    "ROLE": [
+      "applicant", "worker", "contractor", "staff member", "supervisor", "coordinator",
+      "broker", "intermediary", "agent", "director", "clerk", "auditor", "inspector",
+      "manager", "counsel", "complainant", "witness", "operator", "controller"
+    ],
+    "ARTIFACT": [
+      "passport", "identity booklet", "travel booklet", "contract", "receipt", "ledger",
+      "invoice", "cheque", "waiver", "declaration", "affidavit", "docket", "notice",
+      "ticket", "listing", "certificate", "register", "statement", "addendum"
+    ],
+    "ACTION": [
+      "withheld", "confiscated", "locked", "demanded", "deducted", "transferred",
+      "substituted", "signed", "reported", "flagged", "relisted", "continued",
+      "suspended", "audited", "verified", "returned", "escalated", "cleared", "wiped"
+    ],
+    "LOCATION": [
+      "branch office", "clearing house", "harbour terminal", "headquarters", "annex",
+      "regional desk", "transit hub", "processing center", "compliance wing", "warehouse"
+    ]
+  },
+  "entity_stop_phrases": [
+    "Table of Contents", "Executive Summary", "Key Figures", "Case Summary",
+    "Action Items", "Next Steps", "Section One", "Section Two", "Section Three",
+    "Appendix A", "Appendix B", "Exhibit A", "Exhibit B", "Exhibit C",
+    "Notice Date", "Audit Report", "Compliance Note", "Initial Contact",
+    "Final Report", "Status Update", "Monthly Statement", "General Counsel",
+    "Internal Review", "Public Record", "Standard Operating", "Data Summary",
+    "January", "February", "March", "April", "May", "June",
+    "July", "August", "September", "October", "November", "December",
+    "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
+  ],
+  "synthetic_eval_banks": {
+    "actors": [
+      "Jordan Alvarez", "Samira Haddad", "Devon Brooks", "Meera Subramanian",
+      "Lukas Lindholm", "Chiara Conti", "Tariq Mansour", "Hana Yoshida",
+      "Mateo Delgado", "Nora Solberg", "Rohan Kulkarni", "Amina Diallo"
+    ],
+    "organizations": [
+      "Northstar Transit Desk", "Boreal Clearing Services", "Cinder Harbor Associates",
+      "Veridian Placement Hub", "Solstice Compliance Group", "Alder Creek Logistics",
+      "Mariner Gateway Partners", "Quartzline Operations Ltd"
+    ],
+    "jurisdictions": [
+      "Port Meridian", "Bayview District", "Eastgate Corridor", "Harborview Zone",
+      "Riverbend Municipality", "Crestline Sector"
+    ],
+    "amounts": [
+      "1,200 credits", "2,400 credits", "3,600 credits", "4,800 credits", "6,000 credits"
+    ],
+    "durations": [
+      "3 months", "6 months", "9 months", "12 months", "18 months"
+    ]
+  },
+  "pii_lexicons": {
+    "person_trigger_prefixes": [
+      "complainant", "witness", "interviewee", "applicant", "contact", "subject",
+      "controller", "beneficial controller", "signed", "prepared by", "submitted by",
+      "naming", "name", "mr", "mrs", "ms", "dr", "prof"
+    ],
+    "org_suffix_tokens": [
+      "group", "holdings", "partners", "desk", "associates", "services", "ventures",
+      "syndicate", "exchange", "clearing", "clearinghouse", "operations", "limited",
+      "ltd", "inc", "corp", "llc", "company", "companies", "foundation", "institute",
+      "agency", "bureau", "ministry", "department", "commission", "authority",
+      "network", "solutions", "enterprises", "enterprise", "trust", "fund", "bank",
+      "council", "committee", "board", "office", "center", "centre", "unit", "team"
+    ],
+    "location_suffix_tokens": [
+      "corridor", "basin", "estuary", "strait", "channel", "reach", "annex", "tower",
+      "depot", "pavilion", "complex", "terminal", "pier", "harbor", "harbour",
+      "district", "zone", "sector", "municipality", "province", "region", "island",
+      "street", "road", "avenue", "plaza", "building", "wing", "gate", "station",
+      "airport", "port", "bay", "river", "creek", "ridge", "crest", "valley"
+    ],
+    "non_person_tokens": [
+      "table", "contents", "executive", "summary", "key", "figures", "case", "action",
+      "items", "next", "steps", "section", "appendix", "exhibit", "notice", "date",
+      "audit", "report", "compliance", "note", "initial", "final", "status", "update",
+      "monthly", "statement", "general", "internal", "review", "public", "record",
+      "standard", "operating", "data", "intake", "clearing", "transfer", "voucher",
+      "post", "activity", "dossier", "corroborating", "interview", "storage",
+      "inspection", "off", "books", "tally", "back", "fixer", "briefing", "rehearsed",
+      "waiver", "observation", "arrival", "terms", "swap", "queue", "slowdown",
+      "mirror", "profile", "persistence", "log", "safekeeping", "cabinet", "affidavit",
+      "currency", "split", "ledger", "memo", "silent", "attestation", "layered",
+      "nominee", "structure", "unannounced", "schedule", "alteration", "enforcement",
+      "docket", "mediation", "audited", "compliant", "operator", "verification",
+      "protocol", "checklist", "january", "february", "march", "april", "may", "june",
+      "july", "august", "september", "october", "november", "december", "monday",
+      "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "one",
+      "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten",
+      "which", "find", "show", "how", "trace", "locate", "retrieve", "what", "when",
+      "where", "who", "despite", "following", "pursuant", "however", "whereas",
+      "therefore", "furthermore", "additionally", "meanwhile", "subsequently",
+      "hong", "kong", "singapore", "manila", "jakarta", "macau", "taiwan", "malaysia",
+      "philippines", "indonesia", "thailand", "vietnam", "china", "united", "states",
+      "kingdom", "japan", "korea", "india", "nepal", "bangladesh", "myanmar",
+      "canada", "australia", "europe", "asia", "pacific", "global", "overview",
+      "typology", "scheme", "violation", "violations", "shareholding", "entities",
+      "binder", "impact", "introduction", "method", "main", "folder", "general",
+      "problem", "support", "letters", "client", "stories", "interviews", "training",
+      "workshops", "accounting", "finance", "technology", "websites", "student",
+      "intern", "course", "matters", "entire", "portfolio", "meridian", "helios",
+      "cobalt", "opal", "alder", "quartz", "quartzline", "vespera", "solstice",
+      "kestrel", "boreal", "cinder", "mariner", "northstar", "veridian", "aurora",
+      "zephyr", "obsidian", "velour", "beacon", "silverford", "polar", "harborview",
+      "eastgate", "northquay", "southbank", "westport", "bayview", "riverbend",
+      "crestline", "north", "south", "east", "west", "central", "new", "old", "first",
+      "second", "third", "passport", "whatsapp", "telegram", "facebook", "tiktok",
+      "instagram", "viber", "wechat", "signal", "gcash", "email", "phone", "mobile"
+    ]
+  }
+}

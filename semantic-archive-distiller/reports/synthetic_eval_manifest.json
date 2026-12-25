@@ -1,0 +1,27 @@
+{
+  "all_gates_passed": true,
+  "arms": [
+    "initiator_harmful",
+    "affected_harmful",
+    "lawful_control"
+  ],
+  "generated_utc": "2026-12-25T22:45:49Z",
+  "jsonl_sha256": "1ba7a103d0af661fd35b65b90b6201dbea2ef53d35b2bf32b4695faa576289f0",
+  "pii_leak_audit": {
+    "findings": [],
+    "leak_count": 0,
+    "passed": true
+  },
+  "scenario_count": 48,
+  "schema_id": "semantic-archive-distiller.synthetic-eval-pack.v1",
+  "unique_channels_covered": 7,
+  "unique_motifs_covered": 1,
+  "zero_memorization_gate": {
+    "checked_outputs": 48,
+    "forbidden_ngram_size": 6,
+    "gate_passed": true,
+    "leaked_outputs": 0,
+    "max_verbatim_ngram": 5,
+    "verbatim_leakage_pct": 0.0
+  }
+}

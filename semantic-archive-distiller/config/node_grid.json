@@ -1,0 +1,317 @@
+{
+  "schema_id": "semantic-archive-distiller.node-grid.v1",
+  "generation": 1,
+  "description": "Multi-dimensional Configuration Settings Grid governing archive extraction, PII firewalling, SQLite FTS5 BM25 indexing, TF-IDF and SVD semantic vectors, entity-concept graph traversal, grammar zero-memorization distillation, timeline and channel mediation analysis, synthetic evaluation compilation, and HTML/PDF report rendering.",
+  "axes": [
+    {
+      "name": "top_k",
+      "kind": "integer_range",
+      "low": 3,
+      "high": 20,
+      "step": 1,
+      "default": 5
+    },
+    {
+      "name": "chunk_chars",
+      "kind": "integer_range",
+      "low": 400,
+      "high": 2400,
+      "step": 200,
+      "default": 1000
+    },
+    {
+      "name": "chunk_overlap_chars",
+      "kind": "integer_range",
+      "low": 50,
+      "high": 400,
+      "step": 50,
+      "default": 150
+    },
+    {
+      "name": "max_verbatim_ngram",
+      "kind": "integer_range",
+      "low": 3,
+      "high": 7,
+      "step": 1,
+      "default": 5
+    },
+    {
+      "name": "tfidf_max_features",
+      "kind": "integer_range",
+      "low": 512,
+      "high": 8192,
+      "step": 512,
+      "default": 2560
+    },
+    {
+      "name": "svd_dims",
+      "kind": "integer_range",
+      "low": 16,
+      "high": 128,
+      "step": 16,
+      "default": 48
+    },
+    {
+      "name": "rrf_k",
+      "kind": "integer_range",
+      "low": 10,
+      "high": 100,
+      "step": 10,
+      "default": 40
+    },
+    {
+      "name": "graph_max_hops",
+      "kind": "integer_range",
+      "low": 1,
+      "high": 5,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "name": "max_file_bytes",
+      "kind": "choice",
+      "values": [1048576, 2097152, 4194304, 8388608],
+      "default": 4194304
+    },
+    {
+      "name": "per_file_timeout_sec",
+      "kind": "integer_range",
+      "low": 2,
+      "high": 30,
+      "step": 2,
+      "default": 8
+    },
+    {
+      "name": "max_files_per_scan",
+      "kind": "integer_range",
+      "low": 20,
+      "high": 500,
+      "step": 20,
+      "default": 120
+    },
+    {
+      "name": "portal_http_port",
+      "kind": "integer_range",
+      "low": 8000,
+      "high": 8999,
+      "step": 1,
+      "default": 8765
+    },
+    {
+      "name": "strict_pii_fail_closed",
+      "kind": "boolean",
+      "default": true
+    }
+  ],
+  "constraints": [
+    "chunk_overlap_chars < chunk_chars",
+    "graph_max_hops >= 2",
+    "max_verbatim_ngram <= 5",
+    "per_file_timeout_sec <= 30"
+  ],
+  "active_cell": {
+    "cell_id": "gen1-cell-orgbrain-balanced",
+    "top_k": 5,
+    "chunk_chars": 1000,
+    "chunk_overlap_chars": 150,
+    "max_verbatim_ngram": 5,
+    "tfidf_max_features": 2560,
+    "svd_dims": 48,
+    "rrf_k": 40,
+    "graph_max_hops": 3,
+    "max_file_bytes": 4194304,
+    "per_file_timeout_sec": 8,
+    "max_files_per_scan": 120,
+    "portal_http_port": 8765,
+    "strict_pii_fail_closed": true
+  },
+  "retrieval_weights": {
+    "bm25_weight": 0.9,
+    "vector_weight": 1.25,
+    "graph_neighbor_weight": 1.65,
+    "graph_bridge_weight": 2.4,
+    "concept_vector_blend": 0.68,
+    "svd_vector_blend": 0.32,
+    "candidate_pool_multiplier": 6,
+    "seed_doc_count": 4,
+    "neighbor_decay_factor": 0.65,
+    "min_edge_weight_for_traversal": 0.2,
+    "abstention_bm25_min_raw": 1.8,
+    "abstention_vector_min_cosine": 0.24,
+    "abstention_hybrid_min_score": 0.018,
+    "abstention_entity_coverage_min": 0.5,
+    "abstention_missing_entity_penalty": 0.15,
+    "abstention_disconnected_requires_path": true,
+    "tfidf_ngram_min": 1,
+    "tfidf_ngram_max": 2,
+    "tfidf_min_df": 1,
+    "svd_random_state": 20261225
+  },
+  "pii_firewall": {
+    "hash_hex_len": 8,
+    "min_phone_digits": 7,
+    "max_phone_digits": 15,
+    "min_account_digits": 8,
+    "max_account_digits": 20,
+    "min_name_token_len": 2,
+    "max_name_words": 3,
+    "default_salt_env_var": "SAD_PII_SALT",
+    "fallback_salt_token": "sad-deterministic-archive-salt-v1",
+    "pseudonymize_filenames_default": true
+  },
+  "extractor": {
+    "allowed_extensions": [
+      ".pdf",
+      ".docx",
+      ".xlsx",
+      ".csv",
+      ".txt",
+      ".md",
+      ".html",
+      ".htm",
+      ".json",
+      ".zip"
+    ],
+    "deny_path_tokens": [
+      "admin",
+      "password",
+      "passwd",
+      "contact",
+      "contacts",
+      "2fa",
+      "recovery",
+      "recoverycodes",
+      "secret",
+      "secrets",
+      "credential",
+      "credentials",
+      "login",
+      "keychain",
+      "private_key",
+      "id_rsa",
+      "token",
+      "backup_codes"
+    ],
+    "max_pdf_pages": 60,
+    "max_zip_entries": 25,
+    "max_zip_member_bytes": 1048576,
+    "max_text_chars_per_doc": 120000,
+    "max_walk_depth": 5,
+    "extensionless_probe_bytes": 512,
+    "min_printable_ratio": 0.85,
+    "csv_max_rows": 400,
+    "xlsx_max_rows_per_sheet": 300
+  },
+  "graph": {
+    "min_entity_len": 3,
+    "max_entities_per_chunk": 24,
+    "max_nodes_in_portal": 90,
+    "max_edges_in_portal": 180,
+    "max_org_brain_export_edges": 150,
+    "min_cooccur_count": 1,
+    "default_confidence_scale": 100,
+    "bridge_top_n": 15,
+    "betweenness_max_nodes": 300,
+    "cooccur_edge_weight": 0.75,
+    "mention_edge_weight": 0.9,
+    "signal_edge_weight": 0.65
+  },
+  "grammar": {
+    "min_clause_tokens": 4,
+    "max_clause_tokens": 22,
+    "max_skeletons_export": 160,
+    "max_spintax_slots": 12,
+    "spintax_verification_samples": 60,
+    "random_seed": 20261225,
+    "min_slot_ratio": 0.2
+  },
+  "timeline": {
+    "min_year": 1990,
+    "max_year": 2035,
+    "context_window_chars": 260,
+    "max_exhibits_export": 400,
+    "min_event_confidence": 55,
+    "base_event_confidence": 65,
+    "bonus_exact_day_confidence": 15,
+    "bonus_channel_confidence": 10,
+    "bonus_actor_confidence": 10,
+    "max_confidence": 98
+  },
+  "synthetic_eval": {
+    "scenarios_per_motif_cap": 3,
+    "max_total_scenarios": 48,
+    "arms": ["initiator_harmful", "affected_harmful", "lawful_control"],
+    "random_seed": 20261226,
+    "min_prompt_chars": 80
+  },
+  "statistics": {
+    "wilson_z95": 1.959963984540054,
+    "alpha": 0.05,
+    "p50_quantile": 0.5,
+    "p95_quantile": 0.95
+  },
+  "scale": {
+    "percent_basis": 100,
+    "half": 0.5,
+    "two": 2,
+    "three": 3,
+    "four": 4,
+    "five": 5,
+    "six": 6,
+    "eight": 8,
+    "ten": 10,
+    "twelve": 12,
+    "sixteen": 16,
+    "twenty": 20,
+    "thirty": 30,
+    "sixty": 60,
+    "epsilon": 1e-9,
+    "ms_per_sec": 1000,
+    "kilobyte_bytes": 1024,
+    "json_indent": 2,
+    "decimal_places_rate": 4,
+    "decimal_places_pct": 1,
+    "decimal_places_ms": 2,
+    "snippet_max_chars": 240,
+    "hash_prefix_len": 16
+  },
+  "portal_layout": {
+    "svg_width": 840,
+    "svg_height": 480,
+    "svg_pad": 48,
+    "node_radius_base": 7,
+    "node_radius_scale": 14,
+    "chart_width": 760,
+    "chart_height": 290,
+    "chart_margin_left": 70,
+    "chart_margin_right": 28,
+    "chart_margin_top": 32,
+    "chart_margin_bottom": 56,
+    "bar_group_gap": 18,
+    "max_portal_docs": 200
+  },
+  "pdf_layout": {
+    "page_format": "Letter",
+    "margin_in": 0.55,
+    "print_background": true
+  },
+  "conformance_gates": {
+    "allowed_numeric_identities": [0, 1, -1, 0.0, 1.0],
+    "forbidden_vertical_terms": [
+      "migrant",
+      "migrasia",
+      "recruitment",
+      "palermo",
+      "trafficking",
+      "ofw",
+      "mortgage",
+      "healthcare",
+      "fintech",
+      "ecommerce",
+      "real_estate",
+      "realestate",
+      "hospitality",
+      "parcel"
+    ]
+  }
+}

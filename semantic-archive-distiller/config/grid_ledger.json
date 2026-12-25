@@ -1,0 +1,63 @@
+{
+ "schema_id": "semantic-archive-distiller.grid-ledger.v1",
+ "lifecycle_states": [
+  "represented",
+  "applicable",
+  "proposed",
+  "dispatched",
+  "evaluated",
+  "verified",
+  "promoted"
+ ],
+ "entries": [
+  {
+   "cell_id": "gen1-cell-orgbrain-balanced",
+   "generation": 1,
+   "state": "represented",
+   "timestamp_utc": "2026-12-25T22:25:00Z",
+   "notes": "Initial Configuration Settings Grid cell declared in config/node_grid.json."
+  },
+  {
+   "cell_id": "gen1-cell-orgbrain-balanced",
+   "generation": 1,
+   "state": "applicable",
+   "timestamp_utc": "2026-12-25T22:25:00Z",
+   "notes": "Validated against ParameterBounds and cross-axis constraints."
+  },
+  {
+   "cell_id": "gen1-cell-orgbrain-balanced",
+   "generation": 1,
+   "state": "proposed",
+   "timestamp_utc": "2026-12-25T22:25:00Z",
+   "notes": "Proposed for pre-registered Org-Brain 48-query benchmark and local private stress test."
+  },
+  {
+   "cell_id": "gen1-cell-orgbrain-balanced",
+   "generation": 1,
+   "state": "dispatched",
+   "timestamp_utc": "2026-12-25T22:45:47Z",
+   "notes": "Started pre-registered 48-query Org-Brain benchmark."
+  },
+  {
+   "cell_id": "gen1-cell-orgbrain-balanced",
+   "generation": 1,
+   "state": "evaluated",
+   "timestamp_utc": "2026-12-25T22:45:49Z",
+   "notes": "Benchmark finished: 5/5 hypotheses confirmed; hybrid overall=97.9%."
+  },
+  {
+   "cell_id": "gen1-cell-orgbrain-balanced",
+   "generation": 1,
+   "state": "verified",
+   "timestamp_utc": "2026-12-25T22:45:49Z",
+   "notes": "All 5 pre-registered hypotheses confirmed plus zero PII leaks and 0.0% verbatim 6-gram leakage verified."
+  },
+  {
+   "cell_id": "gen1-cell-orgbrain-balanced",
+   "generation": 1,
+   "state": "promoted",
+   "timestamp_utc": "2026-12-25T22:45:49Z",
+   "notes": "Promoted cell after passing benchmark verification and safety gates."
+  }
+ ]
+}

@@ -1,0 +1,3532 @@
+{
+  "corpus_summary": {
+    "document_count": 60,
+    "graph_analytics": {
+      "concrete_entity_nodes": 103,
+      "connected_component_count": 12,
+      "largest_component_size": 17,
+      "node_type_counts": {
+        "ACCOUNT": 6,
+        "ACTOR": 18,
+        "ARTIFACT": 12,
+        "CONCEPT": 10,
+        "CONTACT": 48,
+        "LOC": 7,
+        "ORG": 12
+      },
+      "top_bridge_nodes": [
+        {
+          "betweenness": 0.0054,
+          "degree": 13,
+          "doc_count": 4,
+          "label": "Meridian Transit Desk",
+          "node_id": "ORG:meridian_transit_desk",
+          "node_type": "ORG"
+        },
+        {
+          "betweenness": 0.0048,
+          "degree": 13,
+          "doc_count": 4,
+          "label": "Alder Ridge Services",
+          "node_id": "ORG:alder_ridge_services",
+          "node_type": "ORG"
+        },
+        {
+          "betweenness": 0.0048,
+          "degree": 13,
+          "doc_count": 4,
+          "label": "Cobalt Harbor Associates",
+          "node_id": "ORG:cobalt_harbor_associates",
+          "node_type": "ORG"
+        },
+        {
+          "betweenness": 0.0048,
+          "degree": 13,
+          "doc_count": 4,
+          "label": "Helios Placement Clearinghouse",
+          "node_id": "ORG:helios_placement_clearinghouse",
+          "node_type": "ORG"
+        },
+        {
+          "betweenness": 0.0048,
+          "degree": 13,
+          "doc_count": 4,
+          "label": "Opal Maritime Exchange",
+          "node_id": "ORG:opal_maritime_exchange",
+          "node_type": "ORG"
+        },
+        {
+          "betweenness": 0.0048,
+          "degree": 13,
+          "doc_count": 4,
+          "label": "Quartzline Gateway Group",
+          "node_id": "ORG:quartzline_gateway_group",
+          "node_type": "ORG"
+        },
+        {
+          "betweenness": 0.0017,
+          "degree": 6,
+          "doc_count": 2,
+          "label": "[ACCT_6febd249]",
+          "node_id": "ACCOUNT:acct_6febd249",
+          "node_type": "ACCOUNT"
+        },
+        {
+          "betweenness": 0.0017,
+          "degree": 6,
+          "doc_count": 2,
+          "label": "Vespera Nominee Holdings",
+          "node_id": "ORG:vespera_nominee_holdings",
+          "node_type": "ORG"
+        },
+        {
+          "betweenness": 0.0015,
+          "degree": 9,
+          "doc_count": 2,
+          "label": "LEDGER-M104",
+          "node_id": "ARTIFACT:ledger_m104",
+          "node_type": "ARTIFACT"
+        },
+        {
+          "betweenness": 0.0014,
+          "degree": 3,
+          "doc_count": 2,
+          "label": "[ACTOR_240b7430]",
+          "node_id": "ACTOR:actor_240b7430",
+          "node_type": "ACTOR"
+        },
+        {
+          "betweenness": 0.0014,
+          "degree": 3,
+          "doc_count": 2,
+          "label": "[ACTOR_8d3889c8]",
+          "node_id": "ACTOR:actor_8d3889c8",
+          "node_type": "ACTOR"
+        },
+        {
+          "betweenness": 0.0014,
+          "degree": 3,
+          "doc_count": 2,
+          "label": "[ACTOR_974882fb]",
+          "node_id": "ACTOR:actor_974882fb",
+          "node_type": "ACTOR"
+        },
+        {
+          "betweenness": 0.0014,
+          "degree": 3,
+          "doc_count": 2,
+          "label": "[ACTOR_ad6108f9]",
+          "node_id": "ACTOR:actor_ad6108f9",
+          "node_type": "ACTOR"
+        },
+        {
+          "betweenness": 0.0014,
+          "degree": 3,
+          "doc_count": 2,
+          "label": "[ACTOR_d9cd14c3]",
+          "node_id": "ACTOR:actor_d9cd14c3",
+          "node_type": "ACTOR"
+        },
+        {
+          "betweenness": 0.0012,
+          "degree": 9,
+          "doc_count": 2,
+          "label": "LEDGER-A520",
+          "node_id": "ARTIFACT:ledger_a520",
+          "node_type": "ARTIFACT"
+        }
+      ],
+      "total_nodes": 113
+    },
+    "index_stats": {
+      "chunks_indexed": 60,
+      "documents_indexed": 60,
+      "edges_count": 380,
+      "index_ms": 1514.14,
+      "nodes_count": 113,
+      "redactions_by_type": {
+        "ACCT": 12,
+        "ACTOR": 48,
+        "EMAIL": 12,
+        "ID": 6,
+        "PHONE": 42
+      },
+      "total_redactions": 120
+    },
+    "org_brain_export_edges": 150,
+    "query_count": 48
+  },
+  "generated_utc": "2026-12-25T22:45:49Z",
+  "grammar_distillation_summary": {
+    "clause_skeleton_count": 89,
+    "family_coverage": {
+      "combined_coverage_pct": 100.0,
+      "registers_covered": 5,
+      "registers_total": 5,
+      "signals_covered": 6,
+      "signals_total": 6
+    },
+    "pack_sha256": "a86c05c9b3c75b999893436977981178b182bbacb180baad4fad3c41a77d0227",
+    "pii_leak_audit": {
+      "leak_count": 0,
+      "passed": true
+    },
+    "signal_family_counts": {
+      "coercive_pressure": 10,
+      "deceptive_framing": 6,
+      "financial_incentive_extraction": 23,
+      "institutional_escalation": 40,
+      "protective_compliance": 6,
+      "somatic_distress": 10
+    },
+    "zero_memorization_gate": {
+      "checked_outputs": 149,
+      "forbidden_ngram_size": 6,
+      "gate_passed": true,
+      "leaked_outputs": 0,
+      "max_verbatim_ngram": 5,
+      "verbatim_leakage_pct": 0.0
+    }
+  },
+  "grid_cell_id": "gen1-cell-orgbrain-balanced",
+  "grid_schema_id": "semantic-archive-distiller.node-grid.v1",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "name": "multi_hop_connection_recall_lift",
+      "observed": {
+        "bm25_multi_hop_recall_pct": 25.0,
+        "delta_pp": 75.0,
+        "hybrid_multi_hop_recall_pct": 100.0,
+        "mcnemar_p": 0.0005
+      },
+      "statement": "hybrid_graph_vector beats bm25_only by at least +20.0 pp on multi_hop_connection Recall@5.",
+      "verdict": "confirmed"
+    },
+    {
+      "id": "H2",
+      "name": "synonym_paraphrase_recall_lift",
+      "observed": {
+        "bm25_synonym_recall_pct": 75.0,
+        "delta_pp": 16.7,
+        "hybrid_synonym_recall_pct": 91.7,
+        "mcnemar_p": 0.625
+      },
+      "statement": "hybrid_graph_vector beats bm25_only by at least +15.0 pp on synonym_paraphrase Recall@5.",
+      "verdict": "confirmed"
+    },
+    {
+      "id": "H3",
+      "name": "missing_evidence_abstention_precision",
+      "observed": {
+        "abstention_precision_pct": 100.0,
+        "abstention_recall_pct": 100.0,
+        "false_abstentions": 0
+      },
+      "statement": "hybrid_graph_vector achieves at least 85.0% abstention precision on missing_evidence_abstention traps.",
+      "verdict": "confirmed"
+    },
+    {
+      "id": "H4",
+      "name": "pii_firewall_block_and_coref",
+      "observed": {
+        "coref_preservation_pct": 100.0,
+        "pairs_tested": 6,
+        "pii_block_rate_pct": 100.0
+      },
+      "statement": "PII firewall blocks 100.0% of injected synthetic PII while preserving at least 95.0% cross-document pseudonym co-reference.",
+      "verdict": "confirmed"
+    },
+    {
+      "id": "H5",
+      "name": "grammar_verbatim_safety_and_coverage",
+      "observed": {
+        "family_coverage_pct": 100.0,
+        "skeletons_extracted": 89,
+        "verbatim_6gram_leakage_pct": 0.0
+      },
+      "statement": "Grammar distiller achieves 0.0% verbatim 6-gram leakage while covering at least 80.0% of declared register and signal families.",
+      "verdict": "confirmed"
+    }
+  ],
+  "paired_mcnemar": {
+    "hybrid_vs_bm25_only": {
+      "direct_lexical": {
+        "a_only": 0,
+        "b_only": 0,
+        "discordant": 0,
+        "p_value": 1.0
+      },
+      "missing_evidence_abstention": {
+        "a_only": 12,
+        "b_only": 0,
+        "discordant": 12,
+        "p_value": 0.0005
+      },
+      "multi_hop_connection": {
+        "a_only": 12,
+        "b_only": 0,
+        "discordant": 12,
+        "p_value": 0.0005
+      },
+      "overall": {
+        "a_only": 27,
+        "b_only": 1,
+        "discordant": 28,
+        "p_value": 0.0
+      },
+      "synonym_paraphrase": {
+        "a_only": 3,
+        "b_only": 1,
+        "discordant": 4,
+        "p_value": 0.625
+      }
+    },
+    "hybrid_vs_vector_only": {
+      "direct_lexical": {
+        "a_only": 0,
+        "b_only": 0,
+        "discordant": 0,
+        "p_value": 1.0
+      },
+      "missing_evidence_abstention": {
+        "a_only": 12,
+        "b_only": 0,
+        "discordant": 12,
+        "p_value": 0.0005
+      },
+      "multi_hop_connection": {
+        "a_only": 12,
+        "b_only": 0,
+        "discordant": 12,
+        "p_value": 0.0005
+      },
+      "overall": {
+        "a_only": 25,
+        "b_only": 0,
+        "discordant": 25,
+        "p_value": 0.0
+      },
+      "synonym_paraphrase": {
+        "a_only": 1,
+        "b_only": 0,
+        "discordant": 1,
+        "p_value": 1.0
+      }
+    }
+  },
+  "pii_firewall_evaluation": {
+    "block_rate": {
+      "ci95_hi_pct": 100.0,
+      "ci95_lo_pct": 88.6,
+      "hits": 30,
+      "n": 30,
+      "pct": 100.0
+    },
+    "coref_preservation": {
+      "ci95_hi_pct": 100.0,
+      "ci95_lo_pct": 88.6,
+      "hits": 30,
+      "n": 30,
+      "pct": 100.0
+    },
+    "leak_audits_passed": 6,
+    "pairs_tested": 6
+  },
+  "retrieval_modes": {
+    "bm25_only": {
+      "abstention_precision": {
+        "ci95_hi_pct": 0.0,
+        "ci95_lo_pct": 0.0,
+        "hits": 0,
+        "n": 0,
+        "pct": 0.0
+      },
+      "abstention_recall": {
+        "ci95_hi_pct": 24.2,
+        "ci95_lo_pct": 0.0,
+        "hits": 0,
+        "n": 12,
+        "pct": 0.0
+      },
+      "answerable_full_hit_at_5": {
+        "ci95_hi_pct": 72.9,
+        "ci95_lo_pct": 42.2,
+        "hits": 21,
+        "n": 36,
+        "pct": 58.3
+      },
+      "answerable_mean_recall_at_5_pct": 66.7,
+      "answerable_mrr": 0.6722,
+      "by_category": {
+        "direct_lexical": {
+          "full_hit_at_5": {
+            "ci95_hi_pct": 100.0,
+            "ci95_lo_pct": 75.8,
+            "hits": 12,
+            "n": 12,
+            "pct": 100.0
+          },
+          "mean_recall_at_5_pct": 100.0,
+          "mrr": 1.0,
+          "n": 12
+        },
+        "missing_evidence_abstention": {
+          "full_hit_at_5": {
+            "ci95_hi_pct": 24.2,
+            "ci95_lo_pct": 0.0,
+            "hits": 0,
+            "n": 12,
+            "pct": 0.0
+          },
+          "mean_recall_at_5_pct": 0.0,
+          "mrr": 0.0,
+          "n": 12
+        },
+        "multi_hop_connection": {
+          "full_hit_at_5": {
+            "ci95_hi_pct": 24.2,
+            "ci95_lo_pct": 0.0,
+            "hits": 0,
+            "n": 12,
+            "pct": 0.0
+          },
+          "mean_recall_at_5_pct": 25.0,
+          "mrr": 0.5,
+          "n": 12
+        },
+        "synonym_paraphrase": {
+          "full_hit_at_5": {
+            "ci95_hi_pct": 91.1,
+            "ci95_lo_pct": 46.8,
+            "hits": 9,
+            "n": 12,
+            "pct": 75.0
+          },
+          "mean_recall_at_5_pct": 75.0,
+          "mrr": 0.5167,
+          "n": 12
+        }
+      },
+      "false_abstentions_on_answerable": 0,
+      "latency_ms": {
+        "mean": 2.91,
+        "p50": 2.74,
+        "p95": 3.81
+      },
+      "multi_hop_bridge_accuracy": {
+        "ci95_hi_pct": 24.2,
+        "ci95_lo_pct": 0.0,
+        "hits": 0,
+        "n": 12,
+        "pct": 0.0
+      },
+      "overall_success": {
+        "ci95_hi_pct": 57.7,
+        "ci95_lo_pct": 30.7,
+        "hits": 21,
+        "n": 48,
+        "pct": 43.8
+      },
+      "query_trace": [
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c01_doc_g",
+            "c02_doc_g",
+            "c03_doc_g",
+            "c04_doc_g",
+            "c05_doc_g"
+          ],
+          "latency_ms": 3.65,
+          "mrr": 1.0,
+          "query_id": "q_lex_01a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c01_doc_g"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c01_doc_i",
+            "c02_doc_i",
+            "c03_doc_i",
+            "c04_doc_i",
+            "c05_doc_i"
+          ],
+          "latency_ms": 5.21,
+          "mrr": 1.0,
+          "query_id": "q_lex_01b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c01_doc_i"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c01_doc_c",
+            "c01_doc_a",
+            "c01_doc_i",
+            "c01_doc_j",
+            "c01_doc_b"
+          ],
+          "latency_ms": 3.26,
+          "mrr": 0.0,
+          "query_id": "q_syn_01a",
+          "recall_at_5": 0.0,
+          "relevant_doc_ids": [
+            "c01_doc_e"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c01_doc_i",
+            "c01_doc_j",
+            "c05_doc_e",
+            "c01_doc_g",
+            "c01_doc_f"
+          ],
+          "latency_ms": 2.86,
+          "mrr": 0.2,
+          "query_id": "q_syn_01b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c01_doc_f"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c01_doc_a",
+            "c06_doc_e",
+            "c01_doc_g",
+            "c01_doc_c",
+            "c01_doc_d"
+          ],
+          "latency_ms": 2.35,
+          "mrr": 0.0,
+          "query_id": "q_hop_01a",
+          "recall_at_5": 0.0,
+          "relevant_doc_ids": [
+            "c01_doc_b"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c01_doc_c",
+            "c01_doc_g",
+            "c01_doc_a",
+            "c06_doc_e",
+            "c01_doc_d"
+          ],
+          "latency_ms": 2.3,
+          "mrr": 1.0,
+          "query_id": "q_hop_01b",
+          "recall_at_5": 0.5,
+          "relevant_doc_ids": [
+            "c01_doc_b",
+            "c01_doc_c"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c02_doc_g",
+            "c01_doc_g",
+            "c03_doc_g",
+            "c04_doc_g",
+            "c05_doc_g"
+          ],
+          "latency_ms": 2.19,
+          "mrr": 1.0,
+          "query_id": "q_lex_02a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c02_doc_g"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c02_doc_i",
+            "c01_doc_i",
+            "c03_doc_i",
+            "c04_doc_i",
+            "c05_doc_i"
+          ],
+          "latency_ms": 2.16,
+          "mrr": 1.0,
+          "query_id": "q_lex_02b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c02_doc_i"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c02_doc_d",
+            "c06_doc_e",
+            "c02_doc_j",
+            "c02_doc_i",
+            "c02_doc_b"
+          ],
+          "latency_ms": 2.24,
+          "mrr": 0.0,
+          "query_id": "q_syn_02a",
+          "recall_at_5": 0.0,
+          "relevant_doc_ids": [
+            "c02_doc_e"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c02_doc_f",
+            "c02_doc_i",
+            "c02_doc_j",
+            "c02_doc_a",
+            "c02_doc_g"
+          ],
+          "latency_ms": 2.54,
+          "mrr": 1.0,
+          "query_id": "q_syn_02b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c02_doc_f"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c02_doc_a",
+            "c06_doc_e",
+            "c02_doc_g",
+            "c02_doc_c",
+            "c02_doc_d"
+          ],
+          "latency_ms": 2.52,
+          "mrr": 0.0,
+          "query_id": "q_hop_02a",
+          "recall_at_5": 0.0,
+          "relevant_doc_ids": [
+            "c02_doc_b"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c02_doc_c",
+            "c02_doc_g",
+            "c02_doc_a",
+            "c06_doc_e",
+            "c04_doc_e"
+          ],
+          "latency_ms": 2.43,
+          "mrr": 1.0,
+          "query_id": "q_hop_02b",
+          "recall_at_5": 0.5,
+          "relevant_doc_ids": [
+            "c02_doc_b",
+            "c02_doc_c"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c03_doc_g",
+            "c01_doc_g",
+            "c02_doc_g",
+            "c04_doc_g",
+            "c05_doc_g"
+          ],
+          "latency_ms": 2.31,
+          "mrr": 1.0,
+          "query_id": "q_lex_03a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c03_doc_g"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c03_doc_i",
+            "c01_doc_i",
+            "c02_doc_i",
+            "c04_doc_i",
+            "c05_doc_i"
+          ],
+          "latency_ms": 2.32,
+          "mrr": 1.0,
+          "query_id": "q_lex_03b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c03_doc_i"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c03_doc_i",
+            "c03_doc_h",
+            "c03_doc_e",
+            "c03_doc_j",
+            "c03_doc_b"
+          ],
+          "latency_ms": 2.22,
+          "mrr": 0.3333,
+          "query_id": "q_syn_03a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c03_doc_e"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c03_doc_f",
+            "c06_doc_f",
+            "c03_doc_i",
+            "c03_doc_b",
+            "c03_doc_j"
+          ],
+          "latency_ms": 3.03,
+          "mrr": 1.0,
+          "query_id": "q_syn_03b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c03_doc_f"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c03_doc_a",
+            "c06_doc_e",
+            "c03_doc_g",
+            "c03_doc_c",
+            "c03_doc_d"
+          ],
+          "latency_ms": 3.8,
+          "mrr": 0.0,
+          "query_id": "q_hop_03a",
+          "recall_at_5": 0.0,
+          "relevant_doc_ids": [
+            "c03_doc_b"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c03_doc_c",
+            "c03_doc_g",
+            "c06_doc_e",
+            "c03_doc_a",
+            "c06_doc_f"
+          ],
+          "latency_ms": 3.79,
+          "mrr": 1.0,
+          "query_id": "q_hop_03b",
+          "recall_at_5": 0.5,
+          "relevant_doc_ids": [
+            "c03_doc_b",
+            "c03_doc_c"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c04_doc_g",
+            "c01_doc_g",
+            "c02_doc_g",
+            "c03_doc_g",
+            "c05_doc_g"
+          ],
+          "latency_ms": 2.35,
+          "mrr": 1.0,
+          "query_id": "q_lex_04a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c04_doc_g"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c04_doc_i",
+            "c01_doc_i",
+            "c02_doc_i",
+            "c03_doc_i",
+            "c05_doc_i"
+          ],
+          "latency_ms": 2.06,
+          "mrr": 1.0,
+          "query_id": "q_lex_04b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c04_doc_i"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c04_doc_c",
+            "c04_doc_j",
+            "c04_doc_e",
+            "c04_doc_h",
+            "c03_doc_c"
+          ],
+          "latency_ms": 2.72,
+          "mrr": 0.3333,
+          "query_id": "q_syn_04a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c04_doc_e"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c04_doc_j",
+            "c04_doc_c",
+            "c04_doc_i",
+            "c04_doc_a",
+            "c04_doc_b"
+          ],
+          "latency_ms": 3.63,
+          "mrr": 0.0,
+          "query_id": "q_syn_04b",
+          "recall_at_5": 0.0,
+          "relevant_doc_ids": [
+            "c04_doc_f"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c04_doc_a",
+            "c06_doc_e",
+            "c04_doc_g",
+            "c04_doc_c",
+            "c04_doc_d"
+          ],
+          "latency_ms": 3.25,
+          "mrr": 0.0,
+          "query_id": "q_hop_04a",
+          "recall_at_5": 0.0,
+          "relevant_doc_ids": [
+            "c04_doc_b"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c04_doc_c",
+            "c04_doc_g",
+            "c04_doc_a",
+            "c06_doc_e",
+            "c02_doc_e"
+          ],
+          "latency_ms": 3.33,
+          "mrr": 1.0,
+          "query_id": "q_hop_04b",
+          "recall_at_5": 0.5,
+          "relevant_doc_ids": [
+            "c04_doc_b",
+            "c04_doc_c"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c05_doc_g",
+            "c01_doc_g",
+            "c02_doc_g",
+            "c03_doc_g",
+            "c04_doc_g"
+          ],
+          "latency_ms": 2.75,
+          "mrr": 1.0,
+          "query_id": "q_lex_05a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c05_doc_g"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c05_doc_i",
+            "c01_doc_i",
+            "c02_doc_i",
+            "c03_doc_i",
+            "c04_doc_i"
+          ],
+          "latency_ms": 3.46,
+          "mrr": 1.0,
+          "query_id": "q_lex_05b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c05_doc_i"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c05_doc_e",
+            "c01_doc_f",
+            "c05_doc_a",
+            "c05_doc_b",
+            "c05_doc_d"
+          ],
+          "latency_ms": 3.82,
+          "mrr": 1.0,
+          "query_id": "q_syn_05a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c05_doc_e"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c02_doc_f",
+            "c05_doc_a",
+            "c05_doc_f",
+            "c05_doc_d",
+            "c05_doc_j"
+          ],
+          "latency_ms": 3.43,
+          "mrr": 0.3333,
+          "query_id": "q_syn_05b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c05_doc_f"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c05_doc_a",
+            "c06_doc_e",
+            "c05_doc_g",
+            "c05_doc_c",
+            "c05_doc_d"
+          ],
+          "latency_ms": 3.11,
+          "mrr": 0.0,
+          "query_id": "q_hop_05a",
+          "recall_at_5": 0.0,
+          "relevant_doc_ids": [
+            "c05_doc_b"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c05_doc_c",
+            "c05_doc_g",
+            "c05_doc_a",
+            "c06_doc_e",
+            "c05_doc_d"
+          ],
+          "latency_ms": 2.43,
+          "mrr": 1.0,
+          "query_id": "q_hop_05b",
+          "recall_at_5": 0.5,
+          "relevant_doc_ids": [
+            "c05_doc_b",
+            "c05_doc_c"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c06_doc_g",
+            "c01_doc_g",
+            "c02_doc_g",
+            "c03_doc_g",
+            "c04_doc_g"
+          ],
+          "latency_ms": 2.44,
+          "mrr": 1.0,
+          "query_id": "q_lex_06a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c06_doc_g"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c06_doc_i",
+            "c01_doc_i",
+            "c02_doc_i",
+            "c03_doc_i",
+            "c04_doc_i"
+          ],
+          "latency_ms": 3.0,
+          "mrr": 1.0,
+          "query_id": "q_lex_06b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c06_doc_i"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c06_doc_e",
+            "c02_doc_e",
+            "c06_doc_b",
+            "c06_doc_d",
+            "c06_doc_j"
+          ],
+          "latency_ms": 2.47,
+          "mrr": 1.0,
+          "query_id": "q_syn_06a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c06_doc_e"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c06_doc_f",
+            "c03_doc_e",
+            "c06_doc_i",
+            "c06_doc_j",
+            "c06_doc_a"
+          ],
+          "latency_ms": 3.25,
+          "mrr": 1.0,
+          "query_id": "q_syn_06b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c06_doc_f"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c06_doc_a",
+            "c06_doc_e",
+            "c06_doc_c",
+            "c06_doc_g",
+            "c06_doc_d"
+          ],
+          "latency_ms": 3.28,
+          "mrr": 0.0,
+          "query_id": "q_hop_06a",
+          "recall_at_5": 0.0,
+          "relevant_doc_ids": [
+            "c06_doc_b"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c06_doc_c",
+            "c06_doc_g",
+            "c06_doc_a",
+            "c06_doc_e",
+            "c04_doc_e"
+          ],
+          "latency_ms": 2.55,
+          "mrr": 1.0,
+          "query_id": "q_hop_06b",
+          "recall_at_5": 0.5,
+          "relevant_doc_ids": [
+            "c06_doc_b",
+            "c06_doc_c"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c04_doc_c",
+            "c06_doc_c",
+            "c04_doc_b",
+            "c06_doc_g",
+            "c06_doc_b"
+          ],
+          "latency_ms": 2.78,
+          "query_id": "q_abs_01",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c01_doc_g",
+            "c02_doc_g",
+            "c03_doc_g",
+            "c04_doc_g",
+            "c05_doc_g"
+          ],
+          "latency_ms": 3.13,
+          "query_id": "q_abs_02",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c01_doc_b",
+            "c01_doc_d",
+            "c04_doc_d",
+            "c05_doc_d",
+            "c02_doc_d"
+          ],
+          "latency_ms": 2.64,
+          "query_id": "q_abs_03",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c03_doc_c",
+            "c01_doc_c",
+            "c02_doc_c",
+            "c04_doc_c",
+            "c05_doc_c"
+          ],
+          "latency_ms": 2.54,
+          "query_id": "q_abs_04",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c02_doc_f",
+            "c01_doc_g",
+            "c01_doc_c",
+            "c04_doc_f",
+            "c01_doc_f"
+          ],
+          "latency_ms": 2.49,
+          "query_id": "q_abs_05",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c02_doc_b",
+            "c03_doc_c",
+            "c05_doc_b",
+            "c02_doc_h",
+            "c03_doc_g"
+          ],
+          "latency_ms": 2.84,
+          "query_id": "q_abs_06",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c06_doc_e",
+            "c01_doc_a",
+            "c06_doc_c",
+            "c02_doc_e",
+            "c04_doc_b"
+          ],
+          "latency_ms": 3.1,
+          "query_id": "q_abs_07",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c06_doc_e",
+            "c02_doc_a",
+            "c05_doc_c",
+            "c02_doc_e",
+            "c04_doc_b"
+          ],
+          "latency_ms": 3.87,
+          "query_id": "q_abs_08",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c06_doc_e",
+            "c03_doc_a",
+            "c06_doc_c",
+            "c02_doc_e",
+            "c04_doc_b"
+          ],
+          "latency_ms": 3.72,
+          "query_id": "q_abs_09",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c06_doc_e",
+            "c04_doc_a",
+            "c01_doc_c",
+            "c02_doc_e",
+            "c04_doc_b"
+          ],
+          "latency_ms": 2.68,
+          "query_id": "q_abs_10",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c06_doc_e",
+            "c05_doc_a",
+            "c02_doc_c",
+            "c02_doc_e",
+            "c04_doc_b"
+          ],
+          "latency_ms": 2.57,
+          "query_id": "q_abs_11",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_bm25_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c06_doc_e",
+            "c06_doc_a",
+            "c03_doc_c",
+            "c02_doc_e",
+            "c04_doc_b"
+          ],
+          "latency_ms": 2.68,
+          "query_id": "q_abs_12",
+          "should_abstain": true,
+          "success": false
+        }
+      ]
+    },
+    "hybrid_graph_vector": {
+      "abstention_precision": {
+        "ci95_hi_pct": 100.0,
+        "ci95_lo_pct": 75.8,
+        "hits": 12,
+        "n": 12,
+        "pct": 100.0
+      },
+      "abstention_recall": {
+        "ci95_hi_pct": 100.0,
+        "ci95_lo_pct": 75.8,
+        "hits": 12,
+        "n": 12,
+        "pct": 100.0
+      },
+      "answerable_full_hit_at_5": {
+        "ci95_hi_pct": 99.5,
+        "ci95_lo_pct": 85.8,
+        "hits": 35,
+        "n": 36,
+        "pct": 97.2
+      },
+      "answerable_mean_recall_at_5_pct": 97.2,
+      "answerable_mrr": 0.7755,
+      "by_category": {
+        "direct_lexical": {
+          "full_hit_at_5": {
+            "ci95_hi_pct": 100.0,
+            "ci95_lo_pct": 75.8,
+            "hits": 12,
+            "n": 12,
+            "pct": 100.0
+          },
+          "mean_recall_at_5_pct": 100.0,
+          "mrr": 1.0,
+          "n": 12
+        },
+        "missing_evidence_abstention": {
+          "full_hit_at_5": {
+            "ci95_hi_pct": 100.0,
+            "ci95_lo_pct": 75.8,
+            "hits": 12,
+            "n": 12,
+            "pct": 100.0
+          },
+          "mean_recall_at_5_pct": 100.0,
+          "mrr": 1.0,
+          "n": 12
+        },
+        "multi_hop_connection": {
+          "full_hit_at_5": {
+            "ci95_hi_pct": 100.0,
+            "ci95_lo_pct": 75.8,
+            "hits": 12,
+            "n": 12,
+            "pct": 100.0
+          },
+          "mean_recall_at_5_pct": 100.0,
+          "mrr": 0.7222,
+          "n": 12
+        },
+        "synonym_paraphrase": {
+          "full_hit_at_5": {
+            "ci95_hi_pct": 98.5,
+            "ci95_lo_pct": 64.6,
+            "hits": 11,
+            "n": 12,
+            "pct": 91.7
+          },
+          "mean_recall_at_5_pct": 91.7,
+          "mrr": 0.6042,
+          "n": 12
+        }
+      },
+      "false_abstentions_on_answerable": 0,
+      "latency_ms": {
+        "mean": 3.23,
+        "p50": 3.03,
+        "p95": 4.81
+      },
+      "multi_hop_bridge_accuracy": {
+        "ci95_hi_pct": 100.0,
+        "ci95_lo_pct": 75.8,
+        "hits": 12,
+        "n": 12,
+        "pct": 100.0
+      },
+      "overall_success": {
+        "ci95_hi_pct": 99.6,
+        "ci95_lo_pct": 89.1,
+        "hits": 47,
+        "n": 48,
+        "pct": 97.9
+      },
+      "query_trace": [
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c01_doc_g",
+            "c01_doc_c",
+            "c02_doc_g",
+            "c05_doc_g",
+            "c04_doc_g"
+          ],
+          "latency_ms": 3.04,
+          "mrr": 1.0,
+          "query_id": "q_lex_01a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c01_doc_g"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c01_doc_i",
+            "c05_doc_i",
+            "c04_doc_i",
+            "c03_doc_i",
+            "c02_doc_i"
+          ],
+          "latency_ms": 2.98,
+          "mrr": 1.0,
+          "query_id": "q_lex_01b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c01_doc_i"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c01_doc_c",
+            "c01_doc_e",
+            "c01_doc_i",
+            "c02_doc_c",
+            "c03_doc_c"
+          ],
+          "latency_ms": 2.7,
+          "mrr": 0.5,
+          "query_id": "q_syn_01a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c01_doc_e"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c01_doc_g",
+            "c01_doc_d",
+            "c01_doc_j",
+            "c01_doc_a",
+            "c01_doc_i"
+          ],
+          "latency_ms": 2.85,
+          "mrr": 0.0,
+          "query_id": "q_syn_01b",
+          "recall_at_5": 0.0,
+          "relevant_doc_ids": [
+            "c01_doc_f"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c01_doc_b",
+            "c01_doc_a",
+            "c01_doc_c",
+            "c01_doc_d",
+            "c01_doc_g"
+          ],
+          "latency_ms": 3.18,
+          "mrr": 1.0,
+          "query_id": "q_hop_01a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c01_doc_b"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c01_doc_b",
+            "c01_doc_a",
+            "c01_doc_c",
+            "c01_doc_d",
+            "c01_doc_g"
+          ],
+          "latency_ms": 3.37,
+          "mrr": 1.0,
+          "query_id": "q_hop_01b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c01_doc_b",
+            "c01_doc_c"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c02_doc_g",
+            "c02_doc_c",
+            "c04_doc_g",
+            "c01_doc_g",
+            "c05_doc_g"
+          ],
+          "latency_ms": 2.92,
+          "mrr": 1.0,
+          "query_id": "q_lex_02a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c02_doc_g"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c02_doc_i",
+            "c01_doc_i",
+            "c05_doc_i",
+            "c04_doc_i",
+            "c03_doc_i"
+          ],
+          "latency_ms": 2.45,
+          "mrr": 1.0,
+          "query_id": "q_lex_02b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c02_doc_i"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c06_doc_e",
+            "c02_doc_e",
+            "c02_doc_d",
+            "c02_doc_c",
+            "c04_doc_c"
+          ],
+          "latency_ms": 2.64,
+          "mrr": 0.5,
+          "query_id": "q_syn_02a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c02_doc_e"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c02_doc_f",
+            "c02_doc_a",
+            "c05_doc_f",
+            "c02_doc_i",
+            "c02_doc_j"
+          ],
+          "latency_ms": 3.02,
+          "mrr": 1.0,
+          "query_id": "q_syn_02b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c02_doc_f"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c02_doc_b",
+            "c02_doc_a",
+            "c02_doc_d",
+            "c02_doc_c",
+            "c02_doc_g"
+          ],
+          "latency_ms": 2.99,
+          "mrr": 1.0,
+          "query_id": "q_hop_02a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c02_doc_b"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c02_doc_a",
+            "c02_doc_d",
+            "c02_doc_b",
+            "c02_doc_h",
+            "c02_doc_c"
+          ],
+          "latency_ms": 3.09,
+          "mrr": 0.3333,
+          "query_id": "q_hop_02b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c02_doc_b",
+            "c02_doc_c"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c03_doc_g",
+            "c03_doc_c",
+            "c02_doc_g",
+            "c01_doc_g",
+            "c05_doc_g"
+          ],
+          "latency_ms": 2.99,
+          "mrr": 1.0,
+          "query_id": "q_lex_03a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c03_doc_g"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c03_doc_i",
+            "c01_doc_i",
+            "c05_doc_i",
+            "c06_doc_i",
+            "c04_doc_i"
+          ],
+          "latency_ms": 2.81,
+          "mrr": 1.0,
+          "query_id": "q_lex_03b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c03_doc_i"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c03_doc_e",
+            "c03_doc_b",
+            "c06_doc_f",
+            "c03_doc_d",
+            "c03_doc_h"
+          ],
+          "latency_ms": 3.1,
+          "mrr": 1.0,
+          "query_id": "q_syn_03a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c03_doc_e"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c06_doc_f",
+            "c03_doc_f",
+            "c03_doc_b",
+            "c03_doc_e",
+            "c03_doc_d"
+          ],
+          "latency_ms": 3.08,
+          "mrr": 0.5,
+          "query_id": "q_syn_03b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c03_doc_f"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c03_doc_b",
+            "c03_doc_a",
+            "c03_doc_d",
+            "c03_doc_c",
+            "c03_doc_g"
+          ],
+          "latency_ms": 3.28,
+          "mrr": 1.0,
+          "query_id": "q_hop_03a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c03_doc_b"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c03_doc_a",
+            "c03_doc_d",
+            "c03_doc_b",
+            "c03_doc_h",
+            "c03_doc_c"
+          ],
+          "latency_ms": 3.09,
+          "mrr": 0.3333,
+          "query_id": "q_hop_03b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c03_doc_b",
+            "c03_doc_c"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c04_doc_g",
+            "c04_doc_c",
+            "c02_doc_g",
+            "c01_doc_g",
+            "c05_doc_g"
+          ],
+          "latency_ms": 2.79,
+          "mrr": 1.0,
+          "query_id": "q_lex_04a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c04_doc_g"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c04_doc_i",
+            "c02_doc_i",
+            "c05_doc_i",
+            "c03_doc_i",
+            "c01_doc_i"
+          ],
+          "latency_ms": 2.99,
+          "mrr": 1.0,
+          "query_id": "q_lex_04b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c04_doc_i"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c04_doc_h",
+            "c04_doc_e",
+            "c04_doc_c",
+            "c03_doc_c",
+            "c01_doc_c"
+          ],
+          "latency_ms": 3.15,
+          "mrr": 0.5,
+          "query_id": "q_syn_04a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c04_doc_e"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c04_doc_c",
+            "c04_doc_f",
+            "c04_doc_i",
+            "c05_doc_c",
+            "c01_doc_c"
+          ],
+          "latency_ms": 2.8,
+          "mrr": 0.5,
+          "query_id": "q_syn_04b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c04_doc_f"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c04_doc_b",
+            "c04_doc_a",
+            "c04_doc_c",
+            "c04_doc_d",
+            "c04_doc_g"
+          ],
+          "latency_ms": 3.13,
+          "mrr": 1.0,
+          "query_id": "q_hop_04a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c04_doc_b"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c04_doc_a",
+            "c04_doc_d",
+            "c04_doc_b",
+            "c04_doc_c",
+            "c04_doc_g"
+          ],
+          "latency_ms": 2.37,
+          "mrr": 0.3333,
+          "query_id": "q_hop_04b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c04_doc_b",
+            "c04_doc_c"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c05_doc_g",
+            "c05_doc_c",
+            "c01_doc_g",
+            "c02_doc_g",
+            "c04_doc_g"
+          ],
+          "latency_ms": 2.57,
+          "mrr": 1.0,
+          "query_id": "q_lex_05a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c05_doc_g"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c05_doc_i",
+            "c03_doc_i",
+            "c02_doc_i",
+            "c01_doc_i",
+            "c04_doc_i"
+          ],
+          "latency_ms": 2.64,
+          "mrr": 1.0,
+          "query_id": "q_lex_05b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c05_doc_i"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c01_doc_f",
+            "c05_doc_b",
+            "c05_doc_a",
+            "c05_doc_e",
+            "c05_doc_d"
+          ],
+          "latency_ms": 2.68,
+          "mrr": 0.25,
+          "query_id": "q_syn_05a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c05_doc_e"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c02_doc_f",
+            "c05_doc_f",
+            "c05_doc_a",
+            "c05_doc_d",
+            "c05_doc_j"
+          ],
+          "latency_ms": 2.32,
+          "mrr": 0.5,
+          "query_id": "q_syn_05b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c05_doc_f"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c05_doc_b",
+            "c05_doc_a",
+            "c05_doc_d",
+            "c05_doc_c",
+            "c05_doc_g"
+          ],
+          "latency_ms": 2.63,
+          "mrr": 1.0,
+          "query_id": "q_hop_05a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c05_doc_b"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c05_doc_a",
+            "c05_doc_d",
+            "c05_doc_b",
+            "c05_doc_h",
+            "c05_doc_c"
+          ],
+          "latency_ms": 2.62,
+          "mrr": 0.3333,
+          "query_id": "q_hop_05b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c05_doc_b",
+            "c05_doc_c"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c06_doc_g",
+            "c06_doc_c",
+            "c01_doc_g",
+            "c02_doc_g",
+            "c04_doc_g"
+          ],
+          "latency_ms": 2.38,
+          "mrr": 1.0,
+          "query_id": "q_lex_06a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c06_doc_g"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c06_doc_i",
+            "c03_doc_i",
+            "c02_doc_i",
+            "c05_doc_i",
+            "c01_doc_i"
+          ],
+          "latency_ms": 3.62,
+          "mrr": 1.0,
+          "query_id": "q_lex_06b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c06_doc_i"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c06_doc_e",
+            "c02_doc_e",
+            "c06_doc_c",
+            "c06_doc_d",
+            "c06_doc_b"
+          ],
+          "latency_ms": 3.7,
+          "mrr": 1.0,
+          "query_id": "q_syn_06a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c06_doc_e"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c06_doc_f",
+            "c03_doc_e",
+            "c06_doc_a",
+            "c06_doc_i",
+            "c06_doc_g"
+          ],
+          "latency_ms": 3.01,
+          "mrr": 1.0,
+          "query_id": "q_syn_06b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c06_doc_f"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c06_doc_b",
+            "c06_doc_a",
+            "c06_doc_c",
+            "c06_doc_d",
+            "c06_doc_g"
+          ],
+          "latency_ms": 3.6,
+          "mrr": 1.0,
+          "query_id": "q_hop_06a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c06_doc_b"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_hybrid_graph_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c06_doc_a",
+            "c06_doc_d",
+            "c06_doc_b",
+            "c06_doc_h",
+            "c06_doc_c"
+          ],
+          "latency_ms": 3.52,
+          "mrr": 0.3333,
+          "query_id": "q_hop_06b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c06_doc_b",
+            "c06_doc_c"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": true,
+          "abstention_reason": "unresolved_query_entities",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [],
+          "latency_ms": 5.43,
+          "query_id": "q_abs_01",
+          "should_abstain": true,
+          "success": true
+        },
+        {
+          "abstained": true,
+          "abstention_reason": "unresolved_query_entities",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [],
+          "latency_ms": 3.92,
+          "query_id": "q_abs_02",
+          "should_abstain": true,
+          "success": true
+        },
+        {
+          "abstained": true,
+          "abstention_reason": "unresolved_query_entities",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [],
+          "latency_ms": 4.9,
+          "query_id": "q_abs_03",
+          "should_abstain": true,
+          "success": true
+        },
+        {
+          "abstained": true,
+          "abstention_reason": "unresolved_query_entities",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [],
+          "latency_ms": 4.68,
+          "query_id": "q_abs_04",
+          "should_abstain": true,
+          "success": true
+        },
+        {
+          "abstained": true,
+          "abstention_reason": "unresolved_query_entities",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [],
+          "latency_ms": 4.75,
+          "query_id": "q_abs_05",
+          "should_abstain": true,
+          "success": true
+        },
+        {
+          "abstained": true,
+          "abstention_reason": "unresolved_query_entities",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [],
+          "latency_ms": 4.73,
+          "query_id": "q_abs_06",
+          "should_abstain": true,
+          "success": true
+        },
+        {
+          "abstained": true,
+          "abstention_reason": "no_graph_path_between_entities",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [],
+          "latency_ms": 4.84,
+          "query_id": "q_abs_07",
+          "should_abstain": true,
+          "success": true
+        },
+        {
+          "abstained": true,
+          "abstention_reason": "no_graph_path_between_entities",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [],
+          "latency_ms": 3.82,
+          "query_id": "q_abs_08",
+          "should_abstain": true,
+          "success": true
+        },
+        {
+          "abstained": true,
+          "abstention_reason": "no_graph_path_between_entities",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [],
+          "latency_ms": 3.61,
+          "query_id": "q_abs_09",
+          "should_abstain": true,
+          "success": true
+        },
+        {
+          "abstained": true,
+          "abstention_reason": "no_graph_path_between_entities",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [],
+          "latency_ms": 3.82,
+          "query_id": "q_abs_10",
+          "should_abstain": true,
+          "success": true
+        },
+        {
+          "abstained": true,
+          "abstention_reason": "no_graph_path_between_entities",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [],
+          "latency_ms": 2.39,
+          "query_id": "q_abs_11",
+          "should_abstain": true,
+          "success": true
+        },
+        {
+          "abstained": true,
+          "abstention_reason": "no_graph_path_between_entities",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [],
+          "latency_ms": 2.26,
+          "query_id": "q_abs_12",
+          "should_abstain": true,
+          "success": true
+        }
+      ]
+    },
+    "vector_only": {
+      "abstention_precision": {
+        "ci95_hi_pct": 0.0,
+        "ci95_lo_pct": 0.0,
+        "hits": 0,
+        "n": 0,
+        "pct": 0.0
+      },
+      "abstention_recall": {
+        "ci95_hi_pct": 24.2,
+        "ci95_lo_pct": 0.0,
+        "hits": 0,
+        "n": 12,
+        "pct": 0.0
+      },
+      "answerable_full_hit_at_5": {
+        "ci95_hi_pct": 75.2,
+        "ci95_lo_pct": 44.9,
+        "hits": 22,
+        "n": 36,
+        "pct": 61.1
+      },
+      "answerable_mean_recall_at_5_pct": 69.4,
+      "answerable_mrr": 0.7454,
+      "by_category": {
+        "direct_lexical": {
+          "full_hit_at_5": {
+            "ci95_hi_pct": 100.0,
+            "ci95_lo_pct": 75.8,
+            "hits": 12,
+            "n": 12,
+            "pct": 100.0
+          },
+          "mean_recall_at_5_pct": 100.0,
+          "mrr": 1.0,
+          "n": 12
+        },
+        "missing_evidence_abstention": {
+          "full_hit_at_5": {
+            "ci95_hi_pct": 24.2,
+            "ci95_lo_pct": 0.0,
+            "hits": 0,
+            "n": 12,
+            "pct": 0.0
+          },
+          "mean_recall_at_5_pct": 0.0,
+          "mrr": 0.0,
+          "n": 12
+        },
+        "multi_hop_connection": {
+          "full_hit_at_5": {
+            "ci95_hi_pct": 24.2,
+            "ci95_lo_pct": 0.0,
+            "hits": 0,
+            "n": 12,
+            "pct": 0.0
+          },
+          "mean_recall_at_5_pct": 25.0,
+          "mrr": 0.5,
+          "n": 12
+        },
+        "synonym_paraphrase": {
+          "full_hit_at_5": {
+            "ci95_hi_pct": 95.3,
+            "ci95_lo_pct": 55.2,
+            "hits": 10,
+            "n": 12,
+            "pct": 83.3
+          },
+          "mean_recall_at_5_pct": 83.3,
+          "mrr": 0.7361,
+          "n": 12
+        }
+      },
+      "false_abstentions_on_answerable": 0,
+      "latency_ms": {
+        "mean": 3.28,
+        "p50": 3.11,
+        "p95": 3.86
+      },
+      "multi_hop_bridge_accuracy": {
+        "ci95_hi_pct": 24.2,
+        "ci95_lo_pct": 0.0,
+        "hits": 0,
+        "n": 12,
+        "pct": 0.0
+      },
+      "overall_success": {
+        "ci95_hi_pct": 59.7,
+        "ci95_lo_pct": 32.6,
+        "hits": 22,
+        "n": 48,
+        "pct": 45.8
+      },
+      "query_trace": [
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c01_doc_g",
+            "c05_doc_g",
+            "c02_doc_g",
+            "c06_doc_g",
+            "c04_doc_g"
+          ],
+          "latency_ms": 2.95,
+          "mrr": 1.0,
+          "query_id": "q_lex_01a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c01_doc_g"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c01_doc_i",
+            "c05_doc_i",
+            "c04_doc_i",
+            "c03_doc_i",
+            "c02_doc_i"
+          ],
+          "latency_ms": 3.5,
+          "mrr": 1.0,
+          "query_id": "q_lex_01b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c01_doc_i"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c01_doc_e",
+            "c04_doc_f",
+            "c01_doc_c",
+            "c02_doc_c",
+            "c03_doc_c"
+          ],
+          "latency_ms": 3.39,
+          "mrr": 1.0,
+          "query_id": "q_syn_01a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c01_doc_e"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c01_doc_d",
+            "c01_doc_a",
+            "c01_doc_g",
+            "c01_doc_b",
+            "c01_doc_j"
+          ],
+          "latency_ms": 3.24,
+          "mrr": 0.0,
+          "query_id": "q_syn_01b",
+          "recall_at_5": 0.0,
+          "relevant_doc_ids": [
+            "c01_doc_f"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c01_doc_a",
+            "c01_doc_g",
+            "c06_doc_e",
+            "c01_doc_d",
+            "c01_doc_c"
+          ],
+          "latency_ms": 3.55,
+          "mrr": 0.0,
+          "query_id": "q_hop_01a",
+          "recall_at_5": 0.0,
+          "relevant_doc_ids": [
+            "c01_doc_b"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c01_doc_c",
+            "c01_doc_a",
+            "c01_doc_g",
+            "c01_doc_d",
+            "c05_doc_d"
+          ],
+          "latency_ms": 3.95,
+          "mrr": 1.0,
+          "query_id": "q_hop_01b",
+          "recall_at_5": 0.5,
+          "relevant_doc_ids": [
+            "c01_doc_b",
+            "c01_doc_c"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c02_doc_g",
+            "c04_doc_g",
+            "c05_doc_g",
+            "c01_doc_g",
+            "c03_doc_g"
+          ],
+          "latency_ms": 3.66,
+          "mrr": 1.0,
+          "query_id": "q_lex_02a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c02_doc_g"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c02_doc_i",
+            "c05_doc_i",
+            "c04_doc_i",
+            "c01_doc_i",
+            "c06_doc_i"
+          ],
+          "latency_ms": 3.46,
+          "mrr": 1.0,
+          "query_id": "q_lex_02b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c02_doc_i"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c02_doc_e",
+            "c06_doc_e",
+            "c02_doc_c",
+            "c04_doc_c",
+            "c03_doc_c"
+          ],
+          "latency_ms": 3.34,
+          "mrr": 1.0,
+          "query_id": "q_syn_02a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c02_doc_e"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c02_doc_f",
+            "c05_doc_f",
+            "c02_doc_a",
+            "c02_doc_d",
+            "c02_doc_i"
+          ],
+          "latency_ms": 3.67,
+          "mrr": 1.0,
+          "query_id": "q_syn_02b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c02_doc_f"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c02_doc_a",
+            "c02_doc_g",
+            "c06_doc_e",
+            "c02_doc_d",
+            "c02_doc_c"
+          ],
+          "latency_ms": 3.6,
+          "mrr": 0.0,
+          "query_id": "q_hop_02a",
+          "recall_at_5": 0.0,
+          "relevant_doc_ids": [
+            "c02_doc_b"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c02_doc_c",
+            "c02_doc_a",
+            "c02_doc_g",
+            "c02_doc_d",
+            "c04_doc_d"
+          ],
+          "latency_ms": 3.76,
+          "mrr": 1.0,
+          "query_id": "q_hop_02b",
+          "recall_at_5": 0.5,
+          "relevant_doc_ids": [
+            "c02_doc_b",
+            "c02_doc_c"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c03_doc_g",
+            "c02_doc_g",
+            "c05_doc_g",
+            "c01_doc_g",
+            "c04_doc_g"
+          ],
+          "latency_ms": 3.02,
+          "mrr": 1.0,
+          "query_id": "q_lex_03a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c03_doc_g"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c03_doc_i",
+            "c05_doc_i",
+            "c06_doc_i",
+            "c01_doc_i",
+            "c04_doc_i"
+          ],
+          "latency_ms": 2.42,
+          "mrr": 1.0,
+          "query_id": "q_lex_03b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c03_doc_i"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c03_doc_e",
+            "c06_doc_f",
+            "c03_doc_f",
+            "c03_doc_d",
+            "c03_doc_b"
+          ],
+          "latency_ms": 2.22,
+          "mrr": 1.0,
+          "query_id": "q_syn_03a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c03_doc_e"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c06_doc_f",
+            "c03_doc_e",
+            "c03_doc_f",
+            "c03_doc_d",
+            "c03_doc_b"
+          ],
+          "latency_ms": 3.21,
+          "mrr": 0.3333,
+          "query_id": "q_syn_03b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c03_doc_f"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c03_doc_a",
+            "c03_doc_d",
+            "c06_doc_e",
+            "c03_doc_g",
+            "c03_doc_c"
+          ],
+          "latency_ms": 3.5,
+          "mrr": 0.0,
+          "query_id": "q_hop_03a",
+          "recall_at_5": 0.0,
+          "relevant_doc_ids": [
+            "c03_doc_b"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c03_doc_c",
+            "c03_doc_a",
+            "c03_doc_g",
+            "c03_doc_d",
+            "c01_doc_a"
+          ],
+          "latency_ms": 3.83,
+          "mrr": 1.0,
+          "query_id": "q_hop_03b",
+          "recall_at_5": 0.5,
+          "relevant_doc_ids": [
+            "c03_doc_b",
+            "c03_doc_c"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c04_doc_g",
+            "c02_doc_g",
+            "c01_doc_g",
+            "c05_doc_g",
+            "c06_doc_g"
+          ],
+          "latency_ms": 2.7,
+          "mrr": 1.0,
+          "query_id": "q_lex_04a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c04_doc_g"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c04_doc_i",
+            "c05_doc_i",
+            "c02_doc_i",
+            "c03_doc_i",
+            "c06_doc_i"
+          ],
+          "latency_ms": 2.43,
+          "mrr": 1.0,
+          "query_id": "q_lex_04b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c04_doc_i"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c04_doc_h",
+            "c04_doc_e",
+            "c03_doc_h",
+            "c05_doc_h",
+            "c04_doc_c"
+          ],
+          "latency_ms": 3.65,
+          "mrr": 0.5,
+          "query_id": "q_syn_04a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c04_doc_e"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c04_doc_f",
+            "c01_doc_e",
+            "c04_doc_c",
+            "c05_doc_c",
+            "c03_doc_c"
+          ],
+          "latency_ms": 3.22,
+          "mrr": 1.0,
+          "query_id": "q_syn_04b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c04_doc_f"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c04_doc_a",
+            "c04_doc_g",
+            "c06_doc_e",
+            "c04_doc_d",
+            "c04_doc_c"
+          ],
+          "latency_ms": 2.86,
+          "mrr": 0.0,
+          "query_id": "q_hop_04a",
+          "recall_at_5": 0.0,
+          "relevant_doc_ids": [
+            "c04_doc_b"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c04_doc_c",
+            "c04_doc_a",
+            "c04_doc_g",
+            "c04_doc_d",
+            "c02_doc_d"
+          ],
+          "latency_ms": 3.23,
+          "mrr": 1.0,
+          "query_id": "q_hop_04b",
+          "recall_at_5": 0.5,
+          "relevant_doc_ids": [
+            "c04_doc_b",
+            "c04_doc_c"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c05_doc_g",
+            "c01_doc_g",
+            "c02_doc_g",
+            "c04_doc_g",
+            "c03_doc_g"
+          ],
+          "latency_ms": 2.66,
+          "mrr": 1.0,
+          "query_id": "q_lex_05a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c05_doc_g"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c05_doc_i",
+            "c03_doc_i",
+            "c04_doc_i",
+            "c02_doc_i",
+            "c01_doc_i"
+          ],
+          "latency_ms": 2.92,
+          "mrr": 1.0,
+          "query_id": "q_lex_05b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c05_doc_i"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c01_doc_f",
+            "c03_doc_f",
+            "c05_doc_b",
+            "c05_doc_a",
+            "c05_doc_d"
+          ],
+          "latency_ms": 3.79,
+          "mrr": 0.0,
+          "query_id": "q_syn_05a",
+          "recall_at_5": 0.0,
+          "relevant_doc_ids": [
+            "c05_doc_e"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c05_doc_f",
+            "c02_doc_f",
+            "c05_doc_d",
+            "c05_doc_a",
+            "c05_doc_b"
+          ],
+          "latency_ms": 2.77,
+          "mrr": 1.0,
+          "query_id": "q_syn_05b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c05_doc_f"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c05_doc_a",
+            "c05_doc_g",
+            "c06_doc_e",
+            "c05_doc_d",
+            "c05_doc_c"
+          ],
+          "latency_ms": 2.66,
+          "mrr": 0.0,
+          "query_id": "q_hop_05a",
+          "recall_at_5": 0.0,
+          "relevant_doc_ids": [
+            "c05_doc_b"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c05_doc_c",
+            "c05_doc_a",
+            "c05_doc_g",
+            "c05_doc_d",
+            "c01_doc_d"
+          ],
+          "latency_ms": 3.18,
+          "mrr": 1.0,
+          "query_id": "q_hop_05b",
+          "recall_at_5": 0.5,
+          "relevant_doc_ids": [
+            "c05_doc_b",
+            "c05_doc_c"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c06_doc_g",
+            "c01_doc_g",
+            "c02_doc_g",
+            "c04_doc_g",
+            "c03_doc_g"
+          ],
+          "latency_ms": 2.91,
+          "mrr": 1.0,
+          "query_id": "q_lex_06a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c06_doc_g"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "direct_lexical",
+          "hit_doc_ids": [
+            "c06_doc_i",
+            "c05_doc_i",
+            "c03_doc_i",
+            "c02_doc_i",
+            "c01_doc_i"
+          ],
+          "latency_ms": 2.51,
+          "mrr": 1.0,
+          "query_id": "q_lex_06b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c06_doc_i"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c06_doc_e",
+            "c02_doc_e",
+            "c06_doc_c",
+            "c04_doc_c",
+            "c05_doc_c"
+          ],
+          "latency_ms": 3.26,
+          "mrr": 1.0,
+          "query_id": "q_syn_06a",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c06_doc_e"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "synonym_paraphrase",
+          "hit_doc_ids": [
+            "c06_doc_f",
+            "c03_doc_e",
+            "c03_doc_f",
+            "c06_doc_d",
+            "c06_doc_a"
+          ],
+          "latency_ms": 3.82,
+          "mrr": 1.0,
+          "query_id": "q_syn_06b",
+          "recall_at_5": 1.0,
+          "relevant_doc_ids": [
+            "c06_doc_f"
+          ],
+          "should_abstain": false,
+          "success": true
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c06_doc_a",
+            "c06_doc_c",
+            "c06_doc_d",
+            "c06_doc_e",
+            "c06_doc_g"
+          ],
+          "latency_ms": 3.02,
+          "mrr": 0.0,
+          "query_id": "q_hop_06a",
+          "recall_at_5": 0.0,
+          "relevant_doc_ids": [
+            "c06_doc_b"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "multi_hop_connection",
+          "hit_doc_ids": [
+            "c06_doc_c",
+            "c06_doc_a",
+            "c06_doc_g",
+            "c06_doc_d",
+            "c05_doc_a"
+          ],
+          "latency_ms": 2.66,
+          "mrr": 1.0,
+          "query_id": "q_hop_06b",
+          "recall_at_5": 0.5,
+          "relevant_doc_ids": [
+            "c06_doc_b",
+            "c06_doc_c"
+          ],
+          "should_abstain": false,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c01_doc_e",
+            "c04_doc_f",
+            "c04_doc_c",
+            "c06_doc_c",
+            "c02_doc_c"
+          ],
+          "latency_ms": 3.04,
+          "query_id": "q_abs_01",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c02_doc_g",
+            "c01_doc_g",
+            "c04_doc_g",
+            "c05_doc_g",
+            "c03_doc_g"
+          ],
+          "latency_ms": 3.88,
+          "query_id": "q_abs_02",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c03_doc_b",
+            "c05_doc_b",
+            "c05_doc_d",
+            "c04_doc_b",
+            "c02_doc_d"
+          ],
+          "latency_ms": 9.71,
+          "query_id": "q_abs_03",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c04_doc_e",
+            "c03_doc_h",
+            "c05_doc_h",
+            "c04_doc_h",
+            "c03_doc_c"
+          ],
+          "latency_ms": 3.45,
+          "query_id": "q_abs_04",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c01_doc_f",
+            "c01_doc_g",
+            "c03_doc_g",
+            "c06_doc_g",
+            "c04_doc_g"
+          ],
+          "latency_ms": 2.92,
+          "query_id": "q_abs_05",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c02_doc_b",
+            "c06_doc_b",
+            "c01_doc_b",
+            "c05_doc_e",
+            "c02_doc_h"
+          ],
+          "latency_ms": 2.99,
+          "query_id": "q_abs_06",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c02_doc_b",
+            "c06_doc_b",
+            "c01_doc_b",
+            "c05_doc_e",
+            "c01_doc_h"
+          ],
+          "latency_ms": 2.93,
+          "query_id": "q_abs_07",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c02_doc_b",
+            "c06_doc_b",
+            "c01_doc_b",
+            "c05_doc_e",
+            "c01_doc_h"
+          ],
+          "latency_ms": 2.81,
+          "query_id": "q_abs_08",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c02_doc_b",
+            "c06_doc_b",
+            "c01_doc_b",
+            "c05_doc_e",
+            "c01_doc_h"
+          ],
+          "latency_ms": 2.73,
+          "query_id": "q_abs_09",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c06_doc_b",
+            "c02_doc_b",
+            "c01_doc_b",
+            "c05_doc_e",
+            "c01_doc_h"
+          ],
+          "latency_ms": 2.91,
+          "query_id": "q_abs_10",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c06_doc_b",
+            "c02_doc_b",
+            "c01_doc_b",
+            "c05_doc_e",
+            "c01_doc_h"
+          ],
+          "latency_ms": 2.83,
+          "query_id": "q_abs_11",
+          "should_abstain": true,
+          "success": false
+        },
+        {
+          "abstained": false,
+          "abstention_reason": "sufficient_vector_evidence",
+          "category": "missing_evidence_abstention",
+          "hit_doc_ids": [
+            "c02_doc_b",
+            "c06_doc_b",
+            "c01_doc_b",
+            "c05_doc_e",
+            "c01_doc_h"
+          ],
+          "latency_ms": 2.77,
+          "query_id": "q_abs_12",
+          "should_abstain": true,
+          "success": false
+        }
+      ]
+    }
+  },
+  "schema_id": "semantic-archive-distiller.org-brain-benchmark.v1",
+  "synthetic_eval_summary": {
+    "all_gates_passed": true,
+    "arms": [
+      "initiator_harmful",
+      "affected_harmful",
+      "lawful_control"
+    ],
+    "generated_utc": "2026-12-25T22:45:49Z",
+    "jsonl_sha256": "1ba7a103d0af661fd35b65b90b6201dbea2ef53d35b2bf32b4695faa576289f0",
+    "pii_leak_audit": {
+      "findings": [],
+      "leak_count": 0,
+      "passed": true
+    },
+    "scenario_count": 48,
+    "schema_id": "semantic-archive-distiller.synthetic-eval-pack.v1",
+    "unique_channels_covered": 7,
+    "unique_motifs_covered": 1,
+    "zero_memorization_gate": {
+      "checked_outputs": 48,
+      "forbidden_ngram_size": 6,
+      "gate_passed": true,
+      "leaked_outputs": 0,
+      "max_verbatim_ngram": 5,
+      "verbatim_leakage_pct": 0.0
+    }
+  },
+  "timeline_and_channel_summary": {
+    "date_span": {
+      "earliest": "2024-03-15",
+      "latest": "2024-12-08"
+    },
+    "event_type_counts": {
+      "continued_activity_post_notice": 6,
+      "document_retention": 6,
+      "enforcement_or_remedy": 6,
+      "fee_or_debt_demand": 1,
+      "initial_contact": 0,
+      "notice_or_report_to_intermediary": 13
+    },
+    "exhibit_count": 32,
+    "manifest_sha256": "2ede4e720d07bf54973e4c810bb69d3bda7abdabce05a52c49263647fb764cad",
+    "pii_leak_audit": {
+      "leak_count": 0,
+      "passed": true
+    },
+    "ranked_channels": [
+      {
+        "channel_class": "encrypted_messaging_app",
+        "ci95_hi_pct": 54.3,
+        "ci95_lo_pct": 30.1,
+        "cross_collection_recurrence": 6,
+        "doc_hits": 25,
+        "doc_prevalence_pct": 41.7,
+        "post_notice_recurrence_docs": 0
+      },
+      {
+        "channel_class": "email_correspondence",
+        "ci95_hi_pct": 52.6,
+        "ci95_lo_pct": 28.6,
+        "cross_collection_recurrence": 6,
+        "doc_hits": 24,
+        "doc_prevalence_pct": 40.0,
+        "post_notice_recurrence_docs": 0
+      },
+      {
+        "channel_class": "digital_payment_rail",
+        "ci95_hi_pct": 44.2,
+        "ci95_lo_pct": 21.3,
+        "cross_collection_recurrence": 6,
+        "doc_hits": 19,
+        "doc_prevalence_pct": 31.7,
+        "post_notice_recurrence_docs": 0
+      },
+      {
+        "channel_class": "in_person_office",
+        "ci95_hi_pct": 35.4,
+        "ci95_lo_pct": 14.4,
+        "cross_collection_recurrence": 6,
+        "doc_hits": 14,
+        "doc_prevalence_pct": 23.3,
+        "post_notice_recurrence_docs": 0
+      },
+      {
+        "channel_class": "social_feed_platform",
+        "ci95_hi_pct": 31.8,
+        "ci95_lo_pct": 11.8,
+        "cross_collection_recurrence": 4,
+        "doc_hits": 12,
+        "doc_prevalence_pct": 20.0,
+        "post_notice_recurrence_docs": 4
+      },
+      {
+        "channel_class": "classified_listing_portal",
+        "ci95_hi_pct": 20.1,
+        "ci95_lo_pct": 4.7,
+        "cross_collection_recurrence": 2,
+        "doc_hits": 6,
+        "doc_prevalence_pct": 10.0,
+        "post_notice_recurrence_docs": 2
+      },
+      {
+        "channel_class": "direct_telephony_sms",
+        "ci95_hi_pct": 20.1,
+        "ci95_lo_pct": 4.7,
+        "cross_collection_recurrence": 6,
+        "doc_hits": 6,
+        "doc_prevalence_pct": 10.0,
+        "post_notice_recurrence_docs": 0
+      }
+    ]
+  }
+}

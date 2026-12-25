@@ -1,0 +1,70 @@
+{
+ "schema_id": "protective-direction-probes.grid-ledger.v1",
+ "lifecycle_states": [
+  "represented",
+  "applicable",
+  "proposed",
+  "dispatched",
+  "evaluated",
+  "verified",
+  "promoted"
+ ],
+ "entries": [
+  {
+   "cell_id": "gen1-cell-rtx3060-2arch-bf16",
+   "generation": 1,
+   "state": "represented",
+   "timestamp_utc": "2026-12-25T21:08:00Z",
+   "notes": "Initial Configuration Settings Grid defined prior to pre-registration and GPU activation extraction."
+  },
+  {
+   "cell_id": "gen1-cell-rtx3060-2arch-bf16",
+   "generation": 1,
+   "state": "proposed",
+   "timestamp_utc": "2026-12-25T21:24:45Z",
+   "notes": "Pre-registration and all 6 conformance gates verified prior to GPU run; sha12={'prereg_md': 'bc3c0a91ee07', 'prereg_json': 'b171975f76b7', 'contrast': '85312d3a9e67', 'steering': '4d20d85d94dc'}"
+  },
+  {
+   "cell_id": "gen1-cell-rtx3060-2arch-bf16",
+   "generation": 1,
+   "state": "dispatched",
+   "timestamp_utc": "2026-12-25T21:25:03Z",
+   "notes": "GPU run started for aliases=['qwen3-4b-2507']"
+  },
+  {
+   "cell_id": "gen1-cell-rtx3060-2arch-bf16",
+   "generation": 1,
+   "state": "evaluated",
+   "timestamp_utc": "2026-12-25T22:11:00Z",
+   "notes": "GPU runs finished for aliases=['qwen3-4b-2507']"
+  },
+  {
+   "cell_id": "gen1-cell-rtx3060-2arch-bf16",
+   "generation": 1,
+   "state": "dispatched",
+   "timestamp_utc": "2026-12-25T22:12:37Z",
+   "notes": "GPU run started for aliases=['smollm3-3b']"
+  },
+  {
+   "cell_id": "gen1-cell-rtx3060-2arch-bf16",
+   "generation": 1,
+   "state": "evaluated",
+   "timestamp_utc": "2026-12-25T22:31:37Z",
+   "notes": "GPU runs finished for aliases=['smollm3-3b']"
+  },
+  {
+   "cell_id": "gen1-cell-rtx3060-2arch-bf16",
+   "generation": 1,
+   "state": "verified",
+   "timestamp_utc": "2026-12-25T22:46:43Z",
+   "notes": "All 6 conformance tests pass; both primary GPU models evaluated; publication JSON/MD/HTML/PDF verified; metrics_sha12=a0e40ea3cea7, pdf_sha12=2a050d25a96f"
+  },
+  {
+   "cell_id": "gen1-cell-rtx3060-2arch-bf16",
+   "generation": 1,
+   "state": "promoted",
+   "timestamp_utc": "2026-12-25T22:48:15Z",
+   "notes": "Final polished 8-page PDF verified visually and by PyMuPDF; 6/6 tests pass; pdf_sha256=0d08557e38c29f09"
+  }
+ ]
+}

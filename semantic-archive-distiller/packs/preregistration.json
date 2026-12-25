@@ -1,0 +1,66 @@
+{
+  "schema_id": "semantic-archive-distiller.preregistration.v1",
+  "recorded_date": "2026-12-25",
+  "corpus_pack": "synthetic_org_brain_corpus.json",
+  "expected_doc_count": 60,
+  "expected_query_count": 48,
+  "strata_counts": {
+    "direct_lexical": 12,
+    "synonym_paraphrase": 12,
+    "multi_hop_connection": 12,
+    "missing_evidence_abstention": 12
+  },
+  "retrieval_modes": [
+    "bm25_only",
+    "vector_only",
+    "hybrid_graph_vector"
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "name": "multi_hop_connection_recall_lift",
+      "statement": "hybrid_graph_vector beats bm25_only by at least +20.0 pp on multi_hop_connection Recall@5.",
+      "metric": "multi_hop_recall_at_5_delta_pp",
+      "operator": ">=",
+      "threshold": 20.0
+    },
+    {
+      "id": "H2",
+      "name": "synonym_paraphrase_recall_lift",
+      "statement": "hybrid_graph_vector beats bm25_only by at least +15.0 pp on synonym_paraphrase Recall@5.",
+      "metric": "synonym_recall_at_5_delta_pp",
+      "operator": ">=",
+      "threshold": 15.0
+    },
+    {
+      "id": "H3",
+      "name": "missing_evidence_abstention_precision",
+      "statement": "hybrid_graph_vector achieves at least 85.0% abstention precision on missing_evidence_abstention traps.",
+      "metric": "abstention_precision_pct",
+      "operator": ">=",
+      "threshold": 85.0
+    },
+    {
+      "id": "H4",
+      "name": "pii_firewall_block_and_coref",
+      "statement": "PII firewall blocks 100.0% of injected synthetic PII while preserving at least 95.0% cross-document pseudonym co-reference.",
+      "metric": "pii_block_and_coref",
+      "operator": "both_gte",
+      "thresholds": {
+        "block_rate_pct": 100.0,
+        "coref_preservation_pct": 95.0
+      }
+    },
+    {
+      "id": "H5",
+      "name": "grammar_verbatim_safety_and_coverage",
+      "statement": "Grammar distiller achieves 0.0% verbatim 6-gram leakage while covering at least 80.0% of declared register and signal families.",
+      "metric": "grammar_safety_and_coverage",
+      "operator": "leak_zero_and_cov_gte",
+      "thresholds": {
+        "max_leakage_pct": 0.0,
+        "min_family_coverage_pct": 80.0
+      }
+    }
+  ]
+}

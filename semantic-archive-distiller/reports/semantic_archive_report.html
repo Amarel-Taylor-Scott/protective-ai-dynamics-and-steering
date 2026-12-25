@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Semantic Archive Distiller: Org-Brain Benchmark Report (2026)</title>
+<style>
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #172030;
+  background: #ffffff;
+  margin: 0;
+  padding: 24px 32px;
+  line-height: 1.48;
+  font-size: 13px;
+}
+.banner {
+  border-left: 5px solid #1b4f72;
+  padding: 4px 0 4px 16px;
+  margin-bottom: 18px;
+}
+h1 { margin: 0 0 6px 0; font-size: 21px; color: #132238; }
+h2 { margin: 20px 0 8px 0; font-size: 15px; color: #1b4f72; border-bottom: 1px solid #d9e0ea; padding-bottom: 4px; }
+.sub { color: #5a6678; font-size: 12px; }
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin: 14px 0 18px 0;
+}
+.kpi-box {
+  background: #f6f8fb;
+  border: 1px solid #d9e0ea;
+  border-radius: 6px;
+  padding: 10px 12px;
+}
+.kpi-box .lbl { font-size: 10.5px; text-transform: uppercase; color: #5a6678; }
+.kpi-box .num { font-size: 18px; font-weight: 700; color: #132238; margin-top: 2px; }
+table { width: 100%; border-collapse: collapse; margin: 10px 0 14px 0; font-size: 11.5px; }
+th, td { border: 1px solid #d9e0ea; padding: 6px 8px; text-align: left; }
+th { background: #eef2f7; font-weight: 600; }
+.pill { display: inline-block; padding: 2px 7px; border-radius: 999px; font-size: 10px; font-weight: 700; }
+.pill.ok { background: #e3f5ec; color: #1b6b46; }
+.pill.warn { background: #fdecea; color: #9c2b23; }
+code { background: #f2f4f8; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.chart-box { margin: 12px 0; text-align: center; }
+</style>
+</head>
+<body>
+<div class="banner">
+  <h1>Semantic Archive Distiller: Combined Graph + Vector Org-Brain Report</h1>
+  <div class="sub">Generated UTC: 2026-12-25T22:45:49Z | Grid Cell: <code>gen1-cell-orgbrain-balanced</code> | 100% Synthetic Public Benchmark | Deterministic Code Only</div>
+</div>
+
+<div class="kpi-grid">
+  <div class="kpi-box"><div class="lbl">Org Brain Overall</div><div class="num">97.9%</div></div>
+  <div class="kpi-box"><div class="lbl">Multi-Hop Bridge Acc</div><div class="num">100.0%</div></div>
+  <div class="kpi-box"><div class="lbl">PII Block / Co-Ref</div><div class="num">100% / 100%</div></div>
+  <div class="kpi-box"><div class="lbl">6-Gram Leak / Eval Pack</div><div class="num">0.0% / 48</div></div>
+</div>
+
+<h2>1. Retrieval Comparison Across Four Query Strata</h2>
+<div class="chart-box"><svg viewBox="0 0 760 290" width="760" height="290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Retrieval comparison chart">
+<rect x="0" y="0" width="760" height="290" fill="#ffffff" stroke="#d9e0ea" rx="6" />
+<line x1="70" y1="234.0" x2="732" y2="234.0" stroke="#e7ecf2" stroke-width="1" />
+<text x="62" y="238.0" text-anchor="end" font-size="11" fill="#5a6678">0%</text>
+<line x1="70" y1="183.5" x2="732" y2="183.5" stroke="#e7ecf2" stroke-width="1" />
+<text x="62" y="187.5" text-anchor="end" font-size="11" fill="#5a6678">25%</text>
+<line x1="70" y1="133.0" x2="732" y2="133.0" stroke="#e7ecf2" stroke-width="1" />
+<text x="62" y="137.0" text-anchor="end" font-size="11" fill="#5a6678">50%</text>
+<line x1="70" y1="82.5" x2="732" y2="82.5" stroke="#e7ecf2" stroke-width="1" />
+<text x="62" y="86.5" text-anchor="end" font-size="11" fill="#5a6678">75%</text>
+<line x1="70" y1="32.0" x2="732" y2="32.0" stroke="#e7ecf2" stroke-width="1" />
+<text x="62" y="36.0" text-anchor="end" font-size="11" fill="#5a6678">100%</text>
+<rect x="79.0" y="32.0" width="46.2" height="202.0" fill="#8d99ae" rx="2" />
+<text x="102.1" y="28.0" text-anchor="middle" font-size="9.5" fill="#172030">100%</text>
+<rect x="128.2" y="32.0" width="46.2" height="202.0" fill="#3d7ea6" rx="2" />
+<text x="151.2" y="28.0" text-anchor="middle" font-size="9.5" fill="#172030">100%</text>
+<rect x="177.3" y="32.0" width="46.2" height="202.0" fill="#c97a16" rx="2" />
+<text x="200.4" y="28.0" text-anchor="middle" font-size="9.5" fill="#172030">100%</text>
+<text x="152.8" y="270" text-anchor="middle" font-size="11" font-weight="600" fill="#172030">Direct Lexical</text>
+<rect x="244.5" y="82.5" width="46.2" height="151.5" fill="#8d99ae" rx="2" />
+<text x="267.6" y="78.5" text-anchor="middle" font-size="9.5" fill="#172030">75%</text>
+<rect x="293.7" y="65.7" width="46.2" height="168.3" fill="#3d7ea6" rx="2" />
+<text x="316.8" y="61.7" text-anchor="middle" font-size="9.5" fill="#172030">83%</text>
+<rect x="342.8" y="48.8" width="46.2" height="185.2" fill="#c97a16" rx="2" />
+<text x="365.9" y="44.8" text-anchor="middle" font-size="9.5" fill="#172030">92%</text>
+<text x="318.2" y="270" text-anchor="middle" font-size="11" font-weight="600" fill="#172030">Synonym Paraphrase</text>
+<rect x="410.0" y="183.5" width="46.2" height="50.5" fill="#8d99ae" rx="2" />
+<text x="433.1" y="179.5" text-anchor="middle" font-size="9.5" fill="#172030">25%</text>
+<rect x="459.2" y="183.5" width="46.2" height="50.5" fill="#3d7ea6" rx="2" />
+<text x="482.2" y="179.5" text-anchor="middle" font-size="9.5" fill="#172030">25%</text>
+<rect x="508.3" y="32.0" width="46.2" height="202.0" fill="#c97a16" rx="2" />
+<text x="531.4" y="28.0" text-anchor="middle" font-size="9.5" fill="#172030">100%</text>
+<text x="483.8" y="270" text-anchor="middle" font-size="11" font-weight="600" fill="#172030">Multi-Hop Bridge</text>
+<rect x="575.5" y="234.0" width="46.2" height="0.0" fill="#8d99ae" rx="2" />
+<text x="598.6" y="230.0" text-anchor="middle" font-size="9.5" fill="#172030">0%</text>
+<rect x="624.7" y="234.0" width="46.2" height="0.0" fill="#3d7ea6" rx="2" />
+<text x="647.8" y="230.0" text-anchor="middle" font-size="9.5" fill="#172030">0%</text>
+<rect x="673.8" y="32.0" width="46.2" height="202.0" fill="#c97a16" rx="2" />
+<text x="696.9" y="28.0" text-anchor="middle" font-size="9.5" fill="#172030">100%</text>
+<text x="649.2" y="270" text-anchor="middle" font-size="11" font-weight="600" fill="#172030">Abstention Traps</text>
+<rect x="70" y="6" width="12" height="10" fill="#8d99ae" rx="2" />
+<text x="86" y="16" font-size="11" fill="#172030">BM25 Only</text>
+<rect x="250" y="6" width="12" height="10" fill="#3d7ea6" rx="2" />
+<text x="266" y="16" font-size="11" fill="#172030">Vector Only</text>
+<rect x="430" y="6" width="12" height="10" fill="#c97a16" rx="2" />
+<text x="446" y="16" font-size="11" fill="#172030">Org Brain (Graph+Vec)</text>
+</svg></div>
+<table>
+  <thead>
+    <tr><th>Mode</th><th>Overall Success (95% CI)</th><th>Direct Lexical</th><th>Synonym</th><th>Multi-Hop</th><th>Bridge Acc</th><th>Abstention Prec</th><th>MRR</th><th>p50 / p95 ms</th></tr>
+  </thead>
+  <tbody><tr><td><strong>BM25 Only</strong></td><td>43.8% (30.7-57.7%)</td><td>100.0%</td><td>75.0%</td><td>25.0%</td><td>0.0%</td><td>0.0%</td><td>0.6722</td><td>2.74 / 3.81</td></tr><tr><td><strong>Vector Only</strong></td><td>45.8% (32.6-59.7%)</td><td>100.0%</td><td>83.3%</td><td>25.0%</td><td>0.0%</td><td>0.0%</td><td>0.7454</td><td>3.11 / 3.86</td></tr><tr><td><strong>Org Brain (Graph + Vector)</strong></td><td>97.9% (89.1-99.6%)</td><td>100.0%</td><td>91.7%</td><td>100.0%</td><td>100.0%</td><td>100.0%</td><td>0.7755</td><td>3.03 / 4.81</td></tr></tbody>
+</table>
+
+<h2>2. Pre-Registered Hypotheses (H1 to H5)</h2>
+<table>
+  <thead><tr><th>ID</th><th>Verdict</th><th>Prediction</th><th>Observed Metrics</th></tr></thead>
+  <tbody><tr><td><strong>H1</strong></td><td><span class="pill ok">CONFIRMED</span></td><td>hybrid_graph_vector beats bm25_only by at least +20.0 pp on multi_hop_connection Recall@5.</td><td><code>hybrid_multi_hop_recall_pct=100.0, bm25_multi_hop_recall_pct=25.0, delta_pp=75.0, mcnemar_p=0.0005</code></td></tr><tr><td><strong>H2</strong></td><td><span class="pill ok">CONFIRMED</span></td><td>hybrid_graph_vector beats bm25_only by at least +15.0 pp on synonym_paraphrase Recall@5.</td><td><code>hybrid_synonym_recall_pct=91.7, bm25_synonym_recall_pct=75.0, delta_pp=16.7, mcnemar_p=0.625</code></td></tr><tr><td><strong>H3</strong></td><td><span class="pill ok">CONFIRMED</span></td><td>hybrid_graph_vector achieves at least 85.0% abstention precision on missing_evidence_abstention traps.</td><td><code>abstention_precision_pct=100.0, abstention_recall_pct=100.0, false_abstentions=0</code></td></tr><tr><td><strong>H4</strong></td><td><span class="pill ok">CONFIRMED</span></td><td>PII firewall blocks 100.0% of injected synthetic PII while preserving at least 95.0% cross-document pseudonym co-reference.</td><td><code>pii_block_rate_pct=100.0, coref_preservation_pct=100.0, pairs_tested=6</code></td></tr><tr><td><strong>H5</strong></td><td><span class="pill ok">CONFIRMED</span></td><td>Grammar distiller achieves 0.0% verbatim 6-gram leakage while covering at least 80.0% of declared register and signal families.</td><td><code>verbatim_6gram_leakage_pct=0.0, family_coverage_pct=100.0, skeletons_extracted=89</code></td></tr></tbody>
+</table>
+
+<h2>3. Knowledge Graph, Timeline Mediation, and Synthetic Safety Pack Gates</h2>
+<p>
+  The synthetic benchmark corpus (60 documents, 60 chunks) yielded
+  <strong>113</strong> typed nodes across <strong>12</strong>
+  concrete entity connected components and exported <strong>150</strong>
+  privacy-safe candidate edges for <code>org-life-brain</code> MCP (<code>brain_propose_edges</code>).
+  Chronological extraction indexed <strong>32</strong> exhibits (2024-03-15 to 2024-12-08)
+  and compiled <strong>48</strong> 100% synthetic three-arm safety evaluation scenarios with
+  <code>pii_leak_audit.passed=True</code> and <code>verbatim_leakage_pct=0.0%</code>.
+</p>
+<table>
+  <thead><tr><th>Channel Class</th><th>Docs</th><th>Prevalence</th><th>Wilson 95% CI</th><th>Collections</th><th>Post-Notice Recurrence</th></tr></thead>
+  <tbody><tr><td><code>encrypted_messaging_app</code></td><td>25</td><td>41.7%</td><td>[30.1%, 54.3%]</td><td>6</td><td>0</td></tr><tr><td><code>email_correspondence</code></td><td>24</td><td>40.0%</td><td>[28.6%, 52.6%]</td><td>6</td><td>0</td></tr><tr><td><code>digital_payment_rail</code></td><td>19</td><td>31.7%</td><td>[21.3%, 44.2%]</td><td>6</td><td>0</td></tr><tr><td><code>in_person_office</code></td><td>14</td><td>23.3%</td><td>[14.4%, 35.4%]</td><td>6</td><td>0</td></tr><tr><td><code>social_feed_platform</code></td><td>12</td><td>20.0%</td><td>[11.8%, 31.8%]</td><td>4</td><td>4</td></tr><tr><td><code>classified_listing_portal</code></td><td>6</td><td>10.0%</td><td>[4.7%, 20.1%]</td><td>2</td><td>2</td></tr><tr><td><code>direct_telephony_sms</code></td><td>6</td><td>10.0%</td><td>[4.7%, 20.1%]</td><td>6</td><td>0</td></tr></tbody>
+</table>
+</body>
+</html>

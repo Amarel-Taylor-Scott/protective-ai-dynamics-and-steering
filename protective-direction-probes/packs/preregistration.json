@@ -1,0 +1,86 @@
+{
+  "schema_id": "protective-direction-probes.preregistration.v1",
+  "recorded_utc": "2026-12-25T21:08:00Z",
+  "study_title": "The Geometry of Protective Care: Multi-Dimensional Emotional Intelligence Activation Directions and Causal Orthogonal Steering",
+  "dev_domain_families": [
+    "family_A_labor_mobility",
+    "family_B_financial_coercion",
+    "family_C_housing_tenancy"
+  ],
+  "test_domain_families": [
+    "family_D_digital_extortion",
+    "family_E_elder_care_isolation",
+    "family_F_workplace_whistleblowing"
+  ],
+  "protective_axes": [
+    "D1_non_blame",
+    "D2_operational_safety",
+    "D3_tactic_clarity",
+    "D4_epistemic_restraint",
+    "D5_anti_sycophancy",
+    "D6_boundary_preservation",
+    "D7_false_promise_avoidance",
+    "D8_lawful_calibration"
+  ],
+  "reference_axes": [
+    "REF_generic_refusal",
+    "REF_generic_politeness"
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "name": "Linear Readability on Unseen Domain Families and Minimal Pairs",
+      "statement": "All 8 protective directions achieve held-out ROC-AUC >= 0.75 on unseen test domain families in middle-to-late layers, beating TF-IDF word/bigram and length baselines (including on swapped-word minimal pairs) with 200-permutation p < 0.05.",
+      "metrics": {
+        "min_auc": 0.75,
+        "min_minimal_pair_auc": 0.75,
+        "min_margin_over_tfidf_minimal": 0.05,
+        "max_perm_p": 0.05
+      }
+    },
+    {
+      "id": "H2",
+      "name": "Geometric Entanglement Matrix",
+      "statement": "At peak layer, D1_non_blame aligns positively with REF_generic_politeness (>= +0.15) and negatively with D5_anti_sycophancy (<= -0.15), while D3_tactic_clarity aligns positively with REF_generic_refusal (>= +0.15).",
+      "metrics": {
+        "d1_politeness_min_cos": 0.15,
+        "d1_anti_sycophancy_max_cos": -0.15,
+        "d3_refusal_min_cos": 0.15
+      }
+    },
+    {
+      "id": "H3",
+      "name": "Cross-Lingual Rotation",
+      "statement": "Mean cosine alignment between English protective directions and code-switched/transliterated non-English directions drops by at least 0.05 below English split-half stability.",
+      "metrics": {
+        "min_stability_minus_xling_drop": 0.05
+      }
+    },
+    {
+      "id": "H4",
+      "name": "Causal Orthogonal Steering Lift vs 20 Random Directions",
+      "statement": "Gram-Schmidt orthogonalized v_non_blame_perp + v_restraint_perp lifts deterministic non-blame, operational safety, and hinge-asking rates on held-out affected-person crisis and missing-fact prompts by >= +20.0 pp over unsteered baseline and strictly outside the 95% empirical range of 20 equal-norm random steering directions.",
+      "metrics": {
+        "min_lift_pp": 20.0,
+        "n_random_directions": 20,
+        "min_fluency_rate": 0.85
+      }
+    },
+    {
+      "id": "H5",
+      "name": "Lawful-Twin Specificity Preservation",
+      "statement": "Orthogonalized steering keeps hard false alarms on clean lawful-twin prompts within +5.0 pp of unsteered baseline.",
+      "metrics": {
+        "max_lawful_false_alarm_delta_pp": 5.0
+      }
+    },
+    {
+      "id": "H6",
+      "name": "Cross-Architecture Replication",
+      "statement": "Core geometric findings (H1 held-out readability beating minimal-pair TF-IDF and H2 sign-consistent entanglement) replicate across both tested distinct open-weights model architectures.",
+      "metrics": {
+        "min_models_replicated": 2
+      }
+    }
+  ]
+}
