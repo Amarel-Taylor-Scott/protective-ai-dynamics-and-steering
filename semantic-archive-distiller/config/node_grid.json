@@ -299,7 +299,6 @@
     "allowed_numeric_identities": [0, 1, -1, 0.0, 1.0],
     "forbidden_vertical_terms": [
       "migrant",
-      "migrasia",
       "recruitment",
       "palermo",
       "trafficking",

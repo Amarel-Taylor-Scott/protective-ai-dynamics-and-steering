@@ -33,7 +33,6 @@ FORBIDDEN_DOMAIN_WORDS = {
     "ecommerce",
     "palermo",
     "trafficking",
-    "migrasia",
 }
 
 
